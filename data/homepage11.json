@@ -45,8 +45,8 @@
         "width": 1265,
         "height": 790,
         "alt": "Original EUSN 2026 plot: mean religiosity versus cross-group tie probability, on a logarithmic horizontal axis.",
-        "label": "Earlier model · EUSN 2026.",
-        "caption": "Simulation results for an earlier specification, not the current thesis model.",
+        "label": "EUSN 2026.",
+        "caption": "Mean religiosity across simulated levels of cross-group connectivity.",
         "source": "/docs/EUSN.pdf",
         "source_label": "Slides (PDF), p. 13."
       }
@@ -132,8 +132,8 @@
         "width": 1265,
         "height": 790,
         "alt": "Оригинальный график EUSN 2026: средняя религиозность в зависимости от вероятности межгрупповой связи, горизонтальная ось логарифмическая.",
-        "label": "Ранняя версия модели · EUSN 2026.",
-        "caption": "Результаты симуляций ранней спецификации, не текущей магистерской модели.",
+        "label": "EUSN 2026.",
+        "caption": "Средняя религиозность при разных уровнях межгрупповой связности в симуляциях.",
         "source": "/docs/EUSN.pdf",
         "source_label": "Слайды (PDF), с. 13."
       }

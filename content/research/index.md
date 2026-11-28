@@ -37,21 +37,21 @@ My work on the unweighted model also includes parameter sweeps, ablation experim
 
 In an earlier, unweighted version of the model, I found that changes in cross-group connectivity could produce substantial differences in the persistence of religious commitment. I presented this proof of concept at EUSN 2026. My current work extends this approach to investigate weighted and context-dependent ties.
 
-In subsequent experiments, much of the apparent effect of group size depended on how the probability of cross-group ties was parameterised. The local proportion of in-group neighbours was a useful predictor of persistence, with a threshold around 0.85 in the specifications examined. This value is specific to the simulation conditions and should not be interpreted as a universal threshold for real communities.
+In subsequent experiments, much of the apparent effect of group size depended on how the probability of cross-group ties was parameterised. The local proportion of in-group neighbours was a useful predictor of persistence, with a threshold around 0.85 in the specifications examined. The threshold depends on the simulation conditions.
 
-These are simulation-based findings. The model is a stylised representation of social interaction; it has not yet been validated against observations of particular communities. The current research therefore examines the consequences of specified mechanisms and the predictive value of network information within the model. Empirical validation remains a separate task.
+The project examines the predictive value of network information in a theoretical model of social interaction. Empirical validation using data on specific communities remains a separate task.
 
-### Earlier model: results presented at EUSN 2026
+### Results presented at EUSN 2026
 
-The figures below come from my August 2026 presentation. This earlier model used 500 agents, a stochastic block model and unweighted ties. I varied the probability of cross-group ties while keeping the within-group tie probability fixed.
+For my August 2026 presentation, I used a stochastic block model with 500 agents and unweighted ties. I varied the probability of cross-group ties while keeping the within-group tie probability fixed.
 
 ![Mean religiosity versus cross-group tie probability in the earlier EUSN model](/images/research/eusn-2026-connectivity.png)
 
-*Figure 1. Mean religiosity in the religious group falls as cross-group connectivity increases in this specification. Source: EUSN 2026 slides, p. 13. The values are simulation outputs, not estimates of real-world religiosity.*
+*Figure 1. Simulated mean religiosity in the religious group falls as cross-group connectivity increases. Source: EUSN 2026 slides, p. 13.*
 
 ![Distribution of final mean religiosity in 100 simulations at cross-group tie probability 0.06](/images/research/eusn-2026-outcomes.png)
 
-*Figure 2. At a cross-group tie probability of 0.06, 100 runs on a fixed network produced different outcomes: 80 in the higher-retention group and 20 in the assimilation group as classified in the presentation. Source: EUSN 2026 slides, p. 14. These proportions are specific to the earlier model and its classification.*
+*Figure 2. At a cross-group tie probability of 0.06, 100 runs on a fixed network produced different outcomes: 80 in the higher-retention group and 20 in the assimilation group as classified in the presentation. Source: EUSN 2026 slides, p. 14.*
 
 [Full presentation (PDF)](/docs/EUSN.pdf)
 

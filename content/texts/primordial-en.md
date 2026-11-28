@@ -8,7 +8,7 @@ translationKey: "texts-primordial-monotheism"
 showToc: true
 ---
 
-**Editorial note, 26 November 2026.** The comparative evidence discussed in this lecture does not establish a universal sequence of religious evolution. Belief in a supreme deity, exclusive monotheism and belief in morally punitive gods are different variables. [Peoples, Duda and Marlowe (2016)](https://doi.org/10.1007/s12110-016-9260-0) reconstruct ancestral religious traits from contemporary hunter-gatherer data; their analysis supports neither the prevalence of high gods among ancestral hunter-gatherers nor the identification of living communities with prehistoric societies. The reconstruction remains model-dependent. [Stark (2001)](https://doi.org/10.1111/0021-8294.00081) reports an association between moralising gods and social complexity, which does not establish their temporal ordering. The 2019 Nature paper on the ordering of social complexity and moralising gods was subsequently [retracted](https://doi.org/10.1038/s41586-021-03656-3). The ethnographic evidence gives reasons to question primordial monotheism; it cannot establish the exact beliefs of the earliest humans. The archaeological chronology in the original lecture requires a separate source check: Lee's 1979 study concerns the !Kung San, rather than a universal chronology of ancient ritual.
+**Editorial note, 26 November 2026.** The comparative evidence discussed in this lecture does not establish a universal sequence of religious evolution. Belief in a supreme deity, exclusive monotheism and belief in morally punitive gods are different variables. [Peoples, Duda and Marlowe (2016)](https://doi.org/10.1007/s12110-016-9260-0) reconstruct ancestral religious traits from contemporary hunter-gatherer data; their analysis supports neither the prevalence of high gods among ancestral hunter-gatherers nor the identification of living communities with prehistoric societies. The reconstruction remains model-dependent. [Stark (2001)](https://doi.org/10.1111/0021-8294.00081) reports an association between moralising gods and social complexity, which does not establish their temporal ordering. The 2019 Nature paper on the ordering of social complexity and moralising gods was subsequently [retracted](https://doi.org/10.1038/s41586-021-03656-3). The ethnographic evidence gives reasons to question primordial monotheism; it cannot establish the exact beliefs of the earliest humans. Lee's 1979 study concerns the !Kung San. The lecture's broader archaeological chronology requires separate sources and verification.
 
 
 *Based on a video lecture.*
@@ -73,7 +73,7 @@ Many cultures traditionally regarded as "pagan" did have a conception of a supre
 
 ## The Verdict
 
-The comparative evidence gives reasons to question the hypothesis of primordial monotheism. Associations between social complexity and moralising gods are informative, but cannot by themselves establish a universal sequence of religious evolution.
+The comparative evidence gives reasons to question the hypothesis of primordial monotheism. Establishing a universal sequence of religious evolution would require evidence about the temporal ordering of social complexity and moralising gods.
 
 A universal primordial monotheism is not established by the available empirical evidence.
 

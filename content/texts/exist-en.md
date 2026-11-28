@@ -8,7 +8,7 @@ translationKey: "texts-concept-of-religion"
 showToc: true
 ---
 
-**Editorial note, 26 November 2026.** The three approaches presented here are a teaching framework rather than an exhaustive taxonomy. Scientific realism, naturalism, essentialism and reductionism concern different philosophical questions; they need not be adopted together (see [Scientific Realism](https://plato.stanford.edu/entries/scientific-realism/)). Geertz's interpretive anthropology is used as an illustration of attention to meaning, rather than classified as identical to phenomenology of religion. Constructivist analyses of the category of religion also need not deny the existence of the practices and institutions being classified (see [On the Category of Religion](https://doi.org/10.1093/jaarel/lfad065)).
+**Editorial note, 26 November 2026.** The lecture uses three approaches as an introductory teaching framework. Scientific realism, naturalism, essentialism and reductionism concern different philosophical questions; they need not be adopted together (see [Scientific Realism](https://plato.stanford.edu/entries/scientific-realism/)). Geertz's interpretive anthropology illustrates an approach centred on meaning. The phenomenology of religion has a distinct intellectual tradition. Constructivist analyses of the category of religion also need not deny the existence of the practices and institutions being classified (see [On the Category of Religion](https://doi.org/10.1093/jaarel/lfad065)).
 
 
 *Based on a video lecture.*

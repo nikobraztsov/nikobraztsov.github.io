@@ -28,7 +28,7 @@ The theoretical point of departure is a paper by M.Yu. Smirnov (published in the
 
 **Preprocessing:**
 - deduplication by DOI
-- filtering of non-English abstracts (using word-level language detection rather than relying on OpenAlex's language field, which is sometimes inaccurate)
+- filtering of non-English abstracts using word-level language detection to check the accuracy of OpenAlex's language metadata
 - removal of articles with no abstract or an abstract below a minimum length threshold
 
 **Clustering:** k-means; optimal number of clusters determined by the elbow method — 8 clusters, grouped into 4 broad domains.
@@ -40,7 +40,7 @@ Eight clusters, grouped into four domains:
 1. **Psychological and medical surveys** — the largest group; clinical studies, religiosity questionnaires in mental and physical health research.
 2. **Spirituality and coping** — substantial overlap with well-being, meaning-of-life surveys.
 3. **Political and social attitudes** — cross-national comparisons, values research (EVS/WVS-type).
-4. **Islamic finance and halal consumption** — an unexpected cluster, predominantly Indonesian publications; reflects growth in that research area rather than in religious studies proper; requires separate treatment.
+4. **Islamic finance and halal consumption** — an unexpected cluster, predominantly Indonesian publications; reflects the growth of research on Islamic finance and requires separate treatment.
 
 Co-occurrence network: *religiosity* clusters most densely with *spirituality*, *well-being*, *intrinsic religiosity*, *measurement*, and *role*. Co-occurrence with historical and humanities scholarship is substantially weaker.
 
@@ -48,7 +48,7 @@ The corpus grows at roughly 1% per year; the share of psychological and medical 
 
 ## Preliminary Conclusions
 
-The field is highly heterogeneous. It would be unreasonable to expect a health psychologist, a values sociologist, and an Islamic finance researcher to mean the same thing by "religiosity." This confirms Smirnov's argument — now on data rather than intuition alone.
+The field is highly heterogeneous. It would be unreasonable to expect a health psychologist, a values sociologist, and an Islamic finance researcher to mean the same thing by "religiosity." These results are consistent with Smirnov’s argument. Assessing differences in measurement practices requires coding the articles themselves.
 
 ## Next Steps
 

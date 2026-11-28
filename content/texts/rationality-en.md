@@ -1,9 +1,9 @@
 ---
 title: "What Does It Mean to Be a Rational Person?"
 date: 2024-11-24
-description: "Based on an appearance on the Pascal's Wager podcast. On the nature of rationality, its limits, astrology, and why rationality is a tool rather than a sacred cow."
+description: "Based on an appearance on the Pascal's Wager podcast. On the nature and limits of rationality, astrology, and the practical uses of rational thinking."
 tags: ["texts", "philosophy", "rationality"]
-summary: "Based on an appearance on the Pascal's Wager podcast. On the nature of rationality, its limits, astrology, and why rationality is a tool rather than a sacred cow."
+summary: "Based on an appearance on the Pascal's Wager podcast. On the nature and limits of rationality, astrology, and the practical uses of rational thinking."
 translationKey: "texts-rationality"
 showToc: true
 ---

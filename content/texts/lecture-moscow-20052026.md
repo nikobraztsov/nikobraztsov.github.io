@@ -11,7 +11,7 @@ translationKey: "texts-modern-belief"
 showToc: true
 ---
 
-**Editorial note, 26 November 2026.** The demographic projections have been updated since the lecture. The [2015 Pew projection](https://www.pewresearch.org/religious-landscape-study/2015/04/02/religious-projections-2010-2050/) still placed Christianity first in 2050. In the [new projection published on 18 November 2026](https://doi.org/10.58094/qx43-nn81), Muslims account for a projected 32.1% of the world population in 2050, Christians 28.5%, and the unaffiliated 19.9% ([data table](https://www.pewresearch.org/future-of-world-religions/region/world/)). These are conditional projections that incorporate demographic and religious-switching assumptions. They concern affiliation, not the prevalence of particular beliefs or practices. The lecture's Russian survey figures are retained as historical claims pending verification against original questionnaires. The transformation of religion and secularisation are competing or complementary analytical frameworks; a decline in institutional affiliation does not by itself establish growth in alternative spirituality.
+**Editorial note, 26 November 2026.** The demographic projections have been updated since the lecture. The [2015 Pew projection](https://www.pewresearch.org/religious-landscape-study/2015/04/02/religious-projections-2010-2050/) still placed Christianity first in 2050. In the [new projection published on 18 November 2026](https://doi.org/10.58094/qx43-nn81), Muslims account for a projected 32.1% of the world population in 2050, Christians 28.5%, and the unaffiliated 19.9% ([data table](https://www.pewresearch.org/future-of-world-religions/region/world/)). These are conditional projections that incorporate demographic and religious-switching assumptions. The projected variable is religious affiliation. The prevalence of particular beliefs and practices is outside the scope of these estimates. The lecture's Russian survey figures are retained as historical claims pending verification against original questionnaires. The transformation of religion and secularisation are competing or complementary analytical frameworks; a decline in institutional affiliation does not by itself establish growth in alternative spirituality.
 
 
 _Transcript of a public lecture delivered in Moscow in 2026._
@@ -130,7 +130,7 @@ Grace Davie formulated the concept of **vicarious religion**: most people approv
 
 **Science and pseudoscience.** 33% of American adults believe humans existed in their current form from the very beginning — no evolution. 60% accept evolution. Education itself is not a significant predictor of religiosity: in Russia there is no significant correlation between education level and frequency of church attendance. Some data suggest the more educated tend to attend religious institutions slightly more often.
 
-**Generational theory.** Popular descriptions of generations often attribute differences to birth cohorts without separating age and period effects. Cohort effects can be investigated empirically, but they require suitable data and identifying assumptions ([Pew, 2023](https://www.pewresearch.org/decoded/2023/05/22/assessing-the-effects-of-generation-using-age-period-cohort-analysis/)).
+**Generational theory.** Popular descriptions of generations often attribute differences to birth cohorts without separating age and period effects. Empirical analysis of cohort effects requires suitable data and identifying assumptions ([Pew, 2023](https://www.pewresearch.org/decoded/2023/05/22/assessing-the-effects-of-generation-using-age-period-cohort-analysis/)).
 
 ## The Digitization of Religion
 
@@ -144,7 +144,7 @@ I spent about half an hour chatting with Magisterium AI. I tried to convert it t
 
 When religion exits the domain of knowledge, that domain is often filled by strange things — completely unproven but highly influential. Astrology, conspiracy theories, generational theory are examples.
 
-Religion is closely connected with social life, a topic central to Durkheim. Secular organisations also experiment with collective rituals. A [field study of Sunday Assembly](https://doi.org/10.1371/journal.pone.0242546) found increases in reported social bonding and positive affect after meetings. This does not establish that secular congregations can replace all social functions of religious institutions, but it does provide evidence of one mechanism of secular solidarity.
+Religion is closely connected with social life, a topic central to Durkheim. Secular organisations also experiment with collective rituals. A [field study of Sunday Assembly](https://doi.org/10.1371/journal.pone.0242546) found increases in reported social bonding and positive affect after meetings. The findings document one mechanism of secular solidarity. The extent to which secular congregations can fulfil the other social functions of religious institutions remains an open question.
 
 Two directions of religious process:
 
