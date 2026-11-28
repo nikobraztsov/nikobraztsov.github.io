@@ -3,6 +3,9 @@ title: "SPEECH Podcast (Litres): What Is Religion and How to Create One"
 date: 2026-06-01
 description: "Interview for the Litres podcast on the nature of religion, quasi-religions, transhumanism, AI in spiritual life, and what it actually takes to start a new religion."
 tags: ["media", "podcast", "interview", "religious studies"]
+translationKey: "media-litres-speech-2026"
+homepage_update: true
+update_title: "Interview for the SPEECH podcast (Litres)"
 ---
 
 *Interview for the SPEECH podcast, Litres.*

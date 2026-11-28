@@ -3,6 +3,7 @@ title: "Lecture Report: Religion Without God — St. Petersburg, May 2026"
 date: 2026-05-29
 description: "Report on a public lecture for Medio Modo in St. Petersburg."
 tags: ["lecture", "report"]
+translationKey: "news-may-lecture-report"
 ---
 
 On 29 May, I gave a public lecture, “Religion Without God”, for Medio Modo in St. Petersburg.

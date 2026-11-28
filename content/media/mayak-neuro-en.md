@@ -3,6 +3,7 @@ title: "Radio Mayak: How Neural Networks Are Changing Religious Experience"
 date: 2026-03-23
 description: "Guest appearance on Fiziki i Liriki, Radio Mayak"
 tags: ["media", "radio"]
+translationKey: "media-mayak-neuro-2026"
 ---
 
 Guest appearance on [Fiziki i Liriki](https://smotrim.ru/brand/62250/#playing_audio=5000043), Radio Mayak.

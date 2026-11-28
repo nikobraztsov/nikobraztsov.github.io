@@ -3,6 +3,7 @@ title: "Sic Mundus #1: The Neural Network as Oracle — AI and Religion"
 date: 2026-09-01
 description: "First episode of the Sic Mundus podcast. How large language models work, why they resemble oracles, and how they are being integrated into religious life."
 tags: ["podcast", "AI", "religious studies", "Sic Mundus"]
+translationKey: "media-sic-mundus-2026"
 ---
 
 *First episode of the Sic Mundus podcast.*

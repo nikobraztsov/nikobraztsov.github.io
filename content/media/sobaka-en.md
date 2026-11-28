@@ -3,6 +3,7 @@ title: "Sobaka.ru: How to Spot Conspiracy Theories and Pseudoscience"
 date: 2021-08-01
 description: "Expert commentary for Sobaka.ru"
 tags: ["media", "press"]
+translationKey: "media-sobaka-2021"
 ---
 Expert commentary for [Sobaka.ru](https://www.sobaka.ru/city/science/133584) on irrational thinking, conspiracy theories, and the spread of pseudoscience.
 

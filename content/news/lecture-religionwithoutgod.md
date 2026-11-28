@@ -3,6 +3,7 @@ title: "Upcoming lecture: Religion Without God — St. Petersburg, 29 May"
 date: 2026-05-18
 description: "Public lecture at Trening-tsentr Izmailovsky, St. Petersburg."
 tags: ["announcement", "lecture"]
+translationKey: "news-may-lecture-announcement"
 ---
 Public lecture at [Medio Modo](https://mediomodo.ru/), St. Petersburg.
 

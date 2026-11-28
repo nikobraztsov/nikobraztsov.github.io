@@ -3,6 +3,7 @@ title: "Анонс лекции: Религия без Бога — Санкт-�
 date: 2026-05-18
 description: "Публичная лекция в Тренинговом центре Измайловский, Санкт-Петербург."
 tags: ["анонс", "лекция"]
+translationKey: "news-may-lecture-announcement"
 ---
 
 Публичная лекция для [Medio Modo](https://mediomodo.ru/), Санкт-Петербург.

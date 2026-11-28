@@ -5,6 +5,7 @@ description: Interview for Alexander Bydantsev's channel on Yandex Zen.
 tags:
   - media
   - interview
+translationKey: "media-trikster-2022"
 ---
 Interview for [Alexander Bydantsev's channel](https://dzen.ru/a/YlAFQBX5QBrAGBen) on Yandex Zen. On religious studies as a science, the Brights movement, agnosticism, scientism, and the limits of the scientific method.
 

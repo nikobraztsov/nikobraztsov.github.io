@@ -3,6 +3,7 @@ title: "Radio Mayak: on Pastafarianism and Parody Religions"
 date: 2026-03-21
 description: "Guest appearance on the radio programme Fiziki i Liriki, Radio Mayak."
 tags: ["media", "radio"]
+translationKey: "media-mayak-parody-2026"
 ---
 I appeared on [Fiziki i Liriki](https://smotrim.ru/audio/6003399), Radio Mayak.
 

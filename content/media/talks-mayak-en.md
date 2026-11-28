@@ -3,6 +3,9 @@ title: "What Makes Contemporary Atheism Different"
 date: 2026-06-17
 description: "Appearance on 'Fiziki i Liriki' (Scientists and Humanists), Radio Mayak, 17 June 2026."
 tags: ["media", "radio", "atheism", "religious studies"]
+translationKey: "media-mayak-atheism-2026"
+homepage_update: true
+update_title: "Radio Mayak: contemporary atheism"
 ---
 
 *"Fiziki i Liriki" (Scientists and Humanists), Radio Mayak, 17 June 2026.*

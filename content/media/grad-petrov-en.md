@@ -3,6 +3,7 @@ title: "Radio Grad Petrov: Omens — Science or Superstition?"
 date: 2021-12-26
 description: "Guest appearance on Byt Sovremennikom, Radio Grad Petrov"
 tags: ["media", "radio"]
+translationKey: "media-grad-petrov-2021"
 ---
 Guest appearance on [Byt Sovremennikom](https://www.grad-petrov.ru/broadcast/veruyushhie-v-primety-lyudi/) (Being a Contemporary), Radio Grad Petrov, with Darya Zavyalova.
 

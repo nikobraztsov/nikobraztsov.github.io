@@ -3,6 +3,9 @@ title: "Forbes Russia: Stability, Silence, Community, and Psychotherapy — What
 date: 2026-05-31
 description: "Expert commentary for Forbes Young on Gen Z religiosity, patchwork faith, and the compensatory appeal of religious communities."
 tags: ["media", "press"]
+translationKey: "media-forbes-young-2026"
+homepage_update: true
+update_title: "Forbes Young: commentary on youth religiosity"
 ---
 I contributed to a Forbes Young feature by Elena Strelkova on young people’s interest in religion.
 
