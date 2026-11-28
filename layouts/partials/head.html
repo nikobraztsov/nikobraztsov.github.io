@@ -147,11 +147,14 @@
 {{- partial "templates/schema_json.html" . }}
 {{- end }}
 
-{{ if and (hugo.IsProduction) (.Site.Params.googleAnalyticsID) }}
+{{- if hugo.IsProduction }}
+{{- with hugo.Data.analytics14.google_verification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
 {{- partial "analytics.html" . }}
-{{ end }}
+{{- end }}
 
-{{ if or .Page.Params.math .Site.Params.math }}
+{{ if .Param "math" }}
 {{- partial "math.html" .}}
 {{ end }} 
 

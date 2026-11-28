@@ -31,7 +31,7 @@ The analysis compares predictive models using progressively richer network infor
 
 My work on the unweighted model also includes parameter sweeps, ablation experiments, mean-field and fixed-network baselines, and sensitivity analysis. I have examined minority shares ranging from 2% to 50% in block and growing networks.
 
-[Model code on GitHub](https://github.com/nikobraztsov/abm-secularization)
+[Code for the EUSN and unweighted persistence models (GitHub)](https://github.com/nikobraztsov/abm-secularization)
 
 ### Preliminary findings and limitations
 
@@ -59,9 +59,11 @@ For my August 2026 presentation, I used a stochastic block model with 500 agents
 
 ## Measuring religiosity in research literature
 
-In a separate project, I examine how religiosity is conceptualised across research fields. In October 2026 I presented an exploratory bibliometric analysis of approximately 30,000 articles after preprocessing OpenAlex records. Clustering abstracts suggests substantial variation across research domains; whether these clusters correspond to distinct operationalisation strategies still requires manual coding of articles.
+In a separate project, I examine how religiosity is conceptualised across research fields. In October 2026 I presented a bibliometric analysis of 36,515 OpenAlex records and a text analysis of 29,386 documents with English-language abstracts. The analysis identifies eight overlapping semantic regions. Manual coding of articles will assess how measurement strategies vary across these regions.
 
 [Research presentation and description](/news/news-rro-congress-en/) · [Slides (Russian, PDF)](/docs/religiosity-slides.pdf)
+
+Related research: [Rainero and Luijkx (2026)](https://doi.org/10.1111/jssr.70033) use structural topic modelling to map the debate on secularisation across 1,638 articles published in 2001–2022.
 
 <span id="religiosity-reanalysis"></span>
 
@@ -71,7 +73,7 @@ In a separate project, I examine how religiosity is conceptualised across resear
 
 I reanalysed the open replication data of Rainero, Stolz and Luijkx (2026) on religiosity and researchers’ judgements of secularization. I examined the dimensionality and reliability of the religiosity scale, separated belief and practice into subscales, and estimated logistic regression models with author-clustered standard errors and average marginal effects. The two subscales were strongly correlated (r = 0.83); a direct test of coefficient equality did not distinguish their effects in this analysis.
 
-[Replication and analysis code on GitHub](https://github.com/nikobraztsov/faith-factor-reanalysis)
+[Analysis code on GitHub](https://github.com/nikobraztsov/faith-factor-reanalysis) · [Original article (DOI)](https://doi.org/10.15195/v13.a7) · [Replication data (OSF)](https://osf.io/vcxnk/)
 
 ## Selected research presentations
 

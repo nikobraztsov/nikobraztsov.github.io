@@ -14,6 +14,9 @@
     {{- print " · "}}
     {{- end }}
     <span><a href="{{ cond (eq .Lang "ru") "/ru/contact/" "/contact/" }}">{{ cond (eq .Lang "ru") "Контакты" "Contact" }}</a></span>
+    {{- if hugo.Data.analytics14.enabled }}
+    <span> · <a href="{{ cond (eq .Lang "ru") "/ru/contact/#site-analytics" "/contact/#site-analytics" }}">{{ cond (eq .Lang "ru") "Аналитика" "Privacy & analytics" }}</a></span>
+    {{- end }}
 </footer>
 {{- end }}
 
@@ -36,20 +39,16 @@
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
+            let id;
+            try { id = decodeURIComponent(this.hash.slice(1)); } catch (_) { return; }
+            const target = document.getElementById(id);
+            if (!id || !target || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            // Preserve native keyboard focus for the accessibility skip link.
+            if (this.classList.contains('site-skip-link')) return;
             e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
+            target.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+            if (id === 'top') history.replaceState(null, null, location.pathname + location.search);
+            else history.pushState(null, null, this.hash);
         });
     });
 

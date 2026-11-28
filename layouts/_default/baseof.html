@@ -18,9 +18,10 @@
 {{- end -}}
 {{ if .IsHome }} academic-home-page{{ end }}" id="top">
     {{- partialCached "header.html" . .Page -}}
-    <main class="main">
+    <a class="site-skip-link" href="#main-content">{{ cond (eq .Lang "ru") "К основному содержанию" "Skip to main content" }}</a>
+    <main class="main" id="main-content" tabindex="-1">
         {{- block "main" . }}{{ end }}
     </main>
-    {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
+    {{ partialCached "footer.html" . .Lang .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
 </body>
 </html>

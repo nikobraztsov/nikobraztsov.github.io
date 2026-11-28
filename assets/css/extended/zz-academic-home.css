@@ -93,3 +93,8 @@ body.list { background: var(--theme); }
 .ah-search-results li { padding: 10px 0; border-bottom: 1px solid var(--ah-line); }
 .ah-search-results a { color: var(--ah-accent); text-decoration: underline; text-underline-offset: 3px; }
 .ah-text-search[hidden], .ah-search-results[hidden], .ah-search-results li[hidden], .post-entry[hidden], .page-footer[hidden] { display: none !important; }
+
+/* Keyboard access; the link appears only on focus. */
+.site-skip-link { position: absolute; left: 12px; top: 8px; z-index: 100; transform: translateY(-200%); padding: 10px 14px; background: var(--theme); color: var(--primary); border: 2px solid var(--ah-accent); }
+.site-skip-link:focus { transform: none; }
+main:focus-visible { outline: 2px solid var(--ah-accent); outline-offset: -2px; }

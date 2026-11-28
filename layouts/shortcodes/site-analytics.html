@@ -1,0 +1,13 @@
+{{- if hugo.Data.analytics14.enabled -}}
+<section aria-labelledby="site-analytics">
+{{- if eq .Page.Lang "ru" }}
+<h2 id="site-analytics">Аналитика посещаемости</h2>
+<p>Для оценки посещаемости этого сайта используется GoatCounter. Сервис формирует статистику просмотров, источников перехода, стран, устройств и нажатий на некоторые ссылки к научным материалам. IP-адрес используется сервисом при обработке запроса, в частности для определения страны. Аналитика не использует отслеживающие cookies. Подробнее: <a href="https://www.goatcounter.com/help/privacy">политика конфиденциальности GoatCounter</a>.</p>
+<p>Чтобы исключить свой браузер из статистики, добавьте <code>#toggle-goatcounter</code> к адресу главной страницы и перезагрузите ее; сервис предложит переключить учет посещений. По вопросам аналитики можно написать мне по указанной выше почте.</p>
+{{- else }}
+<h2 id="site-analytics">Website analytics</h2>
+<p>This site uses GoatCounter to understand readership. It provides statistics on page views, referral sources, countries, devices and clicks on selected research links. The service processes IP addresses, including to determine country. Analytics does not use tracking cookies. See the <a href="https://www.goatcounter.com/help/privacy">GoatCounter privacy policy</a> for details.</p>
+<p>To exclude your browser from the statistics, append <code>#toggle-goatcounter</code> to the home page URL and reload it; the service will offer to toggle counting. Contact me at the email address above with questions about analytics.</p>
+{{- end }}
+</section>
+{{- end -}}

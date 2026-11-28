@@ -11,10 +11,10 @@
       <p class="ah-aff">{{ $d.affiliation }}</p>
       <p class="ah-lead">{{ $d.intro }}</p>
       <div class="ah-links" aria-label="{{ $d.profiles_label }}">
-        {{- range $d.profiles }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
+        {{- range $d.profiles }}<a href="{{ .url }}"{{ if or (eq .url "/cv.pdf") (eq .url "/cv-ru.pdf") }} data-goatcounter-click="cv-{{ $.Lang }}" data-goatcounter-title="CV · {{ $.Lang }}"{{ end }}>{{ .label }}</a>{{ end }}
       </div>
     </div>
-    <img class="ah-portrait" src="{{ "/picture.jpeg" | relURL }}" width="176" height="176" alt="{{ $d.name }}" fetchpriority="high">
+    <img class="ah-portrait" src="{{ "/images/profile-528.jpg" | relURL }}" width="176" height="176" alt="{{ $d.name }}" fetchpriority="high">
   </div>
   <section class="ah-section" aria-labelledby="ah-research-title">
     <div class="ah-section-head"><h2 id="ah-research-title">{{ $d.research_heading }}</h2><a href="{{ $d.research_url }}">{{ $d.research_all }} <span aria-hidden="true">→</span></a></div>
@@ -23,12 +23,12 @@
         <p class="ah-meta">{{ $d.feature.meta }}</p>
         <h3><a href="{{ $d.feature.url }}">{{ $d.feature.title }}</a></h3>
         <p>{{ $d.feature.description }}</p>
-        <div class="ah-links"><a href="{{ $d.feature.url }}">{{ $d.project_link }}</a><a href="{{ $d.feature.code }}">GitHub</a></div>
+        <div class="ah-links"><a href="{{ $d.feature.url }}">{{ $d.project_link }}</a><a href="{{ $d.feature.code }}" data-goatcounter-click="github-abm-{{ $.Lang }}" data-goatcounter-title="ABM code · {{ $.Lang }}">{{ $d.feature.code_label }}</a></div>
       </div>
       {{- with $d.feature.figure }}
       <figure class="ah-figure">
-        <a href="{{ .source }}" aria-label="{{ .source_label }}"><img src="{{ .image }}" width="{{ .width }}" height="{{ .height }}" alt="{{ .alt }}" loading="lazy" decoding="async"></a>
-        <figcaption><strong>{{ .label }}</strong> {{ .caption }} <a href="{{ .source }}">{{ .source_label }}</a></figcaption>
+        <a href="{{ .source }}" aria-label="{{ .source_label }}" data-goatcounter-click="eusn-slides-{{ $.Lang }}" data-goatcounter-title="EUSN slides · {{ $.Lang }}"><img src="{{ .image }}" width="{{ .width }}" height="{{ .height }}" alt="{{ .alt }}" loading="lazy" decoding="async"></a>
+        <figcaption><strong>{{ .label }}</strong> {{ .caption }} <a href="{{ .source }}" data-goatcounter-click="eusn-slides-{{ $.Lang }}" data-goatcounter-title="EUSN slides · {{ $.Lang }}">{{ .source_label }}</a></figcaption>
       </figure>
       {{- end }}
     </article>
@@ -38,7 +38,7 @@
         <p class="ah-meta">{{ .meta }}</p>
         <h3><a href="{{ .url }}">{{ .title }}</a></h3>
         <p>{{ .description }}</p>
-        <div class="ah-links"><a href="{{ .url }}">{{ $d.project_link }}</a>{{ with .code }}<a href="{{ . }}">GitHub</a>{{ end }}</div>
+        <div class="ah-links"><a href="{{ .url }}">{{ $d.project_link }}</a>{{ with .code }}<a href="{{ . }}" data-goatcounter-click="github-faith-{{ $.Lang }}" data-goatcounter-title="Reanalysis code · {{ $.Lang }}">GitHub</a>{{ end }}</div>
       </article>
       {{- end }}
     </div>

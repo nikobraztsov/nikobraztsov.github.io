@@ -1,9 +1,17 @@
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ .Site.Params.GoogleAnalyticsID }}"></script>
+{{- $cfg := hugo.Data.analytics14 -}}
+{{- if and hugo.IsProduction $cfg.enabled (ne .Kind "404") -}}
+{{- if not (findRE `^[a-z0-9][a-z0-9-]*$` $cfg.account) -}}
+{{- errorf "GoatCounter: set a valid account name in data/analytics14.json" -}}
+{{- end -}}
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', '{{ .Site.Params.GoogleAnalyticsID }}');
+window.goatcounter = {
+    no_onload: location.hostname !== 'nikitaobraztsov.com' && location.hostname !== 'www.nikitaobraztsov.com',
+    path: function (p) { return p.split(/[?#]/)[0]; },
+    referrer: function (r) {
+        if (!r) return '';
+        try { return new URL(r).origin; } catch (_) { return ''; }
+    }
+};
 </script>
+<script data-goatcounter="https://{{ $cfg.account }}.goatcounter.com/count" defer src="https://gc.zgo.at/count.js"></script>
+{{- end -}}

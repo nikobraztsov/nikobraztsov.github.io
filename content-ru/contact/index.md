@@ -31,3 +31,5 @@ description: "Контактная информация"
 **Инстаграм** [@nikita_religioved](https://www.instagram.com/nikita_religioved/)
 
 **Телеграм-канал** [@Никита Образцов](https://t.me/nikitaobraztsov)
+
+{{< site-analytics >}}
