@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 
 class Page(HTMLParser):
     def __init__(self):
-        super().__init__(); self.lang=''; self.canonical=[]; self.alternates=[]; self.scripts=[]; self.images=[]; self.redirect=False; self.ids=[]
+        super().__init__(); self.lang=''; self.canonical=[]; self.alternates=[]; self.scripts=[]; self.styles=[]; self.images=[]; self.redirect=False; self.ids=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if a.get('id'): self.ids.append(a['id'])
@@ -17,6 +17,7 @@ class Page(HTMLParser):
         if tag=='link' and a.get('rel')=='canonical': self.canonical.append(a.get('href',''))
         if tag=='link' and a.get('rel')=='alternate' and a.get('hreflang'): self.alternates.append((a['hreflang'],a.get('href','')))
         if tag=='script' and a.get('src'): self.scripts.append(a['src'])
+        if tag=='link' and a.get('href') and 'stylesheet' in a.get('rel','').split(): self.styles.append(a['href'])
         if tag=='img': self.images.append(a)
 
 def audit(root, analytics_expected=False):
@@ -36,8 +37,9 @@ def audit(root, analytics_expected=False):
         trackers=sum('gc.zgo.at/count.js' in s for s in p.scripts)
         expected_trackers=int(analytics_expected and rel not in ('404.html','ru/404.html'))
         if trackers!=expected_trackers: errors.append(f'{rel}: GoatCounter scripts {trackers}, expected {expected_trackers}')
+        if rel in ('index.html','ru/index.html','research/index.html','ru/research/index.html'):
+            if any('katex' in s.lower() for s in p.scripts+p.styles): errors.append(f'{rel}: unnecessary KaTeX')
         if rel in ('index.html','ru/index.html'):
-            if any('katex' in s for s in p.scripts): errors.append(f'{rel}: unnecessary KaTeX')
             if not any(a.get('src','').endswith('/images/profile-528.jpg') for a in p.images): errors.append(f'{rel}: reduced portrait missing')
         duplicates=[x for x,c in Counter(p.ids).items() if c>1]
         if duplicates: notices.append(f'{rel}: duplicate ids {duplicates}')

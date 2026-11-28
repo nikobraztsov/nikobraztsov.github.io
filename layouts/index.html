@@ -27,8 +27,8 @@
       </div>
       {{- with $d.feature.figure }}
       <figure class="ah-figure">
-        <a href="{{ .source }}" aria-label="{{ .source_label }}" data-goatcounter-click="eusn-slides-{{ $.Lang }}" data-goatcounter-title="EUSN slides · {{ $.Lang }}"><img src="{{ .image }}" width="{{ .width }}" height="{{ .height }}" alt="{{ .alt }}" loading="lazy" decoding="async"></a>
-        <figcaption><strong>{{ .label }}</strong> {{ .caption }} <a href="{{ .source }}" data-goatcounter-click="eusn-slides-{{ $.Lang }}" data-goatcounter-title="EUSN slides · {{ $.Lang }}">{{ .source_label }}</a></figcaption>
+        <a href="{{ .source }}" aria-label="{{ .source_label }}"><img src="{{ .image }}" width="{{ .width }}" height="{{ .height }}" alt="{{ .alt }}" loading="lazy" decoding="async"></a>
+        <figcaption><strong>{{ .label }}</strong> {{ .caption }} <a href="{{ .source }}">{{ .source_label }}</a></figcaption>
       </figure>
       {{- end }}
     </article>

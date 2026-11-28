@@ -7,7 +7,7 @@ translationKey: "talks"
 ## Conference presentations
 
 **The Operationalisation of Religiosity as an Unresolved Problem in Contemporary Religious Studies: A Computational Perspective**
-IX Congress of the Russian Religious Studies Society, 15 October 2026.
+IX Congress of the Russian Religious Studies Society, 15 October 2026. [Research report](/news/news-rro-congress-en/) · [Slides (PDF)](/docs/religiosity-slides.pdf)
 
 **Agent-Based Modelling in the Sociology of Religion: Possibilities and Limits of the Method**
 All-Russian roundtable on methodological strategies for the study of religiosity, Kazan, 9 October 2026.
@@ -18,7 +18,7 @@ All-Russian roundtable on methodological strategies for the study of religiosity
 
 [Slides →](/docs/EUSN.pdf)
 
-EU SPb Computational Social Science conference (CSS 2026), St. Petersburg, April 2026. [About the conference](https://cssconference.eusp.org/)
+**Conference on Computational Social Sciences (CSS 2026)** — European University at St. Petersburg, 14–16 May 2026. [Conference website](https://cssconference.eusp.org/eng)
 
 **Structural Limits of Religious Minority Resilience in Secular Society: An Agent-Based Modeling Approach**
 All-Russian Academic Conference "Studies of Religion: Past, Present, Future", Russian Religious Studies Association, online, April 2026. [Certificate (in Russian) →](/docs/spring-2026.pdf)

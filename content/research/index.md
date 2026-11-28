@@ -7,6 +7,8 @@ draft: false
 
 My research focuses on social influence in networks. I am particularly interested in how patterns of interaction among individuals shape the persistence of beliefs and practices within communities, and what information about social ties we need to predict these outcomes.
 
+**Projects:** [Social networks and practice persistence](#network-persistence) · [Religiosity in research literature](#religiosity-measurement) · [Reanalysis of a religiosity measure](#religiosity-reanalysis)
+
 <span id="network-persistence"></span>
 
 ## Current project: Network characteristics and the persistence of social practices
@@ -23,11 +25,15 @@ I investigate whether these additional characteristics of ties improve our abili
 2. **Weighted exposure:** information about the frequency and strength of interactions.
 3. **Social context:** information about the settings in which interactions take place and how exposure is distributed across them.
 
+![Three levels of network information](/images/research/network-information-en.svg)
+
+*Conceptual diagram of the three model variants. Focus ties can represent family or community contacts; open ties can represent contacts at school or work. The illustration uses a fixed example topology for clarity.*
+
 ### Methods
 
 I use agent-based modelling to vary network characteristics and mechanisms of social influence in controlled simulation experiments. The model represents a practice on a continuous scale and includes individual commitment, allowing repeated interactions to affect both practice and commitment under specified assumptions. The implementation is in Python, using Mesa, NetworkX and NumPy.
 
-The analysis compares predictive models using progressively richer network information. I am interested in whether additional information improves prediction on held-out simulation runs and under which model conditions it matters. The project draws on research in opinion dynamics, homophily, complex contagion and analytical sociology.
+The experimental design compares predictive models using progressively richer network information. Held-out simulation runs are used to assess predictive performance and the contribution of additional information. A related strand investigates recovery of model parameters from simulated longitudinal network data. The project draws on research in opinion dynamics, homophily, complex contagion and analytical sociology.
 
 My work on the unweighted model also includes parameter sweeps, ablation experiments, mean-field and fixed-network baselines, and sensitivity analysis. I have examined minority shares ranging from 2% to 50% in block and growing networks.
 
@@ -35,7 +41,7 @@ My work on the unweighted model also includes parameter sweeps, ablation experim
 
 ### Preliminary findings and limitations
 
-In an earlier, unweighted version of the model, I found that changes in cross-group connectivity could produce substantial differences in the persistence of religious commitment. I presented this proof of concept at EUSN 2026. My current work extends this approach to investigate weighted and context-dependent ties.
+The EUSN experiments showed a strong association between cross-group connectivity and the persistence of religiosity under the simulated conditions.
 
 In subsequent experiments, much of the apparent effect of group size depended on how the probability of cross-group ties was parameterised. The local proportion of in-group neighbours was a useful predictor of persistence, with a threshold around 0.85 in the specifications examined. The threshold depends on the simulation conditions.
 
@@ -59,7 +65,9 @@ For my August 2026 presentation, I used a stochastic block model with 500 agents
 
 ## Measuring religiosity in research literature
 
-In a separate project, I examine how religiosity is conceptualised across research fields. In October 2026 I presented a bibliometric analysis of 36,515 OpenAlex records and a text analysis of 29,386 documents with English-language abstracts. The analysis identifies eight overlapping semantic regions. Manual coding of articles will assess how measurement strategies vary across these regions.
+*Independent research, 2025–present.*
+
+I examine how religiosity is conceptualised across research fields. In October 2026 I presented a bibliometric analysis of 36,515 OpenAlex records and a text analysis of 29,386 documents with English-language abstracts. Using TF-IDF, truncated SVD and k-means, I identified eight overlapping semantic regions. Manual coding of articles will assess how measurement strategies vary across these regions.
 
 [Research presentation and description](/news/news-rro-congress-en/) · [Slides (Russian, PDF)](/docs/religiosity-slides.pdf)
 
@@ -71,13 +79,15 @@ Related research: [Rainero and Luijkx (2026)](https://doi.org/10.1111/jssr.70033
 
 *Course project in survey methodology, European University at St. Petersburg, March–May 2026.*
 
-I reanalysed the open replication data of Rainero, Stolz and Luijkx (2026) on religiosity and researchers’ judgements of secularization. I examined the dimensionality and reliability of the religiosity scale, separated belief and practice into subscales, and estimated logistic regression models with author-clustered standard errors and average marginal effects. The two subscales were strongly correlated (r = 0.83); a direct test of coefficient equality did not distinguish their effects in this analysis.
+I reanalysed the open replication data of Rainero, Stolz and Luijkx (2026), covering 949 articles by 703 authors, on religiosity and researchers’ judgements of secularization. I examined the dimensionality and reliability of the religiosity scale, separated belief and practice into subscales, and estimated logistic regression models with author-clustered standard errors and average marginal effects. The two subscales were strongly correlated (r = 0.83); direct tests of coefficient equality yielded p ≈ 0.35 for both outcomes.
 
 [Analysis code on GitHub](https://github.com/nikobraztsov/faith-factor-reanalysis) · [Original article (DOI)](https://doi.org/10.15195/v13.a7) · [Replication data (OSF)](https://osf.io/vcxnk/)
 
 ## Selected research presentations
 
-**European Conference on Social Networks (EUSN 2026)** — Norrköping, Sweden, 11–15 August 2026 (remote presentation). Earlier model of network structure and religious resilience. [Slides (PDF)](/docs/EUSN.pdf) · [Conference programme (PDF)](/docs/EUSN_Program.pdf)
+**IX Congress of the Russian Religious Studies Society** — 15 October 2026. The operationalisation of religiosity in contemporary religious studies. [Research report](/news/news-rro-congress-en/) · [Slides (PDF)](/docs/religiosity-slides.pdf)
+
+**European Conference on Social Networks (EUSN 2026)** — Norrköping, Sweden, 11–15 August 2026 (remote presentation). Network segregation and religious resilience. [Slides (PDF)](/docs/EUSN.pdf) · [Conference programme (PDF)](/docs/EUSN_Program.pdf)
 
 **ML PSA Lab seminar** — June 2026. Presentation on intergroup connectivity and religious resilience. [Transcript](/texts/seminar-en/)
 

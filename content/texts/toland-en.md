@@ -41,9 +41,9 @@ Toland grew up in a religious environment. There is a version that he was the il
 
 At sixteen, studying in Londonderry, he renounced Catholicism and converted to Presbyterianism. In 1687 he entered the University of Glasgow. In 1690, aged nineteen, he received a master's degree from the University of Edinburgh. Notes left by teachers and fellow students describe him as gifted, even brilliant, but difficult to get along with, a troublemaker. This characterisation fits his entire life.
 
-To understand him, one needs the historical frame. The 1640s saw the English Revolution, the execution of Charles I, and the rule of Oliver Cromwell — a Puritan. After the Restoration of the Stuarts in 1660, the Church of England reasserted its dominant position and nonconformists faced various restrictions. In 1688, the Glorious Revolution brought William of Orange to power: the deposed James II was not executed but allowed to emigrate in peace, a unique case in world history. In 1689, the Toleration Act was passed — but only for nonconformists. Catholics and certainly atheists received no religious freedoms whatsoever.
+The English Revolution and the execution of Charles I in 1649 were followed by the Commonwealth and Cromwell’s Protectorate. After the Restoration in 1660, religious nonconformists faced restrictions. James II fled to France during the Glorious Revolution of 1688. The Toleration Act of 1689 extended limited freedom of worship to certain Protestant dissenters, excluding Catholics and those who rejected the Trinity.
 
-Toland found himself in opposition to everything simultaneously: to Catholicism, to the established Church of England, and to the monarchy. He was a republican in a thoroughly monarchical country. It is easy to be in opposition when millions march alongside you. It is hard when you are alone. This is both the fascination and the tragedy of Toland's figure.
+Toland was a republican thinker whose political commitments included support for the Protestant succession and reform of the established church. Justin Champion’s study of his political writings places these commitments within the post-Revolution settlement.
 
 ## Christianity not Mysterious
 
@@ -59,35 +59,35 @@ In this sense Toland was a Carl Sagan or James Randi of his age: a debunker of s
 
 He remained, however, firmly on Christian ground, and in the same book denounced atheists. The New Atheists (Dawkins, Harris) would say that faith and reason are fundamentally incompatible. Toland's position was the opposite: rightly understood, Christianity is the religion of reason. Faith and reason are not opposed.
 
-The reception was predictable. The book was burned by the Irish parliament as blasphemous. Toland himself was ordered arrested but managed to flee to England in time. England offered no warm welcome either — the Toleration Act did not cover someone with his level of heterodoxy.
+In 1697 the Dublin grand jury condemned the book and the Irish House of Commons ordered its public burning. A warrant was issued for Toland’s arrest, and he left Ireland.
 
 ## Letters to Serena
 
-Around the turn of the century Toland travelled through Europe and encountered Princess Sophia Charlotte, later Queen of Prussia and grandmother of Frederick the Great. She was an intellectually cultivated figure, in correspondence with Leibniz. From his letters to her, Toland assembled another major work: the Letters to Serena.
+In Berlin Toland met Sophia Charlotte, queen of Prussia, to whom he addressed three of the *Letters to Serena* (1704). The remaining two letters concern Spinoza and the nature of matter.
 
 This is the book that generated particular enthusiasm among Soviet historians of philosophy — and the reason is clear.
 
-Since Aristotle, and then through the reception of Aquinas in Western European thought, the central argument for the existence of god had been grounded in the derived character of motion: if the world entered into motion, that motion had a starting point, and that starting point is god. The cosmological argument, the argument from the prime mover, and so on. Even Spinoza acknowledged that this problem was difficult to resolve within the framework of his monism.
+The argument from motion in Aristotle and Aquinas concerns the dependence of change on a mover. Aquinas’s first way is compatible with an eternal created universe and does not require a temporal beginning.
 
-Toland takes a step beyond Spinoza. Motion, he says, is an inherent attribute of matter. Matter moves by its own nature. Accept this premise and take one further logical step, and god is no longer required by the picture.
+In the fourth and fifth of the *Letters to Serena*, Toland criticises Spinoza and argues that motion belongs to the nature of matter.
 
-Toland does not take that final step. Soviet scholars explained this as fear: an atheist at heart, simply afraid of the consequences. Western scholars have suggested otherwise: Toland was genuinely rooted in the Christian tradition and could not imagine atheism for himself. He continued to denounce atheists as morally deficient throughout his career. Which interpretation one accepts depends substantially on the ideology one brings to the text.
+The relationship between Toland’s naturalism and his religious commitments is contested. His writings also show an interest in institutional religious reform. In 1705 he publicly used the term “pantheist” of himself.
 
-Regardless, it is in the Letters to Serena that Toland laid the foundations of European materialism. Diderot, Voltaire, Rousseau — the entire great constellation of French philosophes drew on this source.
+The *Letters to Serena* are significant in the history of early modern materialism.
 
 The Letters are also worth reading for their literary qualities: Toland is underrated as a writer. The book is available in Russian translation.
 
 ## Spiritual Evolution: From Catholicism to Deism
 
-Toland's spiritual trajectory is worth tracing: Catholicism in childhood, then Presbyterianism, then deism.
+His religious trajectory includes a Catholic upbringing, Presbyterian affiliations and a public embrace of Anglicanism in 1704. His philosophical work developed deistic and pantheistic themes.
 
 Deism: the recognition of god as the supreme originating principle, who created the world and gave it laws, but without attributing to him the specific characteristics and ongoing interventions that traditional monotheistic religions posit. Deism resolves an obvious difficulty: if tens of thousands of Christian denominations each have their own god, then all but one must have the wrong one. The deist says: god exists, but his nature is not as any confession describes it.
 
-In his final substantial work, the Pantheisticon (written in Latin), some scholars see a transition to pantheism. I do not share this reading — it reads more as an exploration than as a positive declaration of position.
+His Latin *Pantheisticon* (1720) describes the practices of a philosophical fellowship. The work belongs to his later exploration of pantheist ideas.
 
 ## Final Years
 
-After his European travels, Toland bought a house in Surrey but eventually fell into serious debt, sold it, and found lodging with a working family in exchange for assistance. He suffered from numerous ailments: jaundice, rheumatism of the hip, severe toothache, persistent vomiting and gastrointestinal problems. The medicine of the day was deeply questionable even by contemporary standards — Hahnemann's homeopathy, invented after Toland's death, was considered a progressive method.
+Toland spent his final years in financial difficulty and suffered from a range of illnesses.
 
 Through all of this he retained his humour and clarity of spirit. He wrote the inscription for his own gravestone.
 
@@ -97,9 +97,9 @@ A great person combined with a great tragedy is more than simply a great person.
 
 ## Posthumous Reception
 
-After his death, Toland remained in obscurity for many decades. Soviet historiography was the first to recover his name and actively publish his texts — because for a materialist worldview, he provided ideologically useful historical grounding. Soviet scholars worked hard to present him as a latent atheist, as they did with Spinoza. The key works are Boris Meerovsky's monograph and Bolin's preface to the collected works. If one reads these texts skipping the citations of Marx and Engels, which appear every couple of pages, they are competent and genuinely informative pieces of scholarship. Soviet historiography, for all its ideological loading, was professionally serious.
+Toland attracted scholarly attention well before the Soviet period. Soviet historians of philosophy gave his naturalism and materialism particular prominence. Boris Meerovsky’s work is an example of this tradition.
 
-In the 1960s interest in Toland revived in the West as well. Justin Champion's political biography, which reads Toland as a republican figure in the politics of his time, is particularly worth noting.
+Modern scholarship includes Justin Champion’s *Republican Learning* (2003), a study of Toland’s political and religious thought.
 
 My own interest, coming from the history of religion, is primarily in his views on religion and his influence on the subsequent history of thought.
 
@@ -108,3 +108,7 @@ My own interest, coming from the history of religion, is primarily in his views 
 John Toland was an outstanding thinker who substantially shaped the development of Continental materialist philosophy in the eighteenth and nineteenth centuries and made a major contribution to the tradition of critical thinking. He wrote because he could not help writing — even in the most difficult circumstances. That seems to me to deserve recognition and careful study.
 
 Subsequent lectures in this series will cover Anthony Collins and other figures in the history of freethought.
+
+---
+
+*Sources checked in November 2026:* [Dictionary of Irish Biography, “Toland, John”](https://www.dib.ie/biography/toland-john-a8584); [Justin Champion, Republican Learning (2003)](https://academic.oup.com/manchester-scholarship-online/book/21388); [Letters to Serena (1704), Folger Shakespeare Library](https://catalog.folger.edu/record/746208); [Thomas Aquinas, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aquinas/).

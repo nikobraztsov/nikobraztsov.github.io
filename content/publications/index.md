@@ -16,7 +16,9 @@ I examine the applicability of belonging without believing to Russian Orthodox i
 
 ## Research in progress
 
-**Network characteristics and the persistence of social practices** — Master's research, European University at St. Petersburg, 2025–2027. Earlier results were presented at EUSN 2026 and CSS 2026. [Project overview](/research/) · [EUSN slides (PDF)](/docs/EUSN.pdf)
+**Network characteristics and the persistence of social practices** — Master's research, European University at St. Petersburg, 2025–2027. [Project overview](/research/#network-persistence) · [Model code](https://github.com/nikobraztsov/abm-secularization) · [EUSN slides (PDF)](/docs/EUSN.pdf)
+
+**Measuring religiosity in research literature** — independent project, 2025–present. [Project overview](/research/#religiosity-measurement) · [October 2026 presentation (PDF)](/docs/religiosity-slides.pdf)
 
 ## Master's thesis
 
@@ -32,7 +34,9 @@ I examine the applicability of belonging without believing to Russian Orthodox i
 
 ## Selected coursework
 
-European University at St. Petersburg, 2025. These texts were written as course assignments.
+European University at St. Petersburg, 2025–2026.
+
+- **Reanalysis of a published religiosity measure** (2026). Survey methodology. [Project and results](/research/#religiosity-reanalysis) · [Replication code](https://github.com/nikobraztsov/faith-factor-reanalysis)
 
 - **Why Do Young People with Higher Education Deconvert from Religion More Often?** Introduction to Analytical Sociology. [English (PDF)](/docs/deconversion-en.pdf) · [Russian (PDF)](/docs/deconversion.pdf)
 - **Does a Secular Course in Religious Studies Reduce Religiosity? A Proposed Randomised Experiment.** Introduction to Causality. [Essay (PDF)](/docs/causality-en.pdf)

@@ -18,11 +18,11 @@ Today we look at one of the most important court cases in the history of America
 
 ## How It Started
 
-In October 2004, the Dover Area School Board voted six to three to require that a statement about Intelligent Design be read to ninth-grade biology students alongside the teaching of evolution. The statement told students that evolution is "a theory, not a fact," and that Intelligent Design offered an alternative explanation for the origins of life.
+On 18 October 2004, the Dover Area School Board voted six to three to amend the biology curriculum to introduce intelligent design (ID). A subsequent statement for ninth-grade students questioned the status of evolutionary theory and directed students to a book about ID.
 
-A brief epistemological note is necessary here. Setting "theory" against "fact" in this way is a category error. When proponents of Intelligent Design say evolution is "just a theory," they reveal a fundamental misunderstanding of how science works. A scientific theory is not a guess or a hunch. It is an organised body of empirical data explained in the most logical and coherent way available. Proposing as an alternative to scientific theory something without empirical support is not an act of intellectual humility — it is a substitution of terms.
+A scientific theory provides a well-supported explanation of observations and can incorporate facts, laws and tested hypotheses. The everyday use of the word “theory” to mean a guess leads to confusion about the status of evolution.
 
-The school also arranged for students to have access to a book called *Of Pandas and People*, donated by an "anonymous" source later identified as a member of the school board.
+The board arranged for copies of *Of Pandas and People* to be available to students. The purchase was funded by donations raised through board member William Buckingham’s church and channelled through another board member’s family.
 
 ## What Is Intelligent Design
 
@@ -32,9 +32,9 @@ The core of the idea is a claim about complexity: living organisms are so intric
 
 ## The Lawsuit
 
-After the disclaimer policy was introduced, a group of parents objected. Tammy Kitzmiller and ten other families filed suit, supported by the American Civil Liberties Union (ACLU). The case reached the United States District Court for the Middle District of Pennsylvania.
+Eleven parents, including Tammy Kitzmiller, filed suit in December 2004, with support from the American Civil Liberties Union (ACLU) and other counsel. The case was heard by the United States District Court for the Middle District of Pennsylvania.
 
-The central legal problem: taxpayer money was being used in public schools to present a religious worldview rather than a scientific one. This violates the Establishment Clause of the First Amendment to the Constitution, which prohibits the government from promoting religion. The legal precedent was clear — in Edwards v. Aguillard (1987), the Supreme Court had already struck down the mandatory teaching of creationism in Louisiana public schools.
+The plaintiffs challenged the curriculum policy under the Establishment Clause of the First Amendment. In Edwards v. Aguillard (1987), the Supreme Court had invalidated a Louisiana law requiring creation science to be taught whenever evolution was taught.
 
 ## The Judge
 
@@ -42,7 +42,7 @@ The case was assigned to Judge John E. Jones III — a conservative Republican, 
 
 ## The Arguments
 
-The plaintiffs argued that Intelligent Design is not science and therefore cannot be taught in public schools. Their strongest piece of evidence was the history of *Of Pandas and People* itself. Philosopher of science Barbara Forrest showed the court earlier drafts of the book. The word "creationism" appeared hundreds of times in those drafts. Immediately after the Supreme Court banned creationism from public schools in 1987, the authors had simply replaced "creationism" with "intelligent design" — a mechanical text substitution with no change in content. The relabeling was caught in the manuscript record.
+The plaintiffs traced the religious origins of intelligent design. Barbara Forrest examined successive drafts of *Of Pandas and People*. The terminology changed after the Supreme Court’s 1987 Edwards ruling, while the central definition of the concept remained substantially the same.
 
 The defense tried to establish that Intelligent Design was a legitimate scientific theory. The familiar argument returned: evolution is "just a theory," there are "gaps in Darwin's theory," there is legitimate scientific controversy here.
 
@@ -52,22 +52,28 @@ But this logic, if accepted, would have no stopping point. Why not also teach fl
 
 The trial lasted six weeks, from September 26 to November 4, 2005. On December 20, 2005, Judge Jones issued a 139-page ruling entirely in favour of the plaintiffs.
 
-The court's question was not whether Intelligent Design is true. A claim can be true but unscientific, or scientific but wrong. The question was about its status: does it qualify as science?
+The court examined the scientific status of ID as part of its inquiry into the constitutionality of the school board’s policy.
 
-Jones concluded that Intelligent Design is "a mere re-labeling of creationism" that "cannot uncouple itself from its creationist, and thus religious, antecedents." He grounded this in two arguments.
+Jones concluded that ID retained its creationist roots and identified three problems with its scientific status:
 
-**First: no recognition by the scientific community.** There are no peer-reviewed publications supporting Intelligent Design in reputable scientific journals. All its literature appears in publications created specifically for this purpose, where proponents cite each other and generate the appearance of a scientific consensus that does not exist.
+**First: appeals to supernatural causation.** The court found that ID departed from methodological naturalism, the practice of seeking explanations that can be investigated scientifically.
 
-**Second: non-falsifiability.** Karl Popper argued that for a claim to be scientific, it must in principle be possible to show it wrong. Intelligent Design appeals to a supernatural agent whose existence cannot be tested by scientific methods. A supernatural explanation may turn out to be true — but that does not make it scientific.
+**Second: the argument from irreducible complexity.** Criticisms of evolution offered in support of ID failed to establish a positive scientific explanation.
+
+**Third: the evidential record.** The court found an absence of an adequate experimental research programme and scientific acceptance of ID at the time of trial. This conclusion concerns the evidence heard in 2005.
 
 The board members were also found to have lied under oath about their motivations. Jones described their conduct as an example of "breathtaking inanity."
 
-The school district was permanently enjoined from teaching Intelligent Design in science classes and ordered to pay over two million dollars in legal fees.
+The court permanently enjoined the district from maintaining its ID policy. In the subsequent fee proceedings, the court approved approximately $2 million in fees and costs; the plaintiffs’ counsel agreed to accept $1 million.
 
 ## Why This Matters
 
-The decision was a decisive defeat for the Intelligent Design movement, and attempts to introduce it into American public schools became significantly rarer afterwards.
+The decision was a major legal defeat for the intelligent design movement.
 
-The ruling did not ban Intelligent Design as an idea. Nothing prevents its discussion in churches, private settings, or online. What it banned was the teaching of a religious idea in public schools at taxpayer expense. A secular state has the right to say: this is not what we teach in our public schools.
+The injunction applied to the Dover school district. The decision has persuasive value for other courts. Discussion of ID in an appropriate historical or religious studies context raises a different question from presenting it as an alternative scientific theory in biology.
 
 That right matters because what children learn in school shapes what they believe as adults. The question of what goes into public education is not a minor procedural matter. It is a question about the kind of society we are building.
+
+---
+
+*Sources checked in November 2026:* [Kitzmiller v. Dover, 400 F. Supp. 2d 707 (2005)](https://law.justia.com/cases/federal/district-courts/FSupp2/400/707/2414073/); [National Academy of Sciences, definitions of theory and fact](https://www.ncbi.nlm.nih.gov/books/NBK230207/); [case history and fees, Americans United](https://www.au.org/how-we-protect-religious-freedom/legal-cases/cases/kitzmiller-v-dover-area-school-district/).

@@ -4,7 +4,7 @@ description: "Academic background, research interests, education and selected ac
 translationKey: "about"
 ---
 
-I am an MA student in Computational Sociology at the [European University at St. Petersburg](https://eusp.org/en/programs/magcomputationalsociology). I study social influence in networks and the persistence of beliefs and practices. [More about my research →](/research/)
+I am an MA student in Computational Sociology at the [European University at St. Petersburg](https://eusp.org/en/programs/magcomputationalsociology). I study social influence in networks and the persistence of beliefs and practices, using agent-based modelling, social network analysis and statistical analysis. [More about my research →](/research/)
 
 I have been interested in the social sciences since I was fourteen. In 2013, I won the final round of the All-Russian School Olympiad in Social Studies, which allowed me to enter Kutafin Moscow State Law University without entrance exams. I graduated with distinction in 2018. During my law degree, I became increasingly interested in the academic study of religion. I read Frazer, Eliade and Boyer, took university courses online, and eventually entered the MA programme in Religious Studies at St. Petersburg State University after winning an HSE philosophy olympiad.
 
@@ -27,7 +27,7 @@ Outside academia, I play chess and run long distances. One race I am particularl
 
 ## Education
 
-- **MA in Computational Sociology** (in progress, 2025–2027) — European University at St. Petersburg.
+- **MA in Sociology, programme in Computational Sociology** (in progress, 2025–2027) — European University at St. Petersburg. Additional master’s qualification in Applied Informatics; expected graduation in June 2027. Supervisor: Dr Evgeny Kotelnikov.
 - **MA in Religious Studies** (with distinction, 2020) — St. Petersburg State University. [MA thesis](/papers/ma-thesis-obraztsov.pdf) · [Diploma](/docs/diploma-spbu.pdf)
 - **Bachelor's degree in Law** (with distinction, 2018) — Kutafin Moscow State Law University. [Diploma](/docs/bak-diploma.pdf)
 
