@@ -26,33 +26,33 @@ A word on terminology first. What I do is secular, non-confessional religious st
 
 The most common understanding of atheism: "I don't believe in god." But questions arise immediately.
 
-What if a person lives in a culture with no concept of a single god? Ancient China, for instance, had no such concept. Is that person an atheist? Terminologically: open question.
+What if a person lives in a culture where religious ideas concern several deities, ancestors and spirits? Ancient Chinese traditions, for example, included conceptions of Heaven and Shangdi. Discussions of atheism need to specify which conceptions of divinity are at issue.
 
 What if someone doesn't believe in gods, but does believe in UFOs, the evil eye, astrology, and demons? Are they an atheist?
 
 This runs into another problem: "supernatural" is a category of our own era. For people of antiquity, for many traditional cultures, there was no break between "natural" and "supernatural." A dead ancestor did not go somewhere "beyond the veil" — they simply occupied another room of reality.
 
-There is also a useful distinction in English: *lack of belief* versus *rejection of God*. These are fundamentally different positions. The first is sometimes called atheism, the second antitheism. Terminological precision in this area is scarce.
+Contemporary literature includes a broad definition of atheism as absence of theistic belief and a narrower one as belief that gods do not exist. Antitheism denotes opposition to theism or religion and requires a separate definition.
 
 And the largest problem: religious scholars have never agreed on what religion is. The textbook definition ("a worldview based on belief in the supernatural") is inadequate for serious discussion. Atheism is therefore historically specific: when talking about atheism, one should always specify which kind.
 
 ## Antiquity: The Impious and the Godless
 
-Ancient atheism is quite different from its modern counterpart. Finding an ancient thinker who directly said "I deny the gods" is nearly impossible. Atheism took other forms, and two distinct terms were used.
+Ancient notions of godlessness arose in the context of civic cults and obligations. The surviving sources are fragmentary; accusations of impiety and a person’s philosophical beliefs require separate consideration.
 
-**The impious** (asebeis) — people who might acknowledge the gods' existence but mocked the cult. Why bring a rooster to Asclepius? Why these mysteries? The impious person is sceptical of ritual practice, but may well believe in the gods themselves.
+**Impiety** (asebeia) refers to violations of religious obligations or disrespect for established cults.
 
-**The godless** (atheoi) — those who doubt that the gods are as the majority conceive them. Or those who worship gods, but the wrong ones. This sounds like nonsense from a modern standpoint, but in antiquity it was perfectly logical. In the early centuries of Christianity, a sincere believer could be called godless simply for believing incorrectly.
+**Godlessness** (atheos) was a designation used in several senses, including accusations of denying gods or failing to honour them adequately.
 
-Godlessness was a state crime and frequently served as a tool of political settling of accounts.
+In Athens an accusation of impiety could carry serious legal consequences and intersect with political conflicts.
 
-**Anaxagoras** was expelled from Athens for the hypothesis that the sun might be simply a hot stone. That was enough.
+**Anaxagoras** explained the Sun as a red-hot body. Ancient accounts associate his departure from Athens with accusations of impiety; the circumstances and chronology of the trial remain disputed.
 
-**Socrates** is familiar to everyone, though less is known about him than people suppose. In the fifth century BCE the Athenian Assembly passed a decree against those who did not honour the gods or who studied celestial phenomena. Socrates was sentenced to death by poison. As he died, he asked that a rooster be brought to Asclepius — the sign of recovery. Either black humour, or an expression of belief that in shedding the body he was joining something higher. He was, in any case, a believing man. He was prosecuted for criticising the dominant cults, not for unbelief as such.
+**Socrates** was convicted in Athens in 399 BCE on charges of failing to acknowledge the city’s gods, introducing new divine entities and corrupting the young (Apology 24b). According to the Phaedo (118a), shortly before his death he reminded his companions of a debt of a cock to Asclepius. The meaning of these words remains debated.
 
-**Protagoras**, the founding relativist ("man is the measure of all things"), was expelled. In that stratified society, expulsion was the equivalent of civic death. The Cambridge scholar Tim Whitmarsh has argued in his book that unbelief in the gods was a legitimate practice in antiquity — a contested but interesting claim.
+**Protagoras** is known for the formula “man is the measure of all things” and a fragment expressing uncertainty about the existence of gods. Later accounts report his expulsion and the burning of his books; their historical reliability is debated. Tim Whitmarsh’s Battling the Gods explores the diversity of ancient unbelief.
 
-**Diagoras** came closest of anyone to what we today call atheism, which is why he is treated as the symbol of ancient atheism. He mocked the mysteries mercilessly, received both charges — impiety and godlessness. When his death sentence was read, he addressed the gods: "If you exist — save me." Then he fled.
+**Diagoras of Melos** is one of the best-known ancient figures labelled godless. Ancient sources associate him with accusations of impiety and flight from Athens. Details of his beliefs and many anecdotes about him remain uncertain.
 
 **Euhemerus** gave his name to a whole approach — Euhemerism. He read mythology historically: Zeus is a projection of some great man of antiquity who was deified after his death. A rational, earthly explanation for the origin of belief in gods. In some sense a forerunner of the modern sociology of religion.
 
@@ -64,63 +64,63 @@ His argument: if gods exist, we are insects to them. Does a person take an inter
 
 In this sense Epicurus was the Carl Sagan of his time: a destroyer of superstitions, a critic of irrational fear.
 
-Calling him godless by modern standards is like calling a teetotaller an alcoholic. His "godlessness" was godlessness in the ancient sense: he believed in different gods than the majority did.
+In the Letter to Menoeceus, Epicurus affirms the existence of gods and rejects conventional views of their intervention in human affairs. Scholars debate the precise interpretation of his theology.
 
-The most famous follower of Epicurus was **Titus Lucretius Carus**, writing in Rome. He sought a rational explanation for the origin of religion and located it in fear of higher powers. Contemporary cognitive religious studies disagrees: religion is more likely evolutionarily conditioned than born of deception or fear. Believing that a tiger might spring from behind a bush is evolutionarily advantageous. Pascal Boyer's *Religion Explained* is a good entry point.
+The best-known follower of Epicurus is **Titus Lucretius Carus**. In On the Nature of Things he connects religious fear with misunderstanding natural phenomena. Contemporary cognitive science of religion investigates mechanisms behind the formation and transmission of religious ideas, including agency detection. Pascal Boyer’s Religion Explained is a useful introduction.
 
-Epicurus's reputation is unfairly poor. "Epicurean" today conjures a portly hedonist basking in bodily pleasures. In fact, for Epicurus himself the highest pleasure was friendly conversation. His *tetrapharmakos* (four remedies) was a programme for liberation from four main fears, including fear of the gods and fear of death. The earliest Christians denounced Epicurus with particular ferocity — which is itself a kind of tribute.
+Epicurus’s reputation is unfairly poor. “Epicurean” today conjures a portly hedonist. Epicurus valued friendship, tranquillity and freedom from suffering. The Epicurean fourfold remedy (tetrapharmakos) summarises four ideas: gods need not be feared, death is nothing to fear, good is attainable, and suffering is bearable.
 
 ## The Middle Ages and the Renaissance
 
-Open atheism is absent from the Middle Ages altogether. In the Renaissance — almost entirely. The Inquisition was most active precisely in these periods. Religious freedom was a very distant prospect.
+Evidence of open unbelief in medieval Europe is scarce and often comes from polemical or judicial sources. Religious institutions and legal restrictions shaped opportunities for public expression of belief.
 
 Here the more accurate term is **freethought**: a critical stance towards religious institutions or specific religious claims, not necessarily implying unbelief.
 
-**Duns Scotus** allowed that matter might be capable of thought. The suggestion alone was an act of freethinking.
+**Duns Scotus** investigated the limits of rational demonstration in theology within medieval scholasticism.
 
-**Pierre Abélard** — an early medieval freethinker, though with significant qualification.
+**Peter Abelard** (1079–1142) developed dialectical approaches to theological questions.
 
-**Averroes** transmitted Aristotle to the Arabic world and can be considered a proto-freethinker, not an atheist.
+**Averroes** was a major commentator on Aristotle within Islamic philosophy; his works strongly influenced Latin scholasticism.
 
 **Lorenzo Valla** is best known as the founder of critical philology: he demonstrated the forgery of the Donation of Constantine, the document that had legitimised the Church's precedence over secular authorities. He was a Christian, but shared elements of Epicurean thought — something that became at least conceivable in the Renaissance.
 
 **Tommaso Campanella**, author of *The City of the Sun*, spent twenty-seven years in prison for an anti-Spanish conspiracy. His book *Atheism Conquered* gave Soviet historians the strange opportunity to argue that the author of *Atheism Conquered* was himself a secret atheist — on the grounds that he presented atheist arguments with too much sympathy before refuting them. He was also an enthusiastic astrologer. Such were the "atheists" of the Renaissance.
 
-On the **Soviet historiographical tradition**: it worked tirelessly to classify as latent atheists anyone who looked at religion even slightly sideways. The scholar Voronitsyn wrote of Thomas More — the author of *Utopia*, Archbishop of Canterbury, and a man who went to his death rather than betray the Catholic Church — that "More related to religion in a twofold manner, as a politician, as a representative of the trading English bourgeoisie." Spinoza received the same treatment, though Spinoza would have been appalled to be called an atheist. He was a pantheist of deep personal spirituality.
+A tradition in Soviet historiography sought precursors of atheism among critics of religious institutions. Historical precision matters here: Thomas More, author of Utopia, was Lord Chancellor of England and remained Catholic. The relationship between Spinoza’s philosophy, atheism and pantheism also requires separate analysis.
 
-On **Giordano Bruno**: his bust stands in Moscow's Museum of Cosmonautics beside Kepler and Copernicus, which is a historical absurdity. Bruno was burned for theological heterodoxy and heresy, not for astronomical claims. He was a neo-Pythagorean. The myth that the Church burned scientists for doing science is persistent and false.
+**Giordano Bruno** was condemned for heresy by the Roman Inquisition and executed in 1600. The proceedings concerned theological and cosmological ideas, including the plurality of worlds. The complete final list of charges has not survived, making a single-cause account unwarranted.
 
-## The French Enlightenment: The First Open Atheists
+## The French Enlightenment: public criticism of religion
 
-The Enlightenment in France finally produces genuine atheists in the modern sense.
+In eighteenth-century France, influential writings openly defended materialism and atheism.
 
-**Voltaire** was not an atheist. "Crush the infamous thing" referred to the Catholic Church as an institution, not to god. "If god did not exist, it would be necessary to invent him" — he affirmed god's existence. A deist and a freethinker, not an atheist.
+**Voltaire** held deistic views. His celebrated slogan “Crush the infamous thing” targets superstition, fanaticism and religious intolerance; his criticism of ecclesiastical institutions accompanied belief in God.
 
 Precursors of the French Enlightenment: **Rabelais** (active mockery of the clergy), **Montaigne** (*Essays* — critical reflection on religion; warmly recommended).
 
 **La Mettrie** was one of the first fully-fledged atheists in the modern sense. He developed a mechanistic, materialist philosophy: if everything is explained through the movement of matter, the hypothesis of god becomes unnecessary. The famous anecdote: Laplace, in conversation with Napoleon, responded to a question about god: "I have no need of that hypothesis." La Mettrie had arrived at this step long before. His *Natural History of the Soul* was condemned by parliament as "a work of darkness" — a distinction worth aspiring to.
 
-**Paul Henri d'Holbach** was the first to attempt a comprehensive, systematic critique of religion. His *The Sacred Contagion* is scarcely distinguishable in spirit from contemporary anti-religious polemic. He was a baron — which did not prevent the Marxists from celebrating him. He developed the question of morality without god: morality is only possible *without* god, because morality requires free choice, not obedience under threat of punishment. A forerunner of vulgar materialism.
+**Paul Henri d’Holbach** developed a systematic critique of religion in The Sacred Contagion and The System of Nature. His naturalistic ethics connects morality with human needs, interests and social life.
 
-The French Revolution stood on these men's shoulders. The Cult of Reason — an attempt to find a substitute for religion. Napoleon concluded a new concordat with the papacy, considering it a necessary political tool. From antiquity to the modern era: to criticise the gods is to criticise the existing order.
+Enlightenment ideas formed part of the intellectual context of the French Revolution. The revolutionary period saw the emergence of the Cult of Reason. In 1801 Napoleon concluded a concordat with Pope Pius VII.
 
 ## The Nineteenth and Twentieth Centuries
 
-In the nineteenth century, being an atheist in public is no longer punishable by burning.
+In the nineteenth century opportunities for publicly expressing atheist beliefs expanded in several countries, although legal and social restrictions persisted.
 
 **Schopenhauer** — an atheist in the moral dimension as well as the metaphysical.
 
-**Nietzsche** — *The Antichrist*: not merely a critique of god's existence, but a critique specifically of the Christian god as a religion of slave mentality. Most of what he wrote is asserted rather than argued, but it is written with genius.
+**Nietzsche** — The Antichrist: a philosophical critique of Christian values grounded in his ideas of life, strength and ressentiment.
 
-**Feuerbach** — engaged in polemic with Marx, developed the materialist critique of religion.
+**Feuerbach** developed an anthropological interpretation of religion in The Essence of Christianity (1841). Marx later criticised his approach in the Theses on Feuerbach (1845).
 
-**1859: Darwin's *Origin of Species*.** From this point, the main argument for god's existence — William Paley's argument from design — ceases to function. The argument: if you find a watch in the desert, you infer a maker; if you find a stone, you do not. Darwin showed how complex structures (the eye, for instance) can arise without an external architect. Dawkins (*The Blind Watchmaker*, *The God Delusion*) is still arguing against this claim — because it is still in circulation.
+**1859: Darwin’s Origin of Species.** Natural selection provided a scientific account of how complex adaptations, including eye structures, could arise. This substantially changed debates about William Paley’s design argument. Philosophical arguments concerning God’s existence continue to be discussed.
 
-Marxism incorporates atheism organically: it is impossible to be a Marxist and a theist simultaneously.
+In classical Marxism, criticism of religion is connected with a materialist account of social relations. Historically, religious movements and thinkers have also combined Christianity with elements of Marxist thought.
 
-In the nineteenth century, **Thomas Henry Huxley** (relative of Aldous Huxley) coined the term "agnosticism." Atheism and agnosticism finally separate into distinct positions.
+In 1869 **Thomas Henry Huxley**, Aldous Huxley’s grandfather, coined the term “agnostic”. It denotes a position concerning the limits of warranted knowledge.
 
-The twentieth century: atheism acquires a practical as well as a theoretical dimension. In 1967, Albania was declared the first officially atheist state in the world. Major atheists of the century include Bertrand Russell (*Why I Am Not a Christian*), Freud (*The Future of an Illusion*), Jean-Paul Sartre. The theory of secularisation flourished — the idea that modernisation displaces religion. Ronald Inglehart described a catastrophic decline in religiosity from 2007 in *Religion's Sudden Decline*.
+In the twentieth century atheism acquired a political dimension. In 1967 the Albanian authorities proclaimed an atheist state and prohibited religious activity. Major critics of religion in the century include Bertrand Russell, Sigmund Freud and Jean-Paul Sartre. Secularisation theory encompasses several approaches to religious change. In Religion’s Sudden Decline (2021), Ronald Inglehart analyses declining religiosity in many surveyed countries after 2007.
 
 ## The Twenty-First Century: New Atheism
 
@@ -128,9 +128,9 @@ The pivotal event: 11 September 2001. Sam Harris sits down and writes *The End o
 
 The New Atheists are distinguished from their predecessors by a new level of radicalism: they are prepared to call religion straightforwardly harmful and foolish.
 
-Atheists make up approximately thirteen percent of the world's population according to various surveys — a small figure because it is based on self-identification. If one asks directly "do you believe in god — no," the number rises substantially. Stigmatisation of the word "atheist" persists, particularly in the United States, which — contrary to common assumptions — is a country of far more pronounced religious fundamentalism than Russia.
+International surveys use different questions about atheism, belief and religious affiliation. Comparing estimates requires attention to question wording, samples and cultural context.
 
-More significant than the atheist count is the rise of the *nones* — people who do not identify with any religion. Their numbers are growing steadily, and this process is reshaping the religious map of the contemporary world.
+*Update, November 2026.* Pew Research Center estimates that the religiously unaffiliated share of the world population rose from approximately 23% in 2010 to 24% in 2020. The category includes atheists, agnostics and others who identify with no religion. Trends differ considerably across regions.
 
 ---
 
@@ -140,3 +140,22 @@ More significant than the atheist count is the rise of the *nones* — people wh
 - *Richard Dawkins. The God Delusion*
 - *Bertrand Russell. Why I Am Not a Christian*
 - *Tim Whitmarsh. Battling the Gods*
+
+---
+
+**Sources and further reading (editorial update, 29 November 2026)**
+
+- [Atheism and Agnosticism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/atheism-agnosticism/).
+- [Thomas More, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/thomas-more/).
+- [Giordano Bruno, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/bruno/).
+- [Pew Research Center, Religiously unaffiliated population change, 2010–2020 (2025)](https://www.pewresearch.org/religion/2025/06/09/religiously-unaffiliated-population-change/).
+- Tim Whitmarsh, Battling the Gods: Atheism in the Ancient World (2015).
+- Epicurus, Letter to Menoeceus, §§ 123–124; Lucretius, De rerum natura, book V.
+- [Anaxagoras, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/anaxagoras/).
+- [Socrates, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/socrates/).
+- [Protagoras, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/protagoras/).
+- [Epicurus, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/epicurus/).
+- [Paul-Henri Thiry d’Holbach, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/holbach/).
+- [Ludwig Feuerbach, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ludwig-feuerbach/).
+- [Karl Marx, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/marx/).
+- [Ronald Inglehart, Religion’s Sudden Decline (2021)](https://academic.oup.com/book/33489).

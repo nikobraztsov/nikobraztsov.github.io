@@ -24,9 +24,9 @@ Good material on Erasmus in Russian is scarce. The best I found is a programme f
 
 The early biography of Erasmus is genuinely obscure. Neither his place nor his year of birth can be established with certainty.
 
-Two dates: 1466 or 1469. Soviet scholarship preferred 1466; 1469 now dominates. Two places: Rotterdam, or Gouda, the famous cheese town, which is right next door.
+Erasmus’s year of birth remains disputed, with dates between 1466 and 1469 proposed. Rotterdam is traditionally identified as his birthplace.
 
-Despite being Dutch by birth, Erasmus never considered himself a Dutch patriot. He died in Basel and spent his life moving between England, Italy, and elsewhere. Spain was the only country he never visited. A genuine cosmopolitan, a citizen of Europe.
+Erasmus travelled widely, living in England, France, Italy and elsewhere in Europe. He died in Basel. A genuine cosmopolitan.
 
 This rootlessness started at birth: Erasmus was the illegitimate son of a priest. A deeply precarious position.
 
@@ -38,27 +38,27 @@ Both parents died of plague. Erasmus and his older brother Peter were left with 
 
 ## Monastery, Paris, and Early Disappointments
 
-Erasmus attends school without much enthusiasm, though the mention of ancient authors lights something up in him. He writes poetry, he writes letters, vast quantities of earnest youthful letters. In 1487–1488 he lives in Steyn monastery, where he finally has access to a substantial library. He hates the monastic routine: grey days, no ancient authors, no possibility of simply reading and writing. In 1492 he takes holy orders and immediately begins angling for assignments, postings, any reason to leave.
+Erasmus studied classical authors and wrote poetry and letters. In the late 1480s he lived in the monastery at Steyn, where he continued his literary studies. He was ordained a priest in 1492 and later obtained permission to leave the monastery.
 
-He becomes secretary to the Bishop of Cambrai. He works with documents. He does not enjoy it. In 1495 the bishop approves a trip to Paris to pursue a doctorate in theology. Erasmus sets off with enthusiasm and quickly discovers: first, the degree takes between eight and fifteen years; second, it requires study according to scholastic tradition. Scholasticism is precisely what Erasmus inwardly resisted, even though he had been formed by it. The model of scholasticism is Thomas Aquinas's Summa Theologica: a hierarchical logical system designed to confirm the truth of Christian doctrine by means of reason. Erasmus does not stay.
+He soon became secretary to the Bishop of Cambrai. In 1495 he went to Paris to study theology, where he encountered the scholastic teaching tradition. He later received his doctorate in theology at Turin in 1506.
 
 ## How Intellectuals Survived in the Sixteenth Century
 
 In Paris, Erasmus works as a tutor: Latin and theology for the children of wealthy families. He lives modestly. In 1499 one of his pupils, William Blount, Lord Mountjoy, invites him to England. There Erasmus meets people who will become his closest friends: Thomas Linacre, John Colet, and above all Thomas More, author of Utopia. Erasmus wrote that there was nothing more joyful than watching More's smile.
 
-When Erasmus left England, a catastrophe occurred. To understand why it hit him so hard, one has to understand how intellectuals survived at the time. Living by mental labour was genuinely difficult. Spinoza, living a century later, ground lenses for a living and died from the occupation (weak lungs, tuberculosis).
+When Erasmus left England, a catastrophe occurred. To understand why it hit him so hard, consider how intellectuals survived at the time. Income from literary work depended on many circumstances.
 
-A contemporary intellectual had exactly two paths. First: hold a church or state position. Second: receive money from a patron, dedicate works to them in exchange for support. Ideally both at once. A market economy in the modern sense did not exist: selling a book and living off the proceeds was virtually impossible, though Erasmus eventually managed it.
+Intellectuals could earn support through court or ecclesiastical service, teaching, patronage and work with publishers. Erasmus himself used several of these avenues.
 
 At the English customs post, his money was confiscated. He had been told, both by Colet and Mountjoy, that foreign currency could be exported freely. The customs officers explained that it could not. They left him almost nothing. Erasmus described this in letters with such fury that it reads like an account of armed robbery. In a sense, it was. Poverty became the leitmotif of his life.
 
 To survive, he wrote commissioned verse and pamphlets. He published a collection of proverbs, the Adages, which brought him recognition but did not solve his financial problems. He kept searching for patronage for a very long time.
 
-One important detail: he wrote everything in Latin. The humanists of the Northern Renaissance were trying to restore Latin as the shared intellectual language of Europe. Latin was the language of monasteries and the Catholic Church; it was in demand. Though later scholars sometimes wondered what might have been had Erasmus written in other languages — Latin is somewhat dry, and does not give his literary gifts room to breathe fully.
+Latin was the principal language of Erasmus’s works and an international language of scholarship, church life and communication among European humanists.
 
 ## The Praise of Folly: A Trifle That Changed History
 
-The next significant year is 1509. Erasmus is sailing to England to visit Thomas More and, over the course of a week at sea, writes The Praise of Folly. By cruel irony, this is his most famous work. Erasmus always called it a trifle: written in a week as a gift for a friend. There is also a wordplay: More in Greek is close to Moria, which means folly.
+In 1509, on his journey from Italy to England, Erasmus conceived The Praise of Folly and completed it at Thomas More’s house. The first edition appeared in Paris in 1511. The Greek title Moriae encomium plays on More’s name.
 
 This trifle turned out to have the greatest influence on subsequent generations of any work Erasmus ever wrote.
 
@@ -68,7 +68,7 @@ On theologians:
 
 > At their own pleasure they expound the most sacred and secret mysteries... Other questions, truly worthy of great theologians: at what precise moment did the divine birth take place? Could god have taken the form of a woman, the devil, an ass, a gourd, or a stone? And if he had turned into a gourd, could that gourd have preached, performed miracles, and been crucified?
 
-He is mocking the scholastic tradition built around answering questions like how many angels fit on the head of a pin. All this from someone who remained a faithful Catholic to the end. His books went into the Index of Forbidden Books, and he stayed a Catholic. The criticism was fierce, but it came from inside.
+Erasmus satirises theologians’ speculative questions and self-assurance. He remained within the Catholic Church; his works also became subject to ecclesiastical censorship after his death.
 
 On lawyers:
 
@@ -86,9 +86,9 @@ On kings:
 
 The Praise of Folly became a sensation. It is short, readable in an evening, funny and sharp. Erasmus became the leading intellectual of Europe overnight.
 
-## The Colloquies: Opposition Literature for Children
+## The Colloquies: education and satire
 
-In 1518 a second book appears: the Colloquies. Huizinga noted that Erasmus disliked the feeling of completion: he kept adding to the Colloquies, which went through an enormous number of editions.
+The first printed version of the material that became the Colloquies appeared in 1518. Erasmus repeatedly revised and expanded the book.
 
 The genre is pedagogical: dialogues of varying wit, good for learning to read Latin. Erasmus thought seriously about education. His principle: love of a subject comes through love of the teacher. This sounds like a modern pedagogical commonplace — he was saying it in the sixteenth century.
 
@@ -100,7 +100,7 @@ The satire is present throughout. Here is a dialogue on indulgences. Arnold has 
 > "Then how do you account for this?"
 > "He had stuffed his bag to the brim with the most generous indulgences."
 
-This is in a book intended for children. Consider the degree of free-thinking involved. From someone who depended on the Catholic Church for his livelihood, who received commissions from bishops and taught at the University of Leuven.
+These dialogues grew out of materials for learning Latin. In expanded editions Erasmus addresses social and religious questions through satire.
 
 And the anti-war dialogue, Hanno and Thrasymachus. Thrasymachus has returned from war, having killed and looted. Hanno says:
 
@@ -111,51 +111,51 @@ And the anti-war dialogue, Hanno and Thrasymachus. Thrasymachus has returned fro
 > "Even for sacrilege?"
 > "Even if I had robbed Christ himself and cut off his head as well, their indulgences are so generous and their power to arrange everything so complete."
 
-Pure opposition, in a children's textbook.
+The dialogue targets abuses associated with indulgences and ecclesiastical practices of absolution.
 
 ## The Theological Programme: Back to Scripture
 
-In 1500, Erasmus begins studying Greek intensively. By 1502 he writes fluently. Greek underpins his major works: the translation of the New Testament, translations of Jerome, the creator of the Vulgate (the vernacular, that is, widely accessible, Latin Bible; "vulgate" and "vulgar" share the same root).
+Erasmus studied Greek intensively. In 1516 he published a Greek text of the New Testament with his own Latin translation and annotations, and participated in preparing an edition of Jerome’s works. Jerome played a central role in the Latin biblical tradition known as the Vulgate.
 
-In this period his theological programme takes shape: *back to Scripture*. This sounds very much like Luther, and not by accident. Erasmus calls for reading Scripture and the Church Fathers — Jerome, Ambrose, Augustine above all — and opposes treating liturgy as mechanical ritual. He does not propose abandoning icons, tradition, or the saints; he proposes building one's life from Scripture rather than from the later accretions that had accumulated in the Catholic Church.
+Erasmus’s theological programme took shape during this period: a return to Scripture and the Church Fathers, including Jerome, Ambrose and Augustine. He criticised mechanical observance of ritual and emphasised the importance of inward Christian life.
 
-At the same time he writes the Enchiridion, or Handbook of the Christian Soldier, a kind of catechism that carried considerable weight in the Christian world.
+The Handbook of the Christian Soldier (Enchiridion militis Christiani), first published in 1503, addresses practical questions of Christian life.
 
-Despite his success, Erasmus keeps wandering. Many researchers find signs of clinical depression in his letters: constant anxiety, melancholy, unsettledness. The humour and self-irony never leave him. But his was a genuinely difficult life.
+Despite his success, Erasmus moved frequently. His letters often mention illness, worries and everyday difficulties.
 
 ## Erasmus and Luther: The Dispute over Free Will
 
 Now for the most interesting part: the relationship between Erasmus and Luther.
 
-Timeline: 1517, the Ninety-Five Theses. 1521, the Diet of Worms, Luther declared a heretic, his books ordered burned, he goes into hiding and translates the Bible into German. Luther is, among other things, one of the founders of literary German.
+Timeline: the Ninety-Five Theses in 1517. In 1521 Luther was excommunicated and outlawed following the Diet of Worms. At Wartburg he worked on his German New Testament, published in 1522. The complete Bible in the translation by Luther and his collaborators appeared in 1534.
 
-In 1519, Luther writes to Erasmus with great deference. Erasmus initially supported Luther's theses. But as he came to know Luther better, he understood: Luther was a fanatic. And fanaticism was the one thing Erasmus could not abide in any form. Luther was prepared to die and to shed others' blood for the victory of his idea. For Erasmus this was unacceptable. Relations broke down irreparably.
+In 1519 Luther wrote to Erasmus. Erasmus sympathised with several calls for church reform and initially sought to avoid open conflict. Their differences became especially clear in the dispute over free will.
 
-Luther later called Erasmus a "cowardly pacifist," using it as an insult. Luther was educated, brilliant with languages, but categorically intolerant of any disagreement. An absolute fanatic. Apparently these are the people history pushes forward.
+Their polemic became exceptionally sharp.
 
-Erasmus was pressured from both sides: the Catholic Church wanted him to denounce Luther publicly; the Protestants expected him to join them any day. He did neither. Under sustained pressure, he eventually wrote against Luther — but on a point where they genuinely disagreed: free will.
+Erasmus faced pressure to endorse one side publicly. He remained within the Catholic Church and entered into theological controversy with Luther in 1524.
 
-In 1524, Erasmus publishes the Diatribe on Free Will. Luther responds first with an angry letter, then, a year later, with On the Bondage of the Will.
+In 1524 Erasmus publishes the Diatribe on Free Will. Luther responds in 1525 with On the Bondage of the Will.
 
-The core disagreement: Erasmus held that human free will exists and matters substantially, because without it the concept of sin loses all meaning. Luther held that the human being is saved by faith alone and by divine grace alone, and that free will is illusory. Both draw on Augustine, but from different periods of his thought. This dispute has no definitive resolution. The question of free will remains open in contemporary science: Sapolsky, Harris, and other biological determinists deny it; philosophers continue arguing.
+Erasmus defended a limited capacity of the human will to respond to divine grace. Luther denied the capacity of human will to contribute independently to salvation. Both drew on Scripture and Christian theological tradition.
 
 In 1526, Erasmus states plainly: "I have never fallen away from the Catholic Church." He picks a side. Both sides accused him of cowardice, of being unable to commit. They said he had laid the egg that Zwingli and Luther hatched.
 
 ## Final Years
 
-In 1535, Thomas More is executed. Henry VIII, a man who had, by all accounts, completely lost his bearings, killed More for refusing to endorse yet another royal divorce. (The mnemonic for Henry's wives: divorced, beheaded, died, divorced, beheaded, survived.) More was Erasmus's closest friend. This he could not recover from.
+In 1535 Thomas More, former Lord Chancellor of England, was executed. He was convicted of high treason in connection with his refusal to recognise royal supremacy over the English Church. For Erasmus it meant the loss of a close friend.
 
 On 12 July 1536, after prolonged illness, Erasmus died in Basel. He had lived approximately 67 to 70 years, depending on which birth date one accepts.
 
-There is a curious paradox here. Almost everything Erasmus put his hand to looks incomplete or inconclusive: not a great theologian, not a great writer, not a great satirist, not a great public figure. He did not support the Reformation. Imagine if he had: he would be an icon in Lutheran countries, in England, Scandinavia. He did not, because he was a principled pacifist and humanist, and remained so throughout his life.
+Erasmus left a substantial body of theological, philological, educational and satirical works. He remained committed to the Catholic Church and advocated the renewal of Christian life.
 
-And yet direct lines run from him to Voltaire, to Rousseau, to the French and English Enlightenment. He was a shaper of minds, could have changed the world with a word, and chose not to, staying above the conflict. A remarkable person.
+His legacy became an important part of the European humanist tradition.
 
 ## Erasmus in Soviet Historiography
 
 A final note: how Soviet historiography read Erasmus.
 
-Despite the fact that Erasmus was a believing Catholic who never once expressed doubt in his faith, he was widely celebrated in the Soviet Union. There is an article by A.L. Subbotin in a book titled From Erasmus of Rotterdam to Bertrand Russell: The Problem of Bourgeois Atheism and Free Thought (1966). Read that again: a fervent Christian placed in the same volume as Bertrand Russell, who wrote Why I Am Not a Christian.
+Soviet scholarship paid attention to Erasmus’s criticism of religious institutions. One example is A. L. Subbotin’s chapter in From Erasmus of Rotterdam to Bertrand Russell: The Problem of Bourgeois Atheism and Free Thought (1966).
 
 What does Subbotin write?
 
@@ -163,4 +163,14 @@ What does Subbotin write?
 
 The anti-clerical dimension is extracted and elevated: the criticism of empty ritual, greedy bishops. The fact that Erasmus made an enormous contribution to the development of Western theological thought is quietly set aside.
 
-This is a fascinating moment: from a complete person, the convenient part is taken and made absolute. Erasmus valued and respected across Europe — even by a homeland he did not always acknowledge. His Praise of Folly, written in a week as a gift for a friend, reads freshly today.
+Erasmus is celebrated in the Netherlands and far beyond. The Praise of Folly continues to find readers five centuries later.
+
+---
+
+**Sources and further reading (editorial update, 29 November 2026)**
+
+- [Desiderius Erasmus, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/erasmus/).
+- [James D. Tracy, Erasmus of the Low Countries (1996)](https://publishing.cdlib.org/ucpressebooks/public/book/erasmus-of-the-low-countries.html).
+- [KU Leuven Libraries, Praise of Folly](https://expo.bib.kuleuven.be/exhibits/show/erasmus-en/most-important-works/praise-of-folly).
+- [Thomas More, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/thomas-more/).
+- [Erasmus, The Praise of Folly, preface](https://sourcebooks.fordham.edu/mod/1509erasmus-folly.asp).

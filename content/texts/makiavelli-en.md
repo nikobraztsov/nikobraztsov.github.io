@@ -19,9 +19,9 @@ showToc: true
 
 Niccolò Machiavelli is perhaps one of the most controversial philosophers in history. And at the same time, as someone once accurately put it, he is almost unique among philosophers in needing no introduction: say the name and everyone immediately knows who you mean. A celebrated diplomat, military adviser, one of the founders of political philosophy in the modern sense of the word. He lived from 1469 to 1527.
 
-His older Florentine contemporaries, Marsilio Ficino and Giovanni Pico della Mirandola, both had serious trouble with the Catholic Church — especially Pico — and both developed forms of religiosity unconventional for the era: Pico in the spirit of Kabbalah, Ficino in the spirit of Neoplatonism. I mention this for a reason: Machiavelli's most famous work, The Prince, would also be placed on the Index of Forbidden Books by the Catholic Church. And it is no accident that Machiavelli developed such an intense interest in pagan religion and ancient philosophy.
+Florentine humanism included Marsilio Ficino’s Christian Neoplatonism and Giovanni Pico della Mirandola’s engagement with Kabbalah. A papal commission condemned several of Pico’s theses. Classical philosophy and history also occupied an important place in Machiavelli’s work.
 
-He wrote The Prince as a guide for Lorenzo de' Medici. It is this work that gave Machiavelli his worldwide reputation.
+The Prince was written chiefly in 1513, dedicated to Lorenzo di Piero de’ Medici and first published posthumously in 1532. It brought Machiavelli worldwide fame.
 
 ## Amoralist or Thinker?
 
@@ -31,9 +31,9 @@ Unfortunately, that reputation is primarily associated in the popular imaginatio
 
 It is largely because of such passages that Machiavelli entered history with the reputation he did.
 
-That said, alongside his genuine statements, Machiavelli also became famous for things he never actually said. The celebrated maxim "the end justifies the means" is a fabrication — he never wrote it. In this he joins the illustrious club of Mark Twain, Faina Ranevskaya, and Vladimir Ilyich Lenin, who as everyone knows once said: "The main problem with people on the internet is that they never check their quotes."
+The maxim “the end justifies the means” is a popular paraphrase of Machiavelli. Chapter XVIII of The Prince contains a related discussion of how people judge rulers’ actions by their outcomes. The familiar wording is best treated as a paraphrase.
 
-The Prince was duly placed on the Index of Forbidden Books. Frederick the Great, in his Anti-Machiavel, described its author unambiguously as a teacher of evil and an enemy of all mankind. That is quite a citation to earn.
+Machiavelli’s works were included in the Index of Prohibited Books in 1559. Frederick II devoted his Anti-Machiavel (1740) to a critique of The Prince.
 
 ## Religion as Instrument
 
@@ -41,15 +41,15 @@ Since religion in all its manifestations is my primary interest — and particul
 
 Machiavelli was a man of his time. By the period when he was active, the Reformation was already knocking at the door. Church reform was overdue: the institution was riddled with nepotism and simony, that is, a casual attitude toward ecclesiastical appointments — who received them, how they were obtained, and what qualities were expected of candidates.
 
-Within his political philosophy, Machiavelli regarded religion primarily as a social instrument — a means by which a ruler could manage the masses. In his view, one can do without the idea of God, but one cannot do without religion as a social institution. In chapter six of The Prince, on new principalities acquired by one's own arms, he writes: "All armed prophets have conquered, and unarmed ones have come to ruin."
+Machiavelli is interested in the political role of religion. In the Discourses on Livy (I, 11–12) he connects religious institutions with civic discipline and republican stability. Chapter VI of The Prince discusses armed and unarmed prophets, using Savonarola as an example.
 
-It is worth noting that Machiavelli almost never uses the word God in his texts. Open The Prince and search for the term — you will find it appears very rarely. He had a rather interesting natural philosophy: he explained human nature through the action of humours, which in turn he connected to the movements of celestial bodies. On this basis some scholars — most notably J.G.A. Pocock — argued that his philosophy is fundamentally anti-Christian in character.
+Machiavelli’s personal religious convictions remain disputed among scholars. His political arguments frequently draw on historical examples and observations of human behaviour.
 
-Florence at the turn of the fifteenth and sixteenth centuries was a haven of freethought, and Machiavelli could pursue his work without drawing directly on Christian doctrine or theology. Scholars such as Maurizio Viroli and Ronald Beiner have argued that Machiavelli's ideal was the Roman Republic and the Roman Empire — above all as a model of a powerful and effective state. And it is worth noting that in Rome, religion performed a powerful consolidating function: conquered peoples were granted religious freedom, and conflicts on religious grounds were kept to a minimum. For Machiavelli, with his moral relativism and rejection of any single universal morality, this was an obvious ideal.
+In the Discourses, the Roman Republic is a central model for Machiavelli. He emphasises the role of religious ritual and authority in maintaining civic order. Roman religious policy also included restrictions on cults and persecution, so universal religious freedom would be an inaccurate description.
 
 ## Free Will and Fortune
 
-At the centre of Machiavelli's religious worldview are not love or mercy but power and force. This reminds me personally of the philosophical project of Friedrich Nietzsche.
+Machiavelli explores the relationship between political power and a ruler’s moral obligations. This reminds me of some themes in Nietzsche’s philosophy.
 
 Here is another passage that made a strong impression on me — and that I consider a genuinely literary achievement, something one can read for pure aesthetic pleasure:
 
@@ -57,16 +57,26 @@ Here is another passage that made a strong impression on me — and that I consi
 
 I should note that this is in translation — in the Italian original the language must be extraordinary.
 
-Some scholars call Machiavelli the "Italian Luther." But this passage on free will is essentially the opposite of what Luther argued. In On the Bondage of the Will (1525), Luther categorically denied free will in matters of salvation. That is a fundamental difference.
+The passage concerns human agency in political affairs. Luther’s On the Bondage of the Will (1525) addresses the freedom of the will primarily in relation to salvation. The two discussions belong to distinct intellectual contexts.
 
 ## Reformer or Anti-Christian?
 
-Machiavelli's negative attitude toward the Catholic Church is evident, though scholars disagree on how to interpret it. Some hold that he wanted to reform the Church and called for reform — in this sense genuinely an Italian Luther. Others argue that his teaching is anti-Christian in its overall character.
+Scholars interpret Machiavelli’s relationship to Christianity in several ways. Debates concern his criticism of church institutions, his assessment of historical Christianity and his conception of civic religion.
 
-My own view is that the closest position to the truth is this: Machiavelli remains within Christianity, but understands it in his own distinctive way. He rejects the Church's role as intermediary in personal salvation, because he is convinced of God's absolute sovereignty — the human being needs no mediator. In this he is actually close to Protestantism. At the same time, religion remains for him an indispensable element of a successful state.
+I find Machiavelli’s recognition of the political importance of religious institutions particularly significant. His criticism of the Roman Church includes its role in the political fragmentation of Italy (Discourses, I, 12). His personal understanding of salvation remains an open question.
 
 And finally, perhaps the most famous and ostensibly "amoral" passage, from chapter seventeen of The Prince:
 
 "Every prince ought to desire to be considered clement and not cruel. Nevertheless he ought to take care not to misuse this clemency. Cesare Borgia was considered cruel; notwithstanding, his cruelty reconciled the Romagna, unified it, and restored it to peace and loyalty; if this be rightly considered, he will be seen to have been much more merciful than the Florentine people... Concerning this a question arises: whether it be better to be loved than feared or feared than loved. One should wish to be both, but, because it is difficult to unite them in one person, it is much safer to be feared than loved. For it may be said of men in general that they are ungrateful, voluble, dissemblers, anxious to avoid danger, and covetous of gain; as long as you benefit them, they are entirely yours; but when the necessity is remote, they turn against you."
 
-One can hold different views on Machiavelli and his ideas, which do look rather amoral — at least at first reading. But they resonate with what Sun Tzu wrote in The Art of War. Human nature has changed since then: Steven Pinker has shown convincingly that our values today are significantly more humanistic than they were in the sixteenth century. So perhaps Machiavelli's framework, which was extraordinarily relevant for his era, has partly lost its practical force today. Though looking at contemporary politics, sometimes one wants to say: gentlemen, you could really use a Machiavelli.
+Some of Machiavelli’s ideas resonate with Sun Tzu’s Art of War. Historical changes in political institutions and norms invite a fresh assessment of his advice. Looking at some politicians today, I sometimes still wish they had read Machiavelli.
+
+---
+
+**Sources and further reading (editorial update, 29 November 2026)**
+
+- [Machiavelli, The Prince, chs. VI, XVII, XVIII, XXV](https://www.gutenberg.org/ebooks/1232).
+- [Machiavelli, Discourses on Livy, I, 11–12](https://www.gutenberg.org/ebooks/10827).
+- [Stanford Encyclopedia of Philosophy: Niccolò Machiavelli](https://plato.stanford.edu/entries/machiavelli/).
+- [Internet Encyclopedia of Philosophy: Machiavelli](https://iep.utm.edu/machiave/).
+- [Giovanni Pico della Mirandola, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/pico-della-mirandola/).
