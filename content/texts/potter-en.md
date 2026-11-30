@@ -14,17 +14,17 @@ showToc: true
 
 ---
 
-Joan Rowling's Harry Potter novels are not the primitive teenage fiction that certain intellectual circles like to dismiss them as. This is a major work that has generated a genuine subculture. I am firmly convinced that no hollow piece of writing can be elevated to cult status through advertising alone, however aggressive. Every genuinely good work contains multiple layers of meaning.
+J. K. Rowling’s Harry Potter novels have generated a genuine subculture. I want to consider their appeal through the structure of the narrative and its cultural meanings. Several layers of interpretation can be identified in the books.
 
 I use the metaphor of a matryoshka doll: from the most surface level all the way down to the deep social and religious meanings that require specific competencies to read.
 
 ## Layer One: Fairy Tale Structure
 
-At the most superficial level, Harry Potter is a classic fairy tale built on entirely conventional foundations. Lovers of structuralism will think of Joseph Campbell's The Hero with a Thousand Faces, but our own Vladimir Propp identified these elements forty years earlier in his Morphology of the Folktale. Propp distinguished seven character types: the donor, the magical helper, the not-very-bright protagonist, his companion, and so on. All of these elements are fully present in the Potter series.
+At the first level, Harry Potter lends itself to reading as a wonder tale. In *Morphology of the Folktale* (1928), Vladimir Propp identified 31 functions and seven spheres of action: villain, donor, helper, princess and her father, dispatcher, hero and false hero. Joseph Campbell’s *The Hero with a Thousand Faces* (1949) proposed another comparative model, the hero’s journey. Both frameworks help identify recurrent narrative elements in the series.
 
-Let us be candid: structurally, Rowling's novels are quite uncomplicated. This is not Joyce's Ulysses. Harry Potter himself, for all his courage and kindness, is not exactly an intellectual. He is the classic simpleton hero helped by magical objects (the wand, the Invisibility Cloak, the Deathly Hallows) and clever companions like Hermione. Luke Skywalker, Frodo Baggins, and Harry Potter are structurally the same character: an orphan who suddenly hears the call to adventure and defeats a world-threatening evil.
+Structurally, Rowling’s novels follow familiar fairy-tale patterns in many respects. Harry is a hero aided by magical objects and clever companions such as Hermione. Luke Skywalker and Frodo Baggins pass through comparable narrative stages: departure from familiar surroundings, trials, help from mentors and confrontation with a threat. Each has a distinct biography and personality.
 
-The main antagonist, Voldemort, is a classic Koshchei the Deathless who has hidden his death in Horcruxes — though instead of dropping them to the bottom of the Mariana Trench, he distributed them among the most recognisable magical artefacts imaginable.
+Voldemort invites comparison with Koshchei the Deathless: both are associated with the motif of life concealed outside the body. In Rowling’s world, a Horcrux contains a fragment of the soul and allows its maker to avoid final death. The shared motif supports a comparison without requiring a claim of direct borrowing.
 
 The idea that love conquers all is as old as storytelling itself — but it works. Rowling writes excellent popular fiction, and this first layer of fairy tale is the foundation that makes the books a pleasure to read.
 
@@ -34,13 +34,13 @@ Beneath the surface, we find a Bildungsroman. The books mature alongside the rea
 
 ## Layer Three: Literary Allusions
 
-Rowling studied classical literature at university and embedded a rich network of allusions to British cultural tradition throughout the text.
+Rowling studied French and Classics at the University of Exeter. Her novels contain numerous references to British literature and wider European cultural traditions.
 
-The Sword of Gryffindor, which only a truly brave person can draw from the Sorting Hat, is a direct allusion to the Celtic myth of King Arthur and the sword in the stone.
+The Sword of Gryffindor, which a worthy hero can obtain from the Sorting Hat, recalls the sword-in-the-stone motif of Arthurian legend. It is a suggestive literary parallel.
 
-Severus Snape — brooding, solitary, shaped by a difficult childhood, hopelessly and unrequitedly in love with one woman — structurally echoes Heathcliff from Emily Brontë's Wuthering Heights.
+Severus Snape can be compared with Heathcliff from Emily Brontë’s *Wuthering Heights*. Both figures involve a traumatic past, isolation, love and revenge. Their narrative roles and relationships with the women they love differ considerably.
 
-There is another beautiful allusion to Snape in Charles Dickens's A Tale of Two Cities. The character Sydney Carton sacrifices himself to save the husband of the woman he loves, who rejected him, saying on the scaffold: "It is a far, far better thing that I do, than I have ever done."
+Another suggestive parallel is Charles Dickens’s novel *A Tale of Two Cities*. Sydney Carton sacrifices his life to save Charles Darnay, the husband of the woman he loves. At the end Dickens imagines Carton’s thoughts before his execution. The comparison with Snape is interesting in the context of sacrifice and redemption.
 
 Even the name of the caretaker's cat — Mrs Norris — is not arbitrary. It is a reference to Jane Austen's Mansfield Park, where a disagreeable woman of the same name tormented the subdued heroine.
 
@@ -50,38 +50,51 @@ This layer contains serious themes: inequality, slavery, bureaucracy, the stigma
 
 **Manipulative media.** Rita Skeeter is a brilliant portrait of tabloid journalism. She fabricates facts out of thin air. For young readers, this is an excellent lesson in critical thinking: newspapers can publish outright slander.
 
-**Ruthless bureaucracy.** The Ministry of Magic is an entirely negative institution. Its dysfunction is on full display when Minister Fudge denies Voldemort's return on the principle of "see no evil, hear no evil." Most tellingly: as soon as it became permissible to be fascist in the Wizarding World, the Ministry was the first to adopt fascist methods, beginning the registration of Muggle-born witches and wizards.
+**Ruthless bureaucracy.** The Ministry’s dysfunction is visible in Fudge’s refusal to acknowledge Voldemort’s return. After Voldemort’s supporters seize power, ministerial institutions are used to persecute Muggle-born witches and wizards. The storyline illustrates how bureaucratic procedures can become mechanisms of discrimination.
 
-**The stigmatisation of illness.** Professor Lupin, infected with lycanthropy, is an allusion to HIV-positive people — something Rowling has said directly. He is forced to conceal his condition and resigns from the school because of social fear.
+**The stigmatisation of illness.** In her commentary *Illness and Disability*, Rowling connects Lupin’s condition with blood-borne diseases including HIV and their associated stigma. Lupin conceals his lycanthropy and leaves the school when his condition becomes known.
 
-**Racism and Nazism.** The concept of "purity of blood" is a direct reference to Nazism. As with Hitler, who did not himself meet his own Aryan standards, the leading advocate of pure blood, Voldemort, is a half-blood. And the chief fascist within the Ministry turns out to be not a conventional villain but Dolores Umbridge — a woman in pink who loves kittens. This is one of Rowling's most brilliant observations: behind an ostentatious suburban gentleness, the most thoroughgoing sadism often hides.
+**Racism and Nazism.** The ideology of blood purity invites comparison with racial classification and persecution in Nazi Germany. Voldemort is himself a half-blood, which makes his ideology particularly revealing. Dolores Umbridge, a woman in pink who loves kittens, uses institutional authority to persecute people. I find her one of Rowling’s most convincing portrayals of institutional cruelty.
 
-**House-elves.** They exist in slavery, yet for them service is the meaning of life, and Rowling does not resolve this tension easily. Dumbledore says something important: "Kreacher is what he has been made by wizards over many, many years." Treat any social group with empathy and respect — that is the moral, and it is clear.
+**House-elves.** They are subject to compulsory service. Dobby, Winky and Kreacher understand their situation in different ways, raising questions about socialisation, autonomy and paternalism. Dumbledore connects Kreacher’s behaviour to the treatment he has received from wizards over many years. Rowling invites us to consider the social history of relations between groups.
 
 ## Layer Five: Religion and Christian Theology
 
 This is the deepest layer. Religious meanings operate in three dimensions: how churches respond to the books, how religion appears in the narrative itself, and what theological meanings are encoded in the text.
 
-**Inquisition from two directions.** Religious fundamentalists despise Harry Potter, accusing it of promoting witchcraft and Satanism. This is absurd: magic in the fairy tale is simply a tool, like talking animals in cartoons. Interestingly, Rowling is also attacked from the other direction by sceptics who accuse her of promoting divination and numerology. Both sides are blind to context: Professor Trelawney, the Divination teacher, is portrayed as the most marginal and ridiculous figure in Hogwarts.
+**Reception of the books.** Some religious critics accused Harry Potter of popularising magic. The narrative uses magic as part of the structure of its fictional world. Rowling portrays Divination classes comically, although Trelawney makes two genuine prophecies important to the plot. These episodes need to be understood within the rules of the fictional world.
 
-**Religion as background.** Magic differs from religion: a magician commands the universe (top-down), while a believer petitions it (bottom-up). In the Potter universe, magic does not negate religion.
+**Religion as background.** Classical anthropology, for example in Frazer’s work, distinguished magical manipulation from religious appeals to supernatural powers. This historically influential analytical scheme captures only part of the diversity of practices. In the Potter novels magic coexists with Christian cultural elements.
 
-The hospital is named after the real Catholic Saint Mungo, patron of Glasgow. Sirius Black is Harry's godfather, and Harry himself becomes Lupin's godson. Baptism is a central Christian sacrament, and Rowling uses it deliberately.
+St Mungo’s Hospital bears the name of the saint venerated as Glasgow’s patron. Sirius Black is Harry’s godfather. In the final novel Harry agrees to become godfather to Teddy, the son of Lupin and Tonks. These details evoke Christian traditions of baptism and kinship, with little description of the ceremonies themselves.
 
-The existence of souls in the Potter universe — extracted by Dementors, split in the creation of Horcruxes, manifesting as ghosts — makes a naturalistic, materialist worldview impossible. Religion in such a world is more than plausible.
+In the Potter universe, the soul has an independent narrative significance: Dementors can remove it, and creating a Horcrux involves splitting it. Death and post-mortem existence are part of the fictional world’s metaphysics.
 
-The ghosts of Hogwarts are people who were afraid of death and could not bring themselves to pass into the afterlife. These are not mere fairy-tale spirits; this is a specific religious claim.
+At the end of the fifth novel, Nearly Headless Nick explains his choice to remain a ghost in terms of his fear of death. His account introduces an important theme of the series: willingness to accept mortality.
 
-**The theology of death and self-sacrifice.** The entire point of the Potter series is the overcoming of death. Rowling, who is herself a believer, places direct biblical quotations on her characters' gravestones.
+**The theology of death and self-sacrifice.** Death is one of the central themes of the Potter series. In the seventh novel, Rowling places explicit biblical quotations on the characters’ gravestones.
 
 On the Dumbledore family grave: *"Where your treasure is, there will your heart be also"* (Matthew 6:21).
 
 On Harry's parents' grave: *"The last enemy that shall be destroyed is death"* (1 Corinthians 15:26). This is a text about Christ conquering death.
 
-Voldemort is pathologically afraid of dying. Dumbledore teaches that for a well-organised mind, death is the next great adventure. The intermediate station of King's Cross, where Harry arrives after the Killing Curse, is classical Purgatory.
+Voldemort is pathologically afraid of dying. Dumbledore teaches Harry to accept death as part of life. The King’s Cross episode following the Killing Curse can be read as a liminal state between life and death; a comparison with purgatory remains interpretive.
 
-Dumbledore is a figure of an imperfect but all-knowing guide who shapes destinies and demands sacrifices, while carrying guilt for the mistakes of his past.
+Dumbledore is an imperfect guide who shapes destinies and asks for sacrifices while carrying guilt for past mistakes. The limits of his knowledge are particularly visible in the final novel.
 
-And finally, the central point. Harry Potter chooses the path of faith without evidence. In the seventh book, he decides to walk the road of self-denial and self-sacrifice that Dumbledore has mapped for him. Harry consciously goes to his death for the sake of others, and then is resurrected — in this way retracing the fundamental Christian path.
+In the seventh novel Harry deliberately faces death to protect others, guided by trust in Dumbledore and what he has learned about Horcruxes. His return to life invites a Christian reading through the motifs of voluntary sacrifice and victory over death. The story retains the logic of its magical world.
 
-This is not simply a story about a magic wand. It is a parable about the idea that genuine victory over death comes through love and sacrifice.
+For me the Potter series is ultimately a parable about love, acceptance of mortality and the willingness to sacrifice oneself for others.
+
+---
+
+## Sources and further reading
+
+- Propp, V. (1928). *Morphology of the Folktale*. [Columbia University Libraries: overview](https://literaryai.library.columbia.edu/litai/i10/).
+- Campbell, J. (1949). *The Hero with a Thousand Faces*. [Joseph Campbell Foundation](https://www.jcf.org/learn/joseph-campbell-heros-journey).
+- Rowling, J. K. (1997–2007). *Harry Potter*, books 1–7; especially book 5, ch. 38; book 7, chs. 16, 25, 34–36.
+- Rowling, J. K. [Illness and Disability](https://www.harrypotter.com/writing-by-jk-rowling/illness-and-disability).
+- University of Exeter. [Rowling’s degree: French and Classics](https://news-archive.exeter.ac.uk/2018/february/title_638430_en.html).
+- Wizarding World. [The Marauders](https://www.harrypotter.com/features/everything-we-know-about-the-marauders); [Prophecies and predictions](https://www.harrypotter.com/features/prophecies-and-predictions-of-the-wizarding-world).
+- Dickens, C. (1859). *A Tale of Two Cities*, book III, ch. 15. [Text](https://www.gutenberg.org/files/98/98-h/98-h.htm).
+- Frazer, J. G. (1922). *The Golden Bough*, ch. IV.

@@ -8,7 +8,7 @@ translationKey: "texts-rationality"
 showToc: true
 ---
 
-*Based on an appearance on the [Pascal's Wager podcast](https://www.youtube.com/@LuckyStrikePhilosophy), November 2024. This is not a transcript but a reconstruction of the main ideas from the conversation.*
+*Based on an appearance on the [Pascal's Wager podcast](https://www.youtube.com/@LuckyStrikePhilosophy), November 2024. A reconstruction of the main ideas from the conversation.*
 
 *Video: [YouTube](https://www.youtube.com/watch?v=dLjz-OKEaqU&t=251s)*
 
@@ -16,9 +16,9 @@ showToc: true
 
 ## Rationality as a Bludgeon
 
-Start with an uncomfortable observation: the word "rationality" is today most often deployed irrationally. In media discourse it has become a weapon — a way to stigmatise opponents rather than describe a genuine quality of thought. The people who shout loudest about rationality typically make no effort to justify their use of the term or to build even a minimal conceptual framework.
+In media discourse, rationality often serves as a label for stigmatising opponents. I want to start with a question about criteria: what exactly are we assessing when we call a belief or an action rational?
 
-This is especially visible in political discourse. In the context of American elections, rationality is regularly invoked to declare supporters of one candidate stupid and supporters of another enlightened. That is not rationality. It is political combat wearing the costume of epistemology.
+This is particularly visible in political discourse. During the American elections I often encountered attempts to judge people’s intellectual abilities by their political preferences. This use of the term is part of a familiar political struggle.
 
 So before asking what it means to be rational, it is worth setting aside this vulgar, socio-political version of the word — and speaking about rationality in a strict sense.
 
@@ -26,39 +26,39 @@ So before asking what it means to be rational, it is worth setting aside this vu
 
 A useful starting point is Jon Elster's *Sour Grapes* (Gaïdar Institute edition in Russian). He distinguishes between weak and broad theories of rationality.
 
-**Weak rationality** is simply coherence: the absence of internal contradictions among beliefs, desires, and actions. Three corners of a triangle: beliefs (how I think the world is), desires (how I want the world to be), and actions (what I do as a result). If there is no logical explosion among these three — the person is rational in the weak sense.
+**Thin rationality**, in Elster’s terminology, concerns coherence within beliefs and preferences and the consistency of choices with both, given the available alternatives. The three corners of the triangle are our beliefs about the world, our preferences and our actions.
 
-An uncomfortable implication: by this criterion, a serial killer who consistently acts on his belief that violence is permissible is formally rational. This is inconvenient but honest. The weak theory does not evaluate the content of beliefs — only their internal consistency.
+An uncomfortable implication is that consistent pursuit of a morally unacceptable goal can satisfy a formal criterion of rationality. The moral assessment of the goal requires grounds of its own.
 
 **The broad theory** adds a requirement on the beliefs themselves: they must be grounded in available evidence, and desires must be autonomous. This immediately raises the central question:
 
 *— How much evidence does one need to gather before a belief can be considered rationally justified?*
 
-Elster answers honestly: gathering no information about one's environment is irrational, but gathering it indefinitely is also irrational. There is some optimal volume. Where exactly that boundary lies is a matter of ongoing dispute. And it is precisely here that different models of rationality diverge.
+Information gathering costs time and effort. Elster draws attention to the expected value of additional evidence and the cost of obtaining it. The optimal amount is difficult to establish in advance and depends on the decision and the available alternatives.
 
 ## Rationality and Religion: An Uncomfortable Neighbourhood
 
 *— The New Atheists — Dawkins, Harris, Hitchens — argued that the central failing of religion is its irrationality. Is that fair?*
 
-It is a well-worn thesis and it requires qualification. Medieval Catholic philosophy — Aquinas, Anselm — was deeply engaged in the rationalisation of Christianity. "I understand in order to believe" precedes faith within that tradition. Rational theology is a serious, centuries-long intellectual undertaking that cannot simply be waved away.
+Medieval Christian philosophy devoted considerable attention to the rational articulation of faith. Anselm of Canterbury formulated a programme of faith seeking understanding (fides quaerens intellectum); the first chapter of his Proslogion takes faith as a starting point for understanding. Aquinas developed his own account of natural reason and revelation. Rational theology remains an intellectual tradition in its own right.
 
-But there is a more fundamental problem with the New Atheist attack. Most religious claims are not falsifiable — and that is not a bug but a feature. How would you refute the Four Noble Truths of Buddhism? How would you demonstrate the falsity of the claim that one should follow the Noble Eightfold Path? These are normative statements, and the instruments of empirical verification do not apply to them.
+Religious claims have different epistemic statuses. The Buddhist Four Noble Truths address suffering, its origin, its cessation and the path towards liberation. They combine claims about human experience with practical guidance. Particular empirical implications can be investigated; justifying a normative goal requires additional premises.
 
-Astrology is more vulnerable than religion in this respect: it makes specific predictions about reality — and those can be tested. They have been tested. It does not work. Part of religion's survival advantage is precisely that it is smarter about avoiding this trap.
+Some astrological claims lend themselves to experimental testing. In Shawn Carlson’s double-blind study (Nature, 1985), astrologers were unable to match birth charts to personality profiles better than chance. This is a specific test of a claimed ability and a useful illustration of how beliefs can be evaluated against evidence.
 
 *— What about the Orthodox heresiologist who explains why Mormons believe nonsense, while himself starting from no less problematic foundations?*
 
-This is a classic case. A person applies a sceptical standard to others' beliefs while failing to notice the beam in their own eye. This is not moral hypocrisy but epistemic inconsistency: applying a criterion selectively, only when it is convenient. If the standard operates only on behalf of one's own interests, it is not rationality.
+This is a classic case. Someone applies a sceptical standard to other people’s beliefs and forgets to examine their own on the same grounds. I call this epistemic inconsistency.
 
-## Rationality and Goals: A Tool, Not an End
+## Instrumental Rationality {#rationality-and-goals-a-tool-not-an-end}
 
-The most important thing to say about rationality is this: it is an applied instrument for achieving goals. Nothing more.
+Instrumental rationality helps us assess how well chosen means serve a given goal. This is the sense of rationality I have in mind here.
 
-If a Mormon wants to reach the Mormon heaven, his actions — a two-year self-funded mission, abstaining from tea and coffee, marrying without premarital sex — are perfectly rational relative to that goal. From the perspective of someone with different preferences they look absurd. Rationality does not determine goals; it helps achieve them.
+If a member of the Church of Jesus Christ of Latter-day Saints seeks salvation according to the teachings of the church, missionary service and observance of religious rules may be instrumentally rational given that person’s beliefs and preferences. Elster’s broad theory also invites us to examine the grounds of those beliefs and the formation of those preferences.
 
-The attempt to turn rationality into a sacred cow — a universal method that can determine not just means but ends, that can generate the meaning of life and settle moral questions — is the disease of radical scientism. I do not share it.
+I am sceptical of treating instrumental rationality as a universal answer to questions of meaning and moral values. The choice of ends involves philosophical and ethical arguments of its own.
 
-Rationality does not heal emotional pain. Rationality does not explain why one should live. It is a narrow but highly effective tool within its proper domain.
+Reasoned choices about means can help people cope with difficulties. The question of what makes life worth living also involves values, relationships and self-understanding.
 
 ## Cognitive Honesty Matters More Than Rationality
 
@@ -70,18 +70,22 @@ I try to track where a given belief comes from. Sometimes I realise it is simply
 
 Where beliefs are hard-won and tested, I act with confidence. Where I recognise their weakness, I am more cautious about the actions that follow from them.
 
-One further point: rationality works well for evaluating actions, less well for evaluating beliefs, and poorly for evaluating desires. With desires, Sapolsky arrives with his argument against free will, and the whole structure starts to wobble. But that is a different conversation.
+Actions, beliefs and desires require different criteria of assessment. Robert Sapolsky, for example, raises questions about the causal determinants of human behaviour and free will. In Elster’s framework I am especially interested in the origins of preferences: how autonomously are they formed?
 
 ## Sour Grapes
 
-Elster's central metaphor: the fox cannot reach the grapes and tells herself they are sour. This is rationalisation — adapting desires to what is achievable, then persuading oneself that this was what one wanted all along.
+Elster uses the metaphor of sour grapes: the fox cannot reach the grapes and ceases to desire them. This illustrates adaptive preference formation under constraints. A change of desire may occur without a deliberate decision; Elster also discusses distorted belief formation separately.
 
 We all do this. Recognising it in oneself is already something.
 
 ---
 
-*Further reading:*
-- *Elster, J. Sour Grapes. Cambridge University Press.*
-- *Pinker, S. Rationality. Allen Lane.*
-- *James, W. The Will to Believe.*
-- *Van Fraassen, B. The Scientific Image.*
+## Sources and further reading
+
+- Elster, J. (1983). *Sour Grapes: Studies in the Subversion of Rationality*, chs. I, III. [Cambridge University Press](https://www.cambridge.org/core/books/sour-grapes/F2076EE5F87E99C6A47C708D7D99509A).
+- Anselm of Canterbury. *Proslogion*, ch. 1. [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/anselm/index.html).
+- Carlson, S. (1985). A double-blind test of astrology. *Nature*, 318, 419–425. [DOI](https://doi.org/10.1038/318419a0).
+- [Four noble truths](https://www.nichirenlibrary.org/en/dic/Content/F/186), Dictionary of Buddhism.
+- Pinker, S. (2021). *Rationality*.
+- James, W. (1897). *The Will to Believe and Other Essays in Popular Philosophy*.
+- Van Fraassen, B. C. (1980). *The Scientific Image*.

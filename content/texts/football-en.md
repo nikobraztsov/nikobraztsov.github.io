@@ -16,7 +16,7 @@ showToc: true
 
 After the World Cup in Qatar, the internet filled up with videos titled "Messi is God." Lionel Messi scored twice in the final against France, scored his penalty in the shootout, had a genuinely brilliant tournament, led Argentina to victory, and permanently wrote his name into history as one of the greatest footballers of all time. Whether he has eclipsed Pelé and Maradona is a matter of debate, but that he has become an absolute expression of the game — that is beyond doubt.
 
-I am not much of a football analyst, but when I saw the word "God" in that context, I felt the religious studies scholar in me wake up. Because why is it specifically football that gets compared to religion so often? Ronnie O'Sullivan made a maximum break of 147 in five minutes at the snooker World Championship — and as someone who plays a little snooker myself, I understand that potting even one ball in that game is difficult, and he potted them all in sequence. Yet Ronnie is called God far less often. Magnus Carlsen, the greatest chess player of the modern era and possibly in history, likewise. So why specifically football?
+The religious studies scholar in me woke up when I saw the word God used in that context. Why is football compared to religion so often? Ronnie O’Sullivan made a maximum break in 5 minutes 8 seconds at the 1997 World Championship. As someone who plays a little snooker, I appreciate the achievement. What kinds of communities form around snooker and chess, and why is football symbolism so visible in public life?
 
 I wrote down several points that explain this resemblance.
 
@@ -24,17 +24,17 @@ I wrote down several points that explain this resemblance.
 
 Fans belong to a club, and that belonging is a certain form of identity. On match day you can easily tell a Spartak fan from a CSKA fan just by their club colours, because they identify closely with their respective clubs.
 
-But a national team is even more powerful, because here it is not just a club playing but a specific country, a specific state, and two identities layer on top of each other: national and footballing. I discussed Benedict Anderson's book Imagined Communities at length in another video, where he shows that a nation is an imagined community, and religion is also an imagined community. And what we get is a third imagined community, namely football fans. No supporter of the Brazilian national team can claim to know all other supporters personally. But what an extraordinary identity it generates.
+In the case of national teams, national and football identities may overlap. In *Imagined Communities*, Benedict Anderson analyses the nation as an imagined political community whose members experience solidarity despite knowing few of their fellow members personally. We can extend this idea by analogy to supporters: a Brazilian fan feels a connection to many people they will never meet.
 
-This is connected to the history of the sport, and also to the fact that for many children and teenagers around the world, football becomes the only way to make something of their lives. This, combined with the sheer mass scale of the game, is what generates such powerful fan identity.
+The scale of football, club histories, family socialisation and local belonging help form this identity. For some young players football is also associated with aspirations of social mobility.
 
 ## Rituals
 
-Rituals are what links football to religion. Songs, chants, specific patterns of behaviour that belong specifically to the fans of this club or this national team. Liverpool fans sing You'll Never Walk Alone; Manchester United fans sing Glory Glory Man United. All of this together, combined with the identity I described above, produces religious phenomena in the form of football.
+Rituals connect football with religious life. Songs, chants and repeated collective actions characterise particular fan communities. Liverpool fans sing You’ll Never Walk Alone; Manchester United fans sing Glory Glory Man United. From a Durkheimian perspective, these practices sustain solidarity and affirm group membership.
 
 ## Symbolism
 
-The club anthem, the crest, the totem animal, the mascot — people relate to these things in a special way. This should not be confused with totemism, which had deep evolutionary roots and belonged primarily to primitive societies, but a certain resemblance is there.
+An anthem, a crest, an animal on an emblem and a mascot acquire special meanings for supporters. Durkheim’s discussion of totemic symbols helps explain how an object or image represents a community. Historical totemic systems involve diverse social and ritual relationships, only some of which are captured by the analogy with club emblems.
 
 ## Altered States
 
@@ -42,22 +42,32 @@ Football can produce unusual states in fans: rapture, ecstasy, devastation. I ca
 
 People love beautiful stories. They love watching the great become even greater, when an absolute expression of something appears. That is exactly why the whole world was invested in Messi at this tournament. Or why I will follow very closely when Ronnie O'Sullivan attempts to win his eighth world title — that will be a beautiful story. And it is why I felt a sense of betrayal when Magnus Carlsen simply declined to defend his world championship title: we want to see the absolute expression, and this too is what links sport in general, and football in particular, to religion.
 
-Many researchers compare the states that fans experience at a stadium to altered states of consciousness, and place them alongside religious experience. The phenomenological approach to religious studies is particularly relevant here: it does not try to explain where these states come from, but to understand and feel their inner nature, which classical religious studies as a scientific discipline cannot offer.
+Research on football fandom often draws on Durkheim’s concept of collective effervescence. Singing together, synchronised movement and sharing an event may intensify belonging. Phenomenological description helps us understand participants’ experiences; sociological and psychological methods can investigate their conditions and consequences. The concept of an altered state of consciousness requires separate criteria.
 
 ## The Sacralisation of the Club
 
-For fans, their team enters the sphere of the sacred. Insulting the club, the national team, or individual players can be perceived as an assault on something holy, and as justification for physical violence. Try insulting the Starostin brothers in front of Spartak fans — you will most likely get hit. This is very characteristic of team sports where a club is associated with a specific city, and the rivalry becomes especially sharp when several clubs share a city. Consider Galatasaray and Fenerbahçe in Istanbul, where the fighting has reached levels that our fans and even English fans would find surprising.
+For some fans, team symbols acquire sacred status. Insulting a club or a player may be experienced as an affront to the community itself. In extreme cases this is accompanied by aggression. Derbies, such as the rivalry between Galatasaray and Fenerbahçe, provide material for studying local identity and intergroup competition.
 
 ## The Deification of Players
 
-Individual players can be deified — and this is exactly what we are witnessing now in the context of Messi. Few people genuinely believe he descended from heaven to show us the beauty of football, but the narrative is extremely persistent. In Argentina there is even a church dedicated to Diego Maradona — an exceptional example, but a telling one. One author I read reaches this conclusion: religion has not left the modern world, it has simply moved behind the walls of stadiums and onto millions of television screens. Instead of the cross and the crescent, we today worship mortals who perform miracles with a ball.
+Individual footballers can become the focus of fan devotion. In Argentina a movement known as Iglesia Maradoniana is devoted to Diego Maradona and uses religious symbolism and ritual forms. The extent of literal religious belief among participants requires separate investigation. Comparing sport with religion helps describe processes of sacralisation in contemporary culture.
 
-What is interesting is that in modern clubs, Christians, Muslims, and Buddhists play alongside each other, and fans love them regardless. In countries where in ordinary life there are enormous problems with the integration of migrants, representatives of those same peoples are received as heroes on the pitch.
+Modern clubs bring together players of different religious and ethnic backgrounds. Shared club identity can contribute to their acceptance by supporters. This is a hypothesis worth testing: discrimination and intergroup solidarity can coexist.
 
 ## Is Football a Religion?
 
-No, it is not — and here is why.
+The answer depends on the definition of religion we adopt.
 
-Football lacks at least one essential feature of religion, namely a system of mystical or spiritual beliefs that relates in some way to the sphere of the superhuman and the supramundane. Football does not make claims about the general order of existence, and that is another feature of religion that I consider very important. Football does not try to explain how the world is structured and does not offer a recipe for getting out of a difficult situation, unlike, for example, Buddhism, which is often called a philosophy of life precisely because that is what it claims to provide.
+In the substantive definition I use in this lecture, a system of representations of the general order of existence and associated practices is important. Football as a sport generally lacks such a cosmology. Functional definitions that emphasise solidarity, ritual and sacralisation identify more similarities.
 
-The correct term for football is therefore quasi-religion, meaning a phenomenon that reproduces many features of religion — identity, rituals, symbolism, sacralisation, altered states — without being religion in the strict sense. In the same way, music, pop culture, and many other phenomena of contemporary life are quasi-religions.
+I therefore use quasi-religion to describe certain forms of football fandom. The analogy concerns identity, collective ritual, symbolism and sacralisation. Similar processes can be studied in musical and other communities, attending to the features of each case.
+
+---
+
+## Sources and further reading
+
+- Anderson, B. (1983). *Imagined Communities*. Verso. [Overview](https://ehistory.osu.edu/exhibitions/arctic-sovereignty/theory_aa).
+- Durkheim, É. (1912). *Les formes élémentaires de la vie religieuse*.
+- [Something for the weekend, sir? Leisure, ecstasy and identity in football and contemporary religion](https://doi.org/10.1080/026143697375502). *Leisure Studies* (1997).
+- [Sport as a Meaning-Making System: Insights from the Study of Religion](https://doi.org/10.3390/rel13100915). *Religions* (2022).
+- Guinness World Records. [Fastest 147 break in snooker](https://www.guinnessworldrecords.com/world-records/fastest-147-break-in-snooker).
