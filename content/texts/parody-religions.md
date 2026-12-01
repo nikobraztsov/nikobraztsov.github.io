@@ -12,65 +12,65 @@ showToc: true
 
 ---
 
-Good evening. Thank you for spending your Saturday evening on religious studies. Today's lecture is about the phenomenon of parody religiosity. I should say upfront: I found almost no academic or popular coverage of this topic — neither on YouTube nor anywhere online, in Russian or in English. A few videos on adjacent themes exist, so tonight we are, in some sense, filling a gap.
+Good evening. Thank you for spending your Saturday evening on religious studies. Today’s lecture concerns parody religions. For an academic introduction, I recommend Carole Cusack’s Invented Religions (2010).
 
 My name is Nikita Obraztsov. I hold an MA in Religious Studies from St. Petersburg State University and am currently completing an MA in Computational Sociology at the European University at St. Petersburg. My main academic interest is the contemporary religious situation — the sociology of religion and the actual problems of religion's existence in the 21st century. Because, think about it: we fly on planes, drive autonomous cars — and yet archaic institutions that emerged millennia ago continue to exist and do rather well for themselves.
 
 Tonight we will cover why the topic matters, some sociological theory, the concept of parody religiosity itself — which is ethically complex — the context in which parody religions emerge, and specific examples. Because when we see someone with a colander on their head, the first instinct is to ask what is going on. But behind that image lie cultural and social phenomena of considerable depth.
 
-On the opening slide — five figures. Here is the Dude from *The Big Lebowski*, here is a stereotypical 1950s salesman with a white-toothed smile straight off an American poster, here is Darth Vader, portrayed in the original film by David Prowse and voiced by James Earl Jones. What unites all of them? In one form or another, they have become objects of quasi-religious veneration in the 21st century. And since the 1960s, this phenomenon has been developing intensively.
+The opening slide includes the Dude from *The Big Lebowski*, “Bob” Dobbs, and Darth Vader, played in the first film by David Prowse and voiced by James Earl Jones. Popular culture supplies images for Dudeism, the Church of the SubGenius, and Jediism. The status and use of these figures vary across movements.
 
 ## The Institutional Decline of Religion
 
 A week ago in Moscow I gave a lecture on contemporary religiosity — a survey lecture in which I subjected the audience to forty minutes of sociology of religion concepts. Tonight I will cover the same ground in ten minutes, because if I simply start talking about the Flying Spaghetti Monster without context, it will seem odd.
 
-It is now an accepted fact that traditional religion in developed countries is in a state of institutional decline. Note the qualifiers — specifically in developed countries, specifically traditional religion. This decline follows a pattern described by the PIB model.
+Many countries have experienced declines in religious participation, importance and affiliation. Stolz and colleagues (2025) examine the sequence of these changes in the PIB model using survey data from more than 100 countries.
 
-**First — practice leaves (P, participation).** This is the most resource-intensive stage: to go to church you need to get up, prepare, know the prayers, speak with a priest. In a world where people queue at self-checkout rather than talk to a cashier, this is a serious obstacle. A classic illustration: wrestling in Anglican churches in the UK — things have gotten so bad that they stage comedic imitation bouts to attract any attention at all. In Russia, there is a large gap between declared and actual religiosity: between 2 and 6 percent of the population regularly take communion and go to confession.
+**First — participation (P).** Regular attendance requires time and effort. A 2017 Pew survey illustrates the gap between affiliation and participation in Russia: 7% of Russian adults reported attending services weekly.
 
-**Second — importance leaves (I, importance).** People begin to say that religion does not matter much in their lives. In the United States — a country long seen as an exception, with its Bible Belt, Mormons, and Amish — Gallup data show a steady decline from sixty to forty percent.
+**Second — importance (I).** In Gallup surveys, 45% of US adults described religion as very important in 2023 and 47% in 2025. The long-term decline includes fluctuations.
 
-**Third — belonging leaves (B, belonging).** This is the final stage. Even when someone no longer attends church and religion feels unimportant, they still say "I'm Orthodox" or "I'm Christian." Because the cultural weight of Orthodoxy in Russia is enormous. But gradually this identity fades too. Phil Zuckerman's *Society Without God* describes Danes who no longer connect their lives to religion in any meaningful way — but continue to baptize their children simply out of habit, because "it is our cultural heritage."
+**Third — belonging (B).** Religious identity may persist when attendance is infrequent. Phil Zuckerman describes such cases in Denmark and Sweden. PIB concerns patterns across countries and cohorts; individual trajectories can follow other sequences.
 
 ## Where Does Religiosity Go?
 
-One might conclude: if institutional religion is departing, soon everyone will attend lectures on evolution and spiritual needs will cease to matter. This is wrong. Spiritual needs persist — they simply move into a deinstitutionalized sphere. People stop satisfying these needs in church and go buy crystals, charge water, check their horoscope. Instead of a hierarchically organized church system, horizontal communities without clear leaders emerge; digital religions appear — people discuss spiritual experiences with neural networks.
+Declining institutional participation can coexist with individual spiritual practices, horizontal communities and digital interaction. Measuring their prevalence and relationship to disaffiliation requires separate evidence.
 
-A quarter of the world's population are now religiously unaffiliated (*nones*). Between 2010 and 2020, the fastest-growing religion was Islam (+320 million). The second fastest-growing group consists of people who, when asked "what is your religion?", reply: "None, leave me alone." But these are not atheists. They retain spiritual and social needs. They may attend desire marathons, charge crystals, assemble a "patchwork religion" — a term from the sociology of religion — or what Lévi-Strauss called "religious bricolage": like a magpie gathering shiny things and building something of its own.
+Pew’s 2025 estimates place the religiously unaffiliated at 24.2% of the world population in 2020. Between 2010 and 2020, the Muslim population grew by about 347 million and the unaffiliated population by 270 million. The latter category includes atheists, agnostics and people with religious beliefs. Combining practices from different traditions can be examined through religious bricolage, a concept adapted from Claude Lévi-Strauss’s anthropology.
 
-Religion's functioning is increasingly described by theories of rational choice, religious pluralism, and the religious market — where religions have "supply and demand" and compete for followers and influence in the public sphere. It is precisely in these conditions that parody religiosity appears.
+Rational choice, religious pluralism and religious market theories examine organisational competition and individual choice. Political disputes, cultural satire and media also provide contexts for the emergence of parody religions.
 
 ## Specific Parody Religions
 
-We begin with the most famous — the one that, according to sociologists, was listed as a worldview by around 234,000 people on VKontakte. This religion has generated a substantial academic literature — try searching "Pastafarianism" in Google Scholar or Scopus.
+We begin with Pastafarianism, one of the best-known examples and a subject of scholarship on invented religions and religious satire.
 
 ### Pastafarianism
 
-2005. In several US states, a serious debate is underway: should schools teach alternative viewpoints alongside evolutionary theory? After all, we are not dogmatists. There is the view that humans evolved, and there is the view of intelligent design. An important note: this is no longer Darwin's theory — it is the synthetic theory of evolution incorporating genetics, something Darwin could not have known. Intelligent design dressed itself in scientific-sounding language: the human eye is too complex to have emerged without a Creator. This is pure obscurantism, a complete misunderstanding of how evolution works. The landmark Kitzmiller v. Dover Area School District case in 2005 concluded: intelligent design is not science, it is religion. In the United States, religion cannot be taught at public expense — First Amendment.
+In 2005, US debates concerned the inclusion of intelligent design in school science curricula. In Kitzmiller v. Dover, a federal district court held the particular school district’s policy unconstitutional and concluded that ID was religious in character. Secular teaching about religion in public schools is permitted. See my [lecture on the case](/texts/dover-en/).
 
-That is when physicist Bobby Henderson wrote a letter to the Kansas State Board of Education. The logic was airtight: if schools must give a platform to alternative viewpoints, he also has an alternative viewpoint — that the universe was created by the Flying Spaghetti Monster. The letter was written in a pointedly academic tone, without a hint of mockery. The message: if all viewpoints are methodologically equal, then consider mine too.
+That year, physics graduate Bobby Henderson sent an open letter to the Kansas State Board of Education. He proposed his own alternative cosmology featuring the Flying Spaghetti Monster. The satire raised a question about the criteria for admitting scientific explanations into the curriculum.
 
-The letter spread through major national media. Henderson became a local celebrity. The image worked: Pascal Boyer argued that a religious image takes hold when it is "minimally counterintuitive" — familiar in general terms but containing around 20% of something unexpected. We know meatballs and pasta — and suddenly this is God. A perfect meme in Dawkins's terms; he introduced the concept in *The Selfish Gene* in the 1970s as a unit of cultural information.
+The letter circulated in the media. The Monster illustrates Pascal Boyer’s hypothesis of minimally counterintuitive representations. Boyer and Ramble (2001) studied memory for concepts containing a limited number of violations of intuitive ontological expectations. The number of violations depends on the experimental design. Pasta and meatballs endowed with the power to create the world illustrate the idea.
 
-Pastafarianism has not ten commandments but eight — because Pirate Moses dropped two tablets. The formulations are deliberately twisted: "I'd really rather you didn't kill people" — a critique of religion's claimed monopoly on morality. There is a heaven with a beer volcano and a stripper factory, there is a hell. This is overt carnivalization of Christianity.
+Pastafarian mythology contains eight precepts: Pirate Moses dropped two tablets. Their wording parodies biblical commandments. A heaven with a beer volcano and a stripper factory extends this carnival treatment of Christian imagery.
 
-Pastafarians pursue legal battles for the right to be recognized as a religion, for the right of their ministers to perform marriages, for the right to wear a colander in passport photos. The meta-message is constant: if we can do the same things you can, then we are your equals. This is political charge built into a joke.
+Pastafarians have pursued legal recognition, marriage rights and exceptions for identity photographs. Outcomes depend on jurisdiction. In [De Wilde v. the Netherlands](https://hudoc.echr.coe.int/eng?i=001-214084) (2021), the European Court of Human Rights declared a complaint concerning a colander photograph inadmissible because Pastafarianism in the circumstances did not meet the requirements for a religion or belief under Article 9.
 
-In Russia, Pastafarianism overlapped with debates about the church's role in society and the law on insulting the feelings of believers (Art. 148 of the Criminal Code). People quickly grasped the logic: if I am also a believer — in the Flying Spaghetti Monster — then my feelings can be insulted too. The numbers speak for themselves: 236,000 people list Pastafarianism as their worldview on VKontakte; the Russian Pirate Church (RPTs MP) has 34,000 members. But no serious social movement emerged — the Russian context is fundamentally different from American society with its Bible Belt and creationism debates.
+In Russia, Pastafarianism intersected with debates about the church and Article 148 of the Criminal Code. Online groups and humorous profile descriptions provide material for studying the spread of satire. Profile counts, group membership and regular religious participation measure different phenomena.
 
 ### Discordianism
 
-Discordianism is the earliest and most complex of the parody religions. It emerged in the late 1950s: two young men — Gregory Hill (pseudonym Malaclypse the Younger) and Kerry Thornley (pseudonym Omar Khayyam Ravenhurst) — were sitting in a bowling alley in California. According to legend, the goddess of chaos Eris appeared to them. This became the "founding revelation" of Discordianism.
+Discordianism is an early example of a modern invented religion. It emerged in the late 1950s through Gregory Hill (Malaclypse the Younger) and Kerry Thornley (Omar Khayyam Ravenhurst). Their legendary encounter with Eris forms part of the movement’s mythology.
 
-Context matters: postwar America, the McCarthy era, growing anxiety about nuclear war, the flowering of the Beat generation. Discordianism was born as a reaction to the rigid conformism and official optimism of the age. In 1963 the first edition of the central text appeared — the *Principia Discordia*.
+Its context includes postwar America, the Cold War, counterculture and criticism of conformity. The central text, *Principia Discordia*, circulated in several editions from the 1960s.
 
-The central deity is Eris, goddess of chaos from Greek mythology. In Discordianism she is a creative force: chaos is not the opposite of order but its foundation. There is the Law of Fives: everything in the world is connected to the number five — if you look, you will find it everywhere. The *Principia Discordia* says directly: "It always works" — but precisely because the human brain finds patterns where none exist. This is a parody of apophenia and conspiratorial thinking. The sacred symbol is an apple inscribed "Kallisti" ("for the fairest") — a reference to the myth of the Trojan War, which Eris legendarily started.
+Eris personifies strife in Greek mythology. The Law of Fives plays with the tendency to notice the number five everywhere and can be read as satire on selective pattern detection. The apple inscribed Kallisti refers to the myth of the judgement of Paris.
 
-In the late 1960s, Discordianism spread beyond the book through Operation Mindfuck — a series of cultural sabotage actions devised by Robert Anton Wilson: mailing anonymous letters full of incoherent conspiracy theories to the FBI and CIA, publishing pseudo-documents about secret societies in the underground press, deliberately provoking paranoia to demonstrate its absurdity. Wilson's memorandum stated the aim to "attribute all national disasters, assassinations, and conspiracies to secret organizations."
+Operation Mindfuck is associated with Discordian counterculture: satirical actions and texts used the language of conspiracy and deception. Robert Anton Wilson became one of its best-known writers.
 
-In 1975, Wilson and Bob Shea published the *Illuminatus!* trilogy — a parody of conspiracy theories and an extended Discordian manifesto in novel form. A bestseller that influenced popular culture from the punk movement to internet memes. An important side effect: some readers took the book as genuine exposure of conspiracies. What was written as parody of conspiracy theory became a source of new conspiracy theories — including QAnon.
+In 1975, Robert Anton Wilson and Robert Shea published the *Illuminatus!* trilogy, combining conspiracy stories, countercultural satire and Discordian ideas. The novel explores the boundary between hoax and belief.
 
-I personally read Discordian chats on Reddit and understood very little: the philosophy is complex and rigorously constructed. Unlike Pastafarianism, where everything is immediately clear, Discordianism remains a niche subculture precisely because it is difficult to grasp.
+I personally read Discordian chats on Reddit and understood very little: their system of jokes, texts and references is complex. Comparing the popularity of Discordianism and Pastafarianism would require comparable audience data.
 
 | | Discordianism | Pastafarianism |
 |---|---|---|
@@ -82,9 +82,9 @@ I personally read Discordian chats on Reddit and understood very little: the phi
 
 ### Dudeism
 
-Dudeism is a special case. Its founder Oliver Benjamin describes it as a synthesis of Taoism, Epicureanism, and Zen Buddhism, embodied in the figure of the Dude from *The Big Lebowski* as played by Jeff Bridges. The central thesis: relax, stop chasing success, value simple human communication. To become an ordained minister you need only visit the website, enter your email, and click a button — 600,000 people have done so.
+Dudeism is Oliver Benjamin’s movement inspired by Taoism, Zen and the Dude from *The Big Lebowski*. Its principles include taking life easy and stepping away from the pursuit of success. The [movement’s website](https://dudeism.com/faq/) reports more than 600,000 online ordinations. This is the organisation’s own count and includes people who registered for fun.
 
-This is not a parody religion in the strict sense — the Dudeists themselves insist there is no parodic element. It is an invented religion that critiques not so much any particular confession as the American cult of success, workaholism, and consumerism. I do not think Dudeism will spread widely in Spain or Latin America — they have their own *tranquila*, their own ease. It is a product of a specific American cultural anxiety.
+Dudeism can be studied within the literature on invented religions. Humour accompanies an everyday ethic. The Dude’s character exemplifies criticism of workaholism and consumer culture.
 
 ### The Church of the SubGenius
 
@@ -92,34 +92,34 @@ This is not a parody religion in the strict sense — the Dudeists themselves in
 
 According to legend, in the 1950s "Bob" was telepathically contacted by the alien god Jehovah-1, who transmitted superhuman knowledge of past and future. Dobbs learned of the global conspiracy running the world — and instead of joining it, infiltrated it and organized a counter-movement. His nature is inexpressible, so his name is always placed in quotation marks. He has died and been resurrected many times.
 
-The end of the world was scheduled for 1998. When it did not arrive, one of the leaders turned the sacred paper upside down: it turned out "Bob" had written 8661. The apocalypse was rescheduled. Every year on 5 July, *devivals* take place — carnivalesque events solemnly marking the non-arrival of the aliens. Angry sermons, music, performance, usually in bars. Cusack compares them to ancient satiric plays.
+X-Day, originally set for 5 July 1998, occupies a special place in SubGenius mythology. Revised dates and annual gatherings play with apocalyptic expectations. The movement uses the term *devivals* for events combining sermons, music and performance.
 
-David Byrne of Talking Heads identifies as a member of the Church of the SubGenius. What is being criticized here is America's work ethic, consumerism, televangelism, self-help culture. Compared with Pastafarianism this is subtler — the target is not only Christianity but conspiracy culture and mass culture as a whole. Many followers — musicians, artists, hackers — identify as "real SubGeniuses" in earnest. It is an example of a joke successfully transformed into a subcultural identity.
+The Church of the SubGenius satirises the American work ethic, consumer culture, televangelism and conspiracy theories. Its symbols and practices can support a subcultural identity.
 
 ### Kopimism
 
-A separate and particularly elegant case. Registered in Sweden in 2012 as an official religion. Sacred principle: copying and sharing information is the highest spiritual value. CTRL+C and CTRL+V are sacred acts. In Sweden, as across the EU, copyright law is strict. The practical aim: to obtain religious status to protect the torrent tracker The Pirate Bay. Swedish authorities were compelled to register the movement — on grounds of freedom of conscience. This created a precedent. The parallels with Alexandra Elbakyan's Sci-Hub are clear — the same debate about open access to knowledge.
+The Missionary Church of Kopimism was registered in Sweden in late 2011; the news circulated in January 2012. Copying and sharing information have sacred status in the movement, whose history is connected with the Swedish pirate movement. Registration as a religious community does not itself exempt anyone from copyright law. The case is examined in “Techniques of religion-making in Sweden” (2016).
 
 ### Last Thursdayism
 
-This is essentially an internet argument rather than a subculture. The thesis: the universe was created last Thursday — with all memories, geological strata, and historical documents already built in. This is unfalsifiable in exactly the same way as Young Earth Creationism. Unlike Discordianism or Pastafarianism, Last Thursdayism never had an organizational form — it is an argument that lives online.
+Last Thursdayism is a thought experiment: the universe was created last Thursday together with memories, geological strata and historical documents. In this form the hypothesis accommodates any observation and illustrates the problem of empirical testability.
 
 ## What Does a Parody Religion Need to Succeed?
 
-Researchers identify two key factors (Mol, 2021):
+For a comparative study of the spread of parody religions, I would consider two possible factors:
 
 - **Interest in critique**: the desire to challenge specific practices, beliefs, or the privileged status of religion in society.
 - **Catchy concepts**: ideas that spread easily thanks to their cognitive optimality.
 
-This is precisely why Discordianism, for all its depth, remains niche — it is too complex. Pastafarianism with its Flying Spaghetti Monster spread instantly.
+These factors generate testable hypotheses about diffusion. Evaluating their contribution would require evidence on contacts, media reach, participants’ motives and sustained participation.
 
 ## Conclusions
 
-Institutional religion is in crisis, but religion does not disappear — it transforms. Parody religions fill the space between secularization and the persistent need for community, meaning, and ritual. The boundary between "real" and "fake" religion is blurring — if a movement functions as a religion, perhaps it is one. Parody religions begin as provocation but may become institutionalized — Pastafarianism is the case in point.
+Parody religions illustrate diverse uses of religious symbolism under secularisation and pluralism. Some develop lasting communities, rituals and organisational structures. Sociological classification depends on the researcher’s definition of religion; legal recognition follows separate criteria.
 
 Parody religion is a mirror that post-secular culture holds up to traditional religions and to itself.
 
-At the same time, the sharpness of this critique seems to be fading. Why critique something that is already leaving on its own?
+The context of religious satire also changes: its themes depend on the public position of religious organisations, political disputes and audiences.
 
 ---
 
@@ -134,3 +134,14 @@ At the same time, the sharpness of this critique seems to be fading. Why critiqu
 - Zimova, N.S., & Fomin, E.V. (2025). Parody religions in the space of cultural and religious life in Russia: expert interview results. *Russian Studies in Culture and Society*, 9(2), 77–99.
 - Zubkovskaya, A.A. (2023). On the concept of "invented religion." *Bulletin of Samara State Technical University. Philosophy Series*, 5(4), 5–10.
 - Zuckerman, P. (2008). *Society Without God*. New York University Press.
+
+- Stolz, J., de Graaf, N. D., Hackett, C., & Antonietti, J.-P. (2025). [The three stages of religious decline around the world](https://doi.org/10.1038/s41467-025-62452-z). *Nature Communications*.
+- Pew Research Center (2025). [How the global religious landscape changed from 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/).
+- Pew Research Center (2017). [Religious belief and national belonging in Central and Eastern Europe](https://www.pewresearch.org/religion/2017/05/10/religious-belief-and-national-belonging-in-central-and-eastern-europe/).
+- Gallup (2026). [Americans’ religious engagement holds at lower levels](https://news.gallup.com/poll/702572/americans-religious-engagement-holds-lower-levels.aspx).
+- Boyer, P., & Ramble, C. (2001). [Cognitive templates for religious concepts](https://www.sciencedirect.com/science/article/pii/S0364021301000453). *Cognitive Science*, 25, 535–564.
+- Henderson, B. (2005). [Open letter to Kansas School Board](https://pandasthumb.org/archives/2005/05/an-open-letter-2.html).
+- [Kitzmiller v. Dover Area School District](https://law.justia.com/cases/federal/district-courts/FSupp2/400/707/2414073/), 400 F. Supp. 2d 707 (2005).
+- Nilsson, P.-E., & Enkvist, V. (2016). [Techniques of religion-making in Sweden: The case of the Missionary Church of Kopimism](https://doi.org/10.1177/2050303215613145). *Critical Research on Religion*, 4(2), 141–155.
+- Cusack, C. (2018). [Celebrating with the Church of the SubGenius: X-Day Rituals of Bad Taste, Burning “Bob”, and the End of the World (Not)](https://www.academia.edu/29703540/Celebrating_With_the_Church_of_the_SubGenius_X_Day_Rituals_of_Bad_Taste_Burning_Bob_and_the_End_of_the_World_Not_). In *Enjoying Religion*, 147–163.
+- [Copyright in Sweden](https://verksamt.se/en/protection-preparedness/trademark-patent/copyright). Verksamt.

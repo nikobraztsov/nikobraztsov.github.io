@@ -8,7 +8,7 @@ translationKey: "texts-primordial-monotheism"
 showToc: true
 ---
 
-**Editorial note, 26 November 2026.** The comparative evidence discussed in this lecture does not establish a universal sequence of religious evolution. Belief in a supreme deity, exclusive monotheism and belief in morally punitive gods are different variables. [Peoples, Duda and Marlowe (2016)](https://doi.org/10.1007/s12110-016-9260-0) reconstruct ancestral religious traits from contemporary hunter-gatherer data; their analysis supports neither the prevalence of high gods among ancestral hunter-gatherers nor the identification of living communities with prehistoric societies. The reconstruction remains model-dependent. [Stark (2001)](https://doi.org/10.1111/0021-8294.00081) reports an association between moralising gods and social complexity, which does not establish their temporal ordering. The 2019 Nature paper on the ordering of social complexity and moralising gods was subsequently [retracted](https://doi.org/10.1038/s41586-021-03656-3). The ethnographic evidence gives reasons to question primordial monotheism; it cannot establish the exact beliefs of the earliest humans. Lee's 1979 study concerns the !Kung San. The lecture's broader archaeological chronology requires separate sources and verification.
+**Update, 26 November 2026.** The comparative evidence discussed in this lecture does not establish a universal sequence of religious evolution. Belief in a supreme deity, exclusive monotheism and belief in morally punitive gods are different variables. [Peoples, Duda and Marlowe (2016)](https://doi.org/10.1007/s12110-016-9260-0) reconstruct ancestral religious traits from contemporary hunter-gatherer data; their analysis supports neither the prevalence of high gods among ancestral hunter-gatherers nor the identification of living communities with prehistoric societies. The reconstruction remains model-dependent. [Stark (2001)](https://doi.org/10.1111/0021-8294.00081) reports an association between moralising gods and social complexity, which does not establish their temporal ordering. The 2019 Nature paper on the ordering of social complexity and moralising gods was subsequently [retracted](https://doi.org/10.1038/s41586-021-03656-3). The ethnographic evidence gives reasons to question primordial monotheism; it cannot establish the exact beliefs of the earliest humans. Lee's 1979 study concerns the !Kung San.
 
 
 *Based on a video lecture.*
@@ -17,7 +17,7 @@ showToc: true
 
 ---
 
-Academic religious studies are relatively free of pseudoscience compared to, say, medicine. But one myth still deserves serious attention: it can be heard not only from outright cranks but from quite respectable scholarly works. The idea in question is primordial monotheism.
+The hypothesis of primordial monotheism has a long history in religious studies. In this lecture I examine its origins and the evidence used to support it.
 
 ## What the Myth Says
 
@@ -53,23 +53,23 @@ So: do simple societies, hunter-gatherers in particular, tend toward monotheism?
 
 ## What Ethnography Shows
 
-The Murdock Ethnographic Atlas, compiled in the 1960s by scholars at Yale University and repeatedly expanded since, contains data on hundreds of societies. The picture is clear.
+The Ethnographic Atlas provides comparative records of social and religious characteristics. Its coding categories and the historical coverage of its samples matter for interpreting the findings.
 
-In simple societies, including hunter-gatherers, gods do not typically function as moral agents. Powerful gods acting as moral agents appear in only around 10% of the simplest communal societies. As societies grow more complex, population density increases, and centralized authority develops, that percentage rises consistently. This is the finding from analysis of all available anthropological databases, including the Standard Cross-Cultural Sample.
+[Peoples, Duda and Marlowe (2016)](https://doi.org/10.1007/s12110-016-9260-0) reconstruct religious traits using a phylogeny of 33 hunter-gatherer populations. Their analysis provides limited support for the prevalence of high gods among ancestral hunter-gatherers. The reconstruction depends on the coded traits and the phylogenetic model.
 
-Rodney Stark, in a 2001 study of 427 pre-industrial societies, found that only around 24% had belief in an active god involved in human affairs and concerned with human morality. Big gods appear where societies reach a certain level of complexity, where agriculture and animal husbandry are developed.
+[Rodney Stark (2001)](https://doi.org/10.1111/0021-8294.00081) analysed 427 societies and reported that about 24% had a high god concerned with human morality. This is a coded ethnographic characteristic; exclusive monotheism requires a separate measure.
 
-Guy Swanson (1960), working with Murdock's data, showed that monotheism is statistically associated with political complexity in a society: specifically with the number of politically significant structural units, and with the society's capacity to grow grain at a given historical stage. Gerhard Lenski (1970), also drawing on the Murdock Atlas, showed the connection between technological development and monotheism. In his account, technology determines social structure, which in turn shapes religious beliefs.
+Guy Swanson (1960) and Gerhard Lenski (1970) examined associations between social organisation, technology and religious beliefs. Their comparative work motivates hypotheses about the conditions under which beliefs in high gods develop. Establishing causal direction requires additional evidence.
 
 ## What Archaeology Shows
 
 At this point one might object: all of this is about contemporary societies. What do we know about what happened five, six, or seven thousand years ago? Perhaps at some point in the past a revelation of a single complex god was given to the world, and people later lost it.
 
-Archaeology answers this. The work of Richard Lee shows clearly that before 4000 BCE, hunter-gatherer societies followed scattered, informal rituals — much like contemporary societies of the same type. In the fourth millennium BCE, chiefdom systems began to emerge, incorporating multiple settlements. Rituals became more ordered, and specialized ritual practitioners appeared. Only with the formation of unified states did religious life become fully organized: priests became a distinct social stratum, and conceptions of gods grew more elaborate. Gods acquired the features of moral, unified, complex beings that remind us of monotheism.
+The archaeological record complicates a simple progression from informal rituals to organised religion after the emergence of agriculture and states. At [Göbekli Tepe](https://whc.unesco.org/en/list/1572), hunter-gatherer communities constructed monumental structures around 9600–8200 BCE. The site illustrates the capacity for organised ritual and cooperation before the formation of states.
 
-The same tendencies appear in ancient Mesopotamia, ancient Egypt, and ancient India.
+Material remains can provide evidence of collective activity and ritual organisation. Reconstructing the number, attributes and moral roles of deities requires further evidence.
 
-Many cultures traditionally regarded as "pagan" did have a conception of a supreme being. In China, alongside the well-known ancestor cult, there was Shang Di, a supreme moral god. But his emergence was the result of a long social evolution: Shang Di was understood as an ancestor of the Shang dynasty. To speak of complex gods in isolation from the social context in which they developed is simply naive.
+Ancient societies could combine the worship of a high deity with other religious practices. Identifying a supreme deity in a historical source establishes one feature of a religious system; the broader ritual and social context remains essential.
 
 ## The Verdict
 
@@ -79,11 +79,15 @@ A universal primordial monotheism is not established by the available empirical 
 
 ---
 
-*Selected references:*
+**Sources and further reading**
 
 - Lee, R. (1979). *The !Kung San: Men, Women, and Work in a Foraging Society*. Cambridge University Press.
 - Norenzayan, A. et al. (2016). The cultural evolution of prosocial religions. *Behavioral and Brain Sciences*.
 - Purzycki, B. G., McKay R. (2022). Moralistic Gods and Social Complexity. PsyArXiv.
-- Stark, R. (2001). Gods, rituals, and the moral order. *Journal for the Scientific Study of Religion*, 40(4), 619–636.
 - Swanson, G. E. (1960). *The Birth of the Gods*. University of Michigan Press.
 - Zimon, H. W. (1986). Schmidt's theory of primitive monotheism and its critique within the Vienna school of ethnology. *Anthropos*, 243–260.
+
+- Peoples, H. C., Duda, P., & Marlowe, F. W. (2016). [Hunter-Gatherers and the Origins of Religion](https://doi.org/10.1007/s12110-016-9260-0). *Human Nature*, 27, 261–282.
+- Stark, R. (2001). [Gods, Rituals, and the Moral Order](https://doi.org/10.1111/0021-8294.00081). *Journal for the Scientific Study of Religion*, 40(4), 619–636.
+- [Nature: retraction notice (2021)](https://doi.org/10.1038/s41586-021-03656-3).
+- [UNESCO: Göbekli Tepe](https://whc.unesco.org/en/list/1572).

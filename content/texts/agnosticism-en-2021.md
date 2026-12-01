@@ -1,13 +1,13 @@
 ---
 title: "Agnosticism: Between Belief and Unbelief"
 date: 2021-04-03
-description: What agnosticism actually is, how it differs from atheism and scepticism, and why Bertrand Russell called himself an agnostic among colleagues but an atheist for public audiences.
+description: "Agnosticism, scepticism and atheism, including Bertrand Russell’s distinction between philosophical and everyday usage."
 tags:
   - lecture
   - religious studies
   - atheism
   - philosophy
-summary: "What agnosticism actually is, how it differs from atheism and scepticism, and why Bertrand Russell called himself an agnostic among colleagues but an atheist for public audiences."
+summary: "Agnosticism, scepticism and atheism, including Bertrand Russell’s distinction between philosophical and everyday usage."
 translationKey: "texts-agnosticism"
 showToc: true
 ---
@@ -96,7 +96,7 @@ In sociology of religion, religious identity, belief in God, confidence in belie
 
 ---
 
-**Sources and further reading (editorial update, 29 November 2026)**
+**Sources and further reading (29 November 2026)**
 
 - [Paul Draper, Atheism and Agnosticism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/atheism-agnosticism/).
 - [Ancient Skepticism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/skepticism-ancient/).

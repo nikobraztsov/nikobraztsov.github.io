@@ -11,3 +11,4 @@ On air: how a physics graduate invented the Flying Spaghetti Monster to fight th
 
 [Listen →](https://smotrim.ru/audio/6003399)
 
+[Lecture on parody religions](/texts/parody-religions/)

@@ -23,7 +23,7 @@ The first lecture is dedicated to a personal hero.
 
 ## A Forgotten Genius
 
-The subject of today's lecture is John Toland. What attracts me to him is not only that he was a person of high moral principle who never retreated from his convictions and was not broken by the pressure of his environment. What also draws me in is that he is today almost completely forgotten.
+The subject of today's lecture is John Toland. I admire his intellectual independence and would like more people to read his work.
 
 Search "John Toland" and you will find a contemporary American historian, author of books about Hitler. The authentic philosopher of the late seventeenth and early eighteenth centuries will elude you. This is a serious tragedy — the tragedy of geniuses of their age, unrecognised by their contemporaries and unremembered by posterity.
 
@@ -105,10 +105,10 @@ My own interest, coming from the history of religion, is primarily in his views 
 
 ---
 
-John Toland was an outstanding thinker who substantially shaped the development of Continental materialist philosophy in the eighteenth and nineteenth centuries and made a major contribution to the tradition of critical thinking. He wrote because he could not help writing — even in the most difficult circumstances. That seems to me to deserve recognition and careful study.
+John Toland was an outstanding thinker who substantially shaped the development of Continental materialist philosophy in the eighteenth and nineteenth centuries and made a major contribution to the tradition of critical thinking. He continued to write even in the most difficult circumstances. That seems to me to deserve recognition and careful study.
 
 Subsequent lectures in this series will cover Anthony Collins and other figures in the history of freethought.
 
 ---
 
-*Sources checked in November 2026:* [Dictionary of Irish Biography, “Toland, John”](https://www.dib.ie/biography/toland-john-a8584); [Justin Champion, Republican Learning (2003)](https://academic.oup.com/manchester-scholarship-online/book/21388); [Letters to Serena (1704), Folger Shakespeare Library](https://catalog.folger.edu/record/746208); [Thomas Aquinas, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aquinas/).
+**Sources and further reading (November 2026):** [Dictionary of Irish Biography, “Toland, John”](https://www.dib.ie/biography/toland-john-a8584); [Justin Champion, Republican Learning (2003)](https://academic.oup.com/manchester-scholarship-online/book/21388); [Letters to Serena (1704), Folger Shakespeare Library](https://catalog.folger.edu/record/746208); [Thomas Aquinas, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/aquinas/).

@@ -15,7 +15,7 @@ _Based on a video lecture from 2020._
 
 ---
 
-Atheism is a fascinating phenomenon from a sociological standpoint. It is the rejection of religion — and while in some countries this carries no particular stigma, in many others it remains a loaded word. Few people will voluntarily call themselves atheists, even if that is effectively what they are.
+Atheism is sociologically interesting. Disbelief in God, belief that God does not exist and atheist self-identification describe different aspects of a person’s position. In some societies, openly identifying as atheist carries social costs.
 
 Here I want to talk about the difficulties of counting atheists, primarily in the United States, and to work through one scientific paper with an interesting methodological finding.
 
@@ -32,13 +32,13 @@ The result is very different figures depending on method:
 - According to Pew Research Center (2015), **3% of Americans** identify as atheist in a direct survey. 
 - When offered a binary question — "Do you believe in God, yes or no?" — **11%** answer no in the Gallup estimate cited by the authors.
 
-The range from 3 to 11% looks significant, but these are still very small numbers. Which raises the question: what would happen if we could methodologically eliminate the social pressure factor?
+The two surveys measure different characteristics: self-identification and disbelief in God. Social desirability may affect responses to both questions.
 
 That is precisely what the authors of the paper in question attempted.
 
 ## Hypothesis and Method: The Unmatched Count Technique
 
-The paper's hypothesis is simple: **if atheism is measured using methods that exclude social pressure, the figure will be substantially higher**.
+The authors test whether indirect measurement of disbelief in God produces a higher prevalence estimate.
 
 To test this, the researchers drew two samples totalling 4,000 respondents (data provided by YouGov, a reputable panel) and applied an indirect method called the **Unmatched Count Technique (UCT)**.
 
@@ -48,7 +48,7 @@ The logic is as follows. Participants are split into two groups:
 
 **Group two** receives the same statements plus one socially sensitive one — for instance, "I use substances." They also mark the number that apply.
 
-The difference in average responses between the two groups indirectly reveals what percentage of people use substances — without ever asking them directly. 
+The difference between mean counts estimates endorsement of the sensitive item. Interpretation relies on random assignment, the absence of design effects on the other items, and truthful counting. See [Blair & Imai (2012)](https://doi.org/10.1093/pan/mpr048).
 
 In this study, the sensitive statement was: "I do not believe in God."
 
@@ -83,7 +83,7 @@ The validity check deserves special attention. The authors report an estimated 3
 
 ## Conclusions
 
-The UCT approach clearly needs further refinement. But the underlying logic is an important step. The point of science is not to build a pretty model — it is to get closer to the truth: how many people actually do not believe in God but do not say so out loud?
+UCT offers a way to study sensitive beliefs through indirect survey questions. Reliable inference requires checking the assumptions and quantifying uncertainty.
 
 The study suggests that indirect measurement can yield higher estimates of religious disbelief. The size of that difference remains uncertain.
 
@@ -91,4 +91,8 @@ The study suggests that indirect measurement can yield higher estimates of relig
 
 ---
 
-_Reference: Gervais W.M., Najle M.B. (2018). [How many atheists are there?](https://doi.org/10.1177/1948550617707015) Social Psychological and Personality Science, 9(1), 3–10._
+
+**Sources and further reading**
+
+- Gervais, W. M., & Najle, M. B. (2018). [How many atheists are there?](https://doi.org/10.1177/1948550617707015) *Social Psychological and Personality Science*, 9(1), 3–10.
+- Blair, G., & Imai, K. (2012). [Statistical Analysis of List Experiments](https://doi.org/10.1093/pan/mpr048). *Political Analysis*, 20(1), 47–77.

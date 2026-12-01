@@ -73,7 +73,7 @@ Some of Machiavelli’s ideas resonate with Sun Tzu’s Art of War. Historical c
 
 ---
 
-**Sources and further reading (editorial update, 29 November 2026)**
+**Sources and further reading (29 November 2026)**
 
 - [Machiavelli, The Prince, chs. VI, XVII, XVIII, XXV](https://www.gutenberg.org/ebooks/1232).
 - [Machiavelli, Discourses on Livy, I, 11–12](https://www.gutenberg.org/ebooks/10827).

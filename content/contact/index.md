@@ -1,6 +1,7 @@
 ---
 title: "Contact"
 description: "Contact Nikita Obraztsov"
+translationKey: "contact"
 ---
 ## Get in touch
 

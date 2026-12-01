@@ -3,6 +3,7 @@ title: "Presentation at the Russian Religious Studies Society Congress"
 date: 2026-10-15
 tags: ["news", "research", "computational religious studies"]
 translationKey: "news-rro-2026"
+description: "Congress presentation on measuring religiosity: bibliometric analysis and semantic clustering of OpenAlex records."
 ---
 On 15 October 2026, I presented at the IX Congress of the Russian Religious Studies Society. The talk, titled "The Operationalisation of Religiosity as an Unresolved Problem in Contemporary Religious Studies: A Computational Perspective," reported the first stage of an ongoing research project.
 
@@ -26,7 +27,7 @@ Smirnov, M. Yu. (2015). *Vozmozhno li otkazatsia ot kontsepta religioznosti pri 
 
 **Preprocessing:** duplicate records were removed by ID and DOI; duplicate texts were consolidated for text analysis. Language filtering used proportions of stop words, and short or missing abstracts were excluded.
 
-**Clustering:** TF-IDF, dimensionality reduction using truncated SVD (100 dimensions), and k-means with k from 4 to 20. The eight-region solution was chosen for interpretability and stability. Silhouette scores across the tested solutions were low (0.046–0.058), consistent with overlapping regions of a continuous semantic space. Four broader families provide a coarser description.
+**Clustering:** TF-IDF, dimensionality reduction using truncated SVD (100 dimensions), and k-means with k from 4 to 20. The eight-region solution was chosen for interpretability and stability. Silhouette scores across the tested solutions were low (0.046–0.058), indicating weak separation between clusters in the semantic space. Four broader families provide a coarser description.
 
 ## Results
 

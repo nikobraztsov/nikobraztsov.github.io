@@ -1,9 +1,9 @@
 ---
 title: "The Concept of Belonging Without Believing in the Context of Orthodox Identity Formation in Russia"
 date: 2025-11-01
-description: "Conference paper presented at the VII All-Russian Sociological Congress, Moscow, November 2025. On the gap between declared Orthodox affiliation and actual religious practice in contemporary Russia."
+description: "Conference paper (2025) on Orthodox affiliation and religious practice in Russia, with a December 2026 note on measurement and sources."
 tags: ["texts", "sociology of religion", "secularization", "orthodoxy", "academic"]
-summary: "Conference paper presented at the VII All-Russian Sociological Congress, Moscow, November 2025. On the gap between declared Orthodox affiliation and actual religious practice in contemporary Russia."
+summary: "Conference paper (2025) on Orthodox affiliation and religious practice in Russia, with a December 2026 note on measurement and sources."
 ---
 
 *Published in: Sociology and Society: Formation and Functioning of Social Memory. Proceedings of the VII All-Russian Sociological Congress. Moscow, November 2025. EDN QUINAN.*
@@ -22,6 +22,20 @@ European University at Saint Petersburg, Saint Petersburg, Russia.
 **Keywords:** contemporary religious situation, belonging without believing, secularization, Orthodoxy.
 
 ---
+
+## Note on measurement and sources (1 December 2026)
+
+The existing English version of the conference text is retained below. Several details merit clarification for readers using it as a source of survey data.
+
+- The [Sreda survey on Orthodoxy and citizenship](https://sreda.org/opros/pravoslavnaya-vera-i-rossiyskoe-grazhdanstvo-nerazdelimyi-ili-ne-svyazanyi) was fielded in April 2014 (1,500 adults; fieldwork by FOM). The report gives 13% agreement with inseparability, 10% with separation and 77% choosing neither statement. The last category cannot be treated as a direct estimate of support for or opposition to civil religion.
+- The [2011 report on communion](https://sreda.org/opros/chastota-prichastiya) reports 2% of Orthodox-identifying respondents confessing and receiving communion **once a month or more often**, and 1% in the full sample, in the November 2011 ISPI RAS survey. The original article’s wording “more than once a month” is too restrictive. The report also distinguishes survey-specific definitions of Orthodox identity.
+- The [2016 Sreda report](https://sreda.org/lodka/issledovanie-sredyi-raz-dva-tri) confirms the 69% response to the filioque item. The result concerns one doctrinal question; religious belonging, knowledge and belief require separate measurements.
+- [Pew’s 2017 report](https://www.pewresearch.org/religion/2017/11/08/orthodox-christianity-in-the-21st-century/) provides an independent comparison: 6% of Orthodox respondents in Russia reported weekly attendance, 15% rated religion very important and 18% prayed daily. A [2024 FOM survey](https://fom.ru/TSennosti/15011/) found 62% Orthodox identification using its combined belief/confession question. The figures come from different instruments and years.
+- Estimating the share satisfying all of Furman and Kääriäinen’s criteria in 2025 requires joint distributions or microdata. The 20% figure in the original article has not been independently established by the sources checked here. The original table for the 2013 Trinity item and the canonical interpretation of a universal three-week communion requirement also require further verification.
+
+The gap between affiliation and participation supports investigating cultural religious identity. Establishing belonging without believing specifically calls for direct measures of belief linked to affiliation at the individual level. The proposed mechanisms in the article are hypotheses for further empirical work.
+
+## Conference text (English version)
 
 This article examines the phenomenon of belonging without believing and the applicability of this sociological concept to the religious situation in contemporary Russia. Orthodox identity was taken as the basis for analysis, which reflects the format and thematic focus of the conference.
 

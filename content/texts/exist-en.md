@@ -1,14 +1,14 @@
 ---
 title: "Does Religion Exist? Three Approaches to Studying It"
 date: 2024-08-05
-description: "Realism, phenomenology, and constructivism — three frameworks scholars use when approaching the phenomenon of religion. A breakdown with examples and criticism of each."
+description: "An introductory lecture on realism, phenomenology and constructivism in religious studies, with examples and methodological questions."
 tags: ["lecture", "religious studies", "methodology", "phenomenology"]
-summary: "Realism, phenomenology, and constructivism — three frameworks scholars use when approaching the phenomenon of religion. A breakdown with examples and criticism of each."
+summary: "An introductory lecture on realism, phenomenology and constructivism in religious studies, with examples and methodological questions."
 translationKey: "texts-concept-of-religion"
 showToc: true
 ---
 
-**Editorial note, 26 November 2026.** The lecture uses three approaches as an introductory teaching framework. Scientific realism, naturalism, essentialism and reductionism concern different philosophical questions; they need not be adopted together (see [Scientific Realism](https://plato.stanford.edu/entries/scientific-realism/)). Geertz's interpretive anthropology illustrates an approach centred on meaning. The phenomenology of religion has a distinct intellectual tradition. Constructivist analyses of the category of religion also need not deny the existence of the practices and institutions being classified (see [On the Category of Religion](https://doi.org/10.1093/jaarel/lfad065)).
+**Update, 26 November 2026.** The lecture uses three approaches as an introductory teaching framework. Scientific realism, naturalism, essentialism and reductionism concern different philosophical questions; they need not be adopted together (see [Scientific Realism](https://plato.stanford.edu/entries/scientific-realism/)). Geertz's interpretive anthropology illustrates an approach centred on meaning. The phenomenology of religion has a distinct intellectual tradition. Constructivist analyses of the category of religion also need not deny the existence of the practices and institutions being classified (see [On the Category of Religion](https://doi.org/10.1093/jaarel/lfad065)).
 
 
 *Based on a video lecture.*
@@ -35,23 +35,23 @@ Realism draws two main lines of criticism. First, reductionism: it seems to redu
 
 ## Second Approach: Phenomenology
 
-The phenomenological approach may surprise you, because it starts not from objective reality but from the experiences and sensations of the individual believer.
+The phenomenological approach focuses on the lived experience of religious people.
 
-Proponents of this approach hold that our knowledge is effectively limited to the presence of a phenomenon in our consciousness. We cannot study religion as an objectively existing object. We must study it as a phenomenon of individual consciousness. This means studying Christianity not from the standpoint of what people believe, when they go to church, what rituals they perform. No. We must interpret religion from the standpoint of the personal experience of the believer, from the standpoint of the category of the sacred introduced by the religious scholar and theologian Rudolf Otto.
+In the framework discussed here, the researcher tries to understand how religious phenomena are experienced by believers. In studying Christianity, for example, one can examine the meanings participants attach to rituals, beliefs and sacred objects. Rudolf Otto’s category of the sacred offers one way to approach these experiences.
 
-The crucial difference from realism is this: phenomenology is a descriptive discipline. It aims to describe experience as fully and precisely as possible. Not to explain — to describe. This is why the very title of Boyer's book, *Religion Explained*, sounds to a phenomenologist like an absurdity: how can religion be explained? Religion is not a table. It is something that exists in human consciousness, and that is precisely what phenomenologists are interested in.
+Phenomenological inquiry in this teaching framework gives priority to the careful description of experience. Boyer’s *Religion Explained* illustrates the explanatory ambitions of cognitive religious studies. These research aims can be pursued within the same broader field.
 
-A good illustration of the phenomenological spirit in anthropology is Clifford Geertz's famous essay "Deep Play: Notes on the Balinese Cockfight." Geertz does not reduce cockfighting to a single explanation — he does not say, as a Durkheimian would, that cockfights reinforce social solidarity, and leave it at that. He maps the complex web of connections around the cockfight and then interprets them from the standpoint of how the people themselves experience what is happening. His approach is called interpretive for precisely this reason. That is what interests Geertz, and that is what he takes to be proper scholarship.
+Clifford Geertz’s famous essay “Deep Play: Notes on the Balinese Cockfight” illustrates interpretive anthropology. He examines the web of social connections and meanings surrounding cockfighting, including how participants understand the event. His work is a useful example of research centred on cultural meaning.
 
-Another important feature of phenomenology: the subject and object of study tend to merge. If a scholar genuinely wants to understand the experience of a Christian, they practically need to participate in the same sacraments and share the same sacred objects. This is why, listening to Professor Zubov's lectures on various religions, I consistently feel I am listening to a theologian — someone who sincerely believes. His lectures on Islam are so deeply immersed in the tradition that he becomes at points indistinguishable from a Muslim, even though he is himself an observant Orthodox Christian.
+Understanding religious experience can involve close engagement with the participants’ world. When I listen to Professor Zubov’s lectures, I am struck by how vividly he conveys the internal logic of a religious tradition. Researchers can draw on accounts of believers and observation of practices; personal adherence is a separate matter.
 
-Phenomenology faces several lines of criticism. First, it does not ask about the nature of the experience: you describe it, but you do not even try to say what it is or what it means. Second, subjectivism: if you are talking about the personal experience of each individual, can this really be called science? Third, phenomenology comes uncomfortably close to the theological approach, since in theology too the personal experience of faith counts as a meaningful argument. The difference is real: phenomenologists do not argue for the existence of God, they study how the experience of the sacred occurs. But the boundary remains unstable.
+Phenomenology raises questions about how researchers interpret experience, how their descriptions can be assessed and how the analysis relates to theological claims. Phenomenological research treats experiences of the sacred as an object of inquiry. Its conclusions require clear methodological justification.
 
 I have referred to the phenomenological approach many times on this channel, and I think it is a very important complement to realism. Phenomenology allows us to grasp what no neuroscientific data will ever capture: the dimension of religious experience that exists exclusively inside a person.
 
 ## Third Approach: Constructivism
 
-The central claim of constructivism is this: humans have no direct access to reality. The barrier between them and reality is language. When you use certain categories, you are in effect creating a separate reality — the reality of language, the reality of terms. When you say "this is religion," you are not describing religion as such; you are constructing the term "religion." And it is precisely this term, rather than the phenomenon itself, that becomes the object of study.
+Constructivist approaches examine how the categories we use to describe social life are formed and applied. The category of religion becomes an object of research in its own right: scholars study its history, its meanings in different settings and the consequences of classifying practices and institutions as religious.
 
 Dmitry Uzlaner — probably the best-known representative of this approach in Russia, at least to me — wrote about exactly this. He argued that the word "religion" was constructed by European thinkers in the sixteenth and seventeenth centuries and then became widely used in Western scholarship. This is why the term translates poorly to Japan, China, Korea, or Mesoamerica. We have no direct access to religion as such, which means we must study the category itself: how it has been transformed, how it has been understood across different cultures, and what it covers in various contexts.
 
@@ -61,8 +61,8 @@ There is genuine substance to this. Constructivism helps dismantle myths and for
 
 ## Three Approaches, Three Legitimate Perspectives
 
-All three approaches are legitimate and have a right to exist. As Razdyakonov rightly observed, working researchers often do not even ask themselves which of these three approaches they are using. They study, say, the tsarebozhniki movement — and they simply study it. But one of the three approaches will inevitably be present, because scholarship has not yet invented a fourth.
+As Razdyakonov observed, working researchers often pursue concrete empirical questions without explicitly identifying with a philosophical school. The three approaches discussed here offer a useful introductory framework.
 
-My own view is that the best work in religious studies combines all three in some proportion. Realism provides methodological rigour and explanatory power. Phenomenology gives access to the inner dimension of experience that cannot be reduced to neurons. Constructivism reminds us that our categories are tools for describing reality, not reality itself.
+I find all three perspectives useful. Realism directs attention to explanation, phenomenology to lived experience, and constructivism to the history and use of analytical categories. A research question determines which combination of approaches is appropriate.
 
 Think about it: when you reason about religion, which of these three camps do you instinctively inhabit?

@@ -167,7 +167,7 @@ Erasmus is celebrated in the Netherlands and far beyond. The Praise of Folly con
 
 ---
 
-**Sources and further reading (editorial update, 29 November 2026)**
+**Sources and further reading (29 November 2026)**
 
 - [Desiderius Erasmus, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/erasmus/).
 - [James D. Tracy, Erasmus of the Low Countries (1996)](https://publishing.cdlib.org/ucpressebooks/public/book/erasmus-of-the-low-countries.html).

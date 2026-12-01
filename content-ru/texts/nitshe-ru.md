@@ -108,7 +108,7 @@ showToc: true
 
 ---
 
-**Источники и литература (редакция 29 ноября 2026 г.)**
+**Источники и литература (29 ноября 2026 года)**
 
 - [Friedrich Nietzsche, The Antichrist](https://www.gutenberg.org/ebooks/19322), §§ 2–7, 11, 20–29, 33–43, 60.
 - [Friedrich Nietzsche, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/nietzsche/).

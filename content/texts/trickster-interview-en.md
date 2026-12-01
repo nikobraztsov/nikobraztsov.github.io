@@ -94,3 +94,17 @@ In my picture of the world, science is not omnipotent. It is the most effective 
 So I do recognise the value of religion and philosophy. But a philosopher or a religious figure has no right to speak with authority on topics where science is competent. The opinion of a philosopher who believes humans descended from dolphins is worthless to me — as is the position of a church figure who denies macroevolution.
 
 I am regularly accused of scientism for this. But behind the label of "antiscientist" one often finds pseudoscientists and obscurantists who resent the fact that contemporary science does not confirm their views — and who attempt to discredit science itself in response. My suggestion to them: go and have a tooth treated using bark of oak and meditation instead of anaesthetic. Then remove your glasses, take out your contact lenses, throw away your smartphone. The same recommendation applies, incidentally, to postmodern philosophers who call for abandoning the search for truth and the chimera of rationality.
+
+---
+
+## Note dated 30 November 2026
+
+The interview reflects my views and circumstances in April 2022. Several points merit clarification.
+
+- The Brights movement promotes civic recognition of people with naturalistic worldviews. Its [official website](https://www.the-brights.net/movement/) continues to describe its programme and ways to participate. Assessing the current scale of its activities would require separate evidence.
+- Thomas Nagel’s [“What Is It Like to Be a Bat?”](https://www.philosopher.eu/others-writings/nagel-what-is-it-like-to-be-a-bat/) (1974) concerns the subjective character of experience. Religious experience remains a topic of psychological and sociological research using interviews, self-reports and experimental methods.
+- Assessments of secular communities depend on the outcome being measured. A [field study of Sunday Assembly](https://doi.org/10.1371/journal.pone.0242546) (2021), for example, found increased self-reported social bonding after collective rituals. Long-term participation and institutional durability require separate investigation.
+
+- The definition of religion discussed here follows [Robert Bellah’s abbreviated formulation](https://tif.ssrc.org/2011/11/02/where-did-religion-come-from/) of Clifford Geertz’s definition. Geertz’s full formulation also includes the apparent factuality of the symbolically constructed order.
+
+My current research interests are described on the [Research](/research/) page.

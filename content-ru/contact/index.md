@@ -1,6 +1,7 @@
 ---
 title: "Контакты"
 description: "Контактная информация"
+translationKey: "contact"
 ---
 
 ## Написать мне

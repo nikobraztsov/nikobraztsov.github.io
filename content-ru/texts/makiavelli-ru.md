@@ -73,7 +73,7 @@ showToc: true
 
 ---
 
-**Источники и литература (редакция 29 ноября 2026 г.)**
+**Источники и литература (29 ноября 2026 года)**
 
 - [Machiavelli, The Prince, chs. VI, XVII, XVIII, XXV](https://www.gutenberg.org/ebooks/1232).
 - [Machiavelli, Discourses on Livy, I, 11–12](https://www.gutenberg.org/ebooks/10827).

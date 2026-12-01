@@ -11,7 +11,7 @@ translationKey: "texts-modern-belief"
 showToc: true
 ---
 
-**Editorial note, 26 November 2026.** The demographic projections have been updated since the lecture. The [2015 Pew projection](https://www.pewresearch.org/religious-landscape-study/2015/04/02/religious-projections-2010-2050/) still placed Christianity first in 2050. In the [new projection published on 18 November 2026](https://doi.org/10.58094/qx43-nn81), Muslims account for a projected 32.1% of the world population in 2050, Christians 28.5%, and the unaffiliated 19.9% ([data table](https://www.pewresearch.org/future-of-world-religions/region/world/)). These are conditional projections that incorporate demographic and religious-switching assumptions. The projected variable is religious affiliation. The prevalence of particular beliefs and practices is outside the scope of these estimates. The lecture's Russian survey figures are retained as historical claims pending verification against original questionnaires. The transformation of religion and secularisation are competing or complementary analytical frameworks; a decline in institutional affiliation does not by itself establish growth in alternative spirituality.
+**Update, 26 November 2026.** The demographic projections have been updated since the lecture. The [2015 Pew projection](https://www.pewresearch.org/religious-landscape-study/2015/04/02/religious-projections-2010-2050/) still placed Christianity first in 2050. In the [new projection published on 18 November 2026](https://doi.org/10.58094/qx43-nn81), Muslims account for a projected 32.1% of the world population in 2050, Christians 28.5%, and the unaffiliated 19.9% ([data table](https://www.pewresearch.org/future-of-world-religions/region/world/)). These are conditional projections that incorporate demographic and religious-switching assumptions. The projected variable is religious affiliation. The prevalence of particular beliefs and practices is outside the scope of these estimates. The lecture's Russian survey figures are retained as historical claims pending verification against original questionnaires. The transformation of religion and secularisation are competing or complementary analytical frameworks; a decline in institutional affiliation does not by itself establish growth in alternative spirituality.
 
 
 _Transcript of a public lecture delivered in Moscow in 2026._
@@ -34,101 +34,101 @@ The main thesis that can be stated as broadly established: **the religious lands
 
 Perhaps the sociologist who contributed most to understanding where religion was heading in the 19th and 20th centuries was Max Weber. He made a Copernican turn in sociology: from the analysis of general processes, he moved to the analysis of the social action of the individual. He identified four types of social action: instrumental-rational, value-rational, traditional, and affective.
 
-He also gave us the concept of the _disenchantment of the world_: as science and technology develop, the role of religion gradually changes. If religion was once constitutive — touching all spheres of life, explaining natural processes — a transition follows from religious explanations to scientific ones. Secular institutions begin to displace religious ones, and religion loses its absolute sacred authority. In this way, Weber anticipated secularization theory.
+Weber’s concept of disenchantment concerns the historical rationalisation of social life and the diminishing role of magical explanations. The institutional position of religion, individual beliefs and participation can change along different trajectories.
 
 ## Secularization Theory
 
 In the 1960s and 70s secularization theory was enormously popular in the West. Its chief proponent was Peter Berger, who wrote apocalyptic forecasts: religion would eventually be a tiny marginal fragment of society, surrounded by a vast secular narrative. As it turned out, this was wrong — and in the late 1990s Berger publicly abandoned the theory, saying: "I was wrong." It takes extraordinary courage to admit that.
 
-What is secularization in brief? It is the systematic decline of the role of religion in society. Three elements:
+José Casanova (1994) distinguishes three analytically separate meanings of secularization in [Public Religions in the Modern World](https://doi.org/10.7208/chicago/9780226190204.001.0001): institutional differentiation, decline of religious belief and practice, and privatization.
 
-**First — the autonomy of spheres**: politics, law, economics, and science from religion. Today we live in a world where people very rarely relate their economic or political behavior to religion.
+**Institutional differentiation.** Politics, law, the economy and science acquire distinct institutional logics and greater autonomy from religious authority.
 
-**Second — belief becomes private**. It is nobody's business where I go after this lecture — to pray in a Buddhist temple, an Orthodox church, or a synagogue.
+**Privatization.** Religious commitment may become a matter of personal life. Casanova’s analysis of public religions also highlights cases of renewed religious engagement in public affairs.
 
-**Third — the declining weight of religious institutions** in the public sphere. This is criticized: look at religious conflicts in Nigeria, in the Middle East — religion continues to influence society. But these are fields of discussion, not absolute truths.
+**Decline of belief and practice.** Changes in religious participation and conviction can be examined with repeated surveys. The three processes can follow different trajectories.
 
-Let us look at data. According to Gallup, between 1993 and 2023 the share of Americans calling religion "very important" in their lives fell from 60 to 45 percent. There are fluctuations — perhaps linked to political events or economic crises. But the trend is there.
+In Gallup surveys, 45% of US adults described religion as very important in 2023 and 47% in 2025. The long-term decline includes fluctuations.
 
-Another telling graph: countries with the lowest GDP per capita cluster in the top left corner — a very large share of their populations consider religion extremely important. High-GDP countries cluster in the opposite corner. The exception: the United States. More on that below.
+Cross-national comparisons often find an association between economic development and lower subjective importance of religion. Historical, institutional and demographic differences complicate the interpretation of such comparisons.
 
-A survey of 20 countries also shows: over the past two decades, the share of people calling themselves religious fell from 68 to 56 percent, the non-religious grew from 21 to 28 percent, and convinced atheists from 6 to 10. The gap between these groups has narrowed from three-to-one to two-to-one.
+The [2023–24 Religious Landscape Study](https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/) documents long-term religious change in the United States and relative stability since 2019. Cross-national trends depend on which countries, questions and years are included.
 
-The baseline postulate of contemporary secularization theory: from generation to generation, religiosity declines, and this process is virtually impossible to stop. It is connected to the level of social well-being. In leading academic journals this thesis no longer needs to be proven — a reference to existing work is sufficient.
+Generational replacement is central to research on secularisation. Cohort differences can persist over time; historical events and state policy can change religious trajectories.
 
 ## The PIB Model
 
-Contemporary secularization theory describes the decline through the PIB model (Participation — Importance — Belonging).
+The PIB model (Participation — Importance — Belonging) describes a sequence of changes in three dimensions of religiosity. Stolz and colleagues (2025) test this hypothesis using international survey data.
 
-**First — practice leaves (P).** This is the most resource-intensive stage: to go to church you need to get up, prepare, know prayers, interact with a priest. In a world where people queue at self-checkout rather than talk to a cashier, this is a serious obstacle. The classic illustration: wrestling in Anglican churches in the UK — things have gotten so bad they stage comedic imitation bouts to attract any attention.
+**First — participation (P).** Public religious practice declines. Attending services requires time and organisational effort.
 
-**Second — importance leaves (I).** People begin saying religion is not so important in their lives. In the United States, this is the Gallup decline from 60 to 45 percent.
+**Second — importance (I).** The subjective importance of religion declines. In Gallup surveys, 45% of US adults rated religion very important in 2023 and 47% in 2025.
 
-**Third — belonging leaves (B).** This is the final stage. Even when someone no longer attends church and religion feels unimportant, they still say "I'm Orthodox" or "I'm Christian." But gradually this identity fades too. Phil Zuckerman's _Society Without God_ describes Danes who no longer connect their lives to religion in any meaningful way — but continue to baptize their children simply out of habit: "it is our cultural heritage."
+**Third — belonging (B).** Religious affiliation can persist after participation and importance decline. In some countries, the unaffiliated share subsequently increases.
 
-Why this order? Because attending church requires the most resources. Declaring religion important is free — no need to go anywhere. Identity is the most durable, tied to family memory, culture, literature.
+PIB describes patterns across countries and cohorts. Aggregate indicators cannot establish the sequence of changes within every individual biography. Differences in the costs of practices offer one possible explanation.
 
 ## Ronald Inglehart
 
 One of the most influential representatives of contemporary secularization theory was Ronald Inglehart. His last book, _Religion's Sudden Decline_ (2021), is essential reading. He passed away recently.
 
-Inglehart speaks of _existential security_: when a society achieves a high level of it — people are confident that someone will take care of them if something goes wrong — religiosity declines. He led the World Values Survey for decades, working with the best data available. Until 2022, including Wave 7, Russia was part of these surveys.
+Inglehart’s work links existential security and changing values to religious decline. He draws on the World Values Survey to investigate long-term changes across societies.
 
-The United States long stood as an exception: existential security was growing but religiosity remained high. Inglehart explains this through the absence of a welfare state: no national health service, no subsidized education, people take on debt — religion persists as a support structure. However, since 2007 the US has been secularizing faster than other countries. The main exception is ceasing to be an exception.
+The United States has historically been more religious than many wealthy societies. Inglehart connects this to differences in existential security and social protection, among other factors. His account is a comparative explanation that can be assessed with survey evidence.
 
 An important feature of Inglehart's approach: unlike classical secularization theory, he does not consider this process irreversible. If values of individual choice yield to values of reproduction or community, the process can reverse.
 
 ## Steve Bruce
 
-Steve Bruce is the last knight of classical secularization theory. His book _God is Dead_ is, by my count via OpenAlex, the most cited work on the topic. Bruce's argument: the main enemy of faith is not atheism, but relativism. When religion becomes "one among many," it loses its position. He emphasizes the role of individualism and equality in religious decline, and considers the process irreversible since the mechanisms of religious socialization — Sunday schools, religious universities — have been dismantled. Churches stand empty.
+Steve Bruce’s _God is Dead_ (2002) is a major statement of secularization theory. He emphasises religious pluralism, individualism and the weakening of mechanisms of religious socialisation.
 
 ## Russia: An Interesting Case
 
 Russia is a fascinating example. The transition from the Soviet system to the post-Soviet brought a religious revival. The pivot point was 1988, the millennium of the Baptism of Rus. In the 1990s, all religious movements poured in — from Hare Krishnas to new-age movements.
 
-The Orthodox Church became number one — cultural and political influence enormous. According to VTsIOM and FOM, 60 to 80 percent of Russians call themselves Orthodox. But what percentage attends a service at least once a month? Between 10 and 20 percent — and this at a frequency that, by apostolic canons, is very rare: missing three Sunday services without valid cause is grounds for excommunication.
+Orthodox identification is widespread in Russia. In [Pew’s 2017 report](https://www.pewresearch.org/religion/2017/05/10/religious-belief-and-national-belonging-in-central-and-eastern-europe/), 7% of Russian adults reported weekly attendance. Among Orthodox adults the figure was 6% ([Pew, 2017](https://www.pewresearch.org/religion/2017/11/08/orthodox-christianity-in-the-21st-century/)). The sample bases differ.
 
-If we add questions about regular communion, Bible reading, prayer — the figure rapidly drops to 2–5 percent. Some striking data:
+Other indicators include frequency of prayer, communion, reading sacred texts and doctrinal knowledge. Each measures a different aspect of religiosity.
 
-- Only 9% of Orthodox Russians knew the dogma of the Holy Trinity (FOM, 2013). This is the central dogma — it is what makes someone a Christian.
-- Only 2% of respondents take communion regularly.
-- A figure of 69% is cited in the lecture for agreement with a formulation associated with the filioque. The original survey wording and denominator need verification. A response to one doctrinal question does not establish Catholic affiliation.
+- Doctrinal knowledge depends on question wording and the coding of responses.
+- Communion frequency requires a separate measure with a specified sample and period.
+- Answers to questions about the filioque describe doctrinal views; religious affiliation is measured separately.
 
-This gap is very well explained by the PIB model: first practice leaves, then importance, then belonging. Russia is at an intermediate stage.
+The gap between religious identity and participation is consistent with the PIB model. Locating Russia within the secular transition requires evidence about changes in all three dimensions.
 
 The mainstream sociological position is that Soviet anti-religious policy suppressed religiosity, and when those conditions were lifted, people realized: being Orthodox is legitimate, it's encouraged. Orthodoxy revived sharply — this is called revitalization. Meanwhile, a pro-Orthodox consensus formed to which even atheists subscribed, as the sociologists of religion Furman and Kaariainen noted.
 
 ## Religious Transformation: Where Does Religiosity Go?
 
-The developed world is becoming less religious — where conditions for this exist. But this does not mean religion is dying.
+Institutional religiosity is declining in many developed countries, alongside diverse individual and collective forms of religious life.
 
 According to [Pew Research (2025)](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/), the Christian population grew by 122 million, the Muslim population by 347 million and the religiously unaffiliated population by 270 million between 2010 and 2020. These figures concern religious affiliation. The 2015 demographic projection still placed Christianity first in 2050; see the dated update above for the revised projection.
 
-A quarter of the world's population are now religiously unaffiliated (nones). In the Netherlands — already 72%, Norway 62%, the UK 58%. Crucially: these are not atheists. A person who answered "none" to a religion question may perfectly well order a tarot reading that evening. Nones hold very diverse views — what unites them is not being satisfied by institutional religion.
+Pew estimates that 24.2% of the global population was religiously unaffiliated in 2020. In the Netherlands the share was 54%. The category includes atheists, agnostics and people with a range of religious and spiritual beliefs.
 
-Where do people go when they leave religion? Almost everywhere: they exit Christianity. Most move into the "no religion" category, not into another confession.
+Pew’s 2025 study of 36 countries finds substantial losses through switching among Christians and Buddhists. In most countries examined, more adults entered the unaffiliated category than left it.
 
-Among Protestant directions, the fastest-growing today is Pentecostalism — explosively active in Africa and Latin America. In traditionally Catholic countries like Argentina and Mexico, the Catholic Church is losing ground: it is perceived as an old, complacent monopoly. People move to Protestants because there are infinite Protestant options — from radical liberals to Amish.
+Pentecostal and other evangelical churches have become important participants in religious change in Latin America. Explaining switching requires data on motives, social networks and local religious institutions.
 
 ## The Transformation Paradigm
 
-Religion does not disappear — it adapts. This is a refined research framework that absorbed the best of secularization theory and added context: crystals, astrology, digital religion.
+The transformation paradigm draws attention to changing forms of religious life, including individual practices, astrology and digital communities.
 
-The transformation paradigm holds: institutional religion declines, but flows somewhere else. People who left Orthodoxy and started charging crystals — they have not been lost to religion. They have become part of another, horizontal, diffuse religion. They draw on coaches, read strange books. This is _bricolage_ in Lévi-Strauss's sense: like a magpie gathering shiny things and building something of its own. A person takes yoga, the beauty of Orthodox liturgy, charges a crystal, checks their horoscope, considers a Hindu guru divine. The result: a custom-built religion, tailored to personal needs, without judgment — not formally affiliated with anything, yet fulfilling spiritual needs.
+Religious bricolage describes combinations of elements from different traditions, such as yoga, Orthodox imagery and astrology. Their origins and relationship to religious disaffiliation are distinct empirical questions.
 
-Recall Inglehart: spiritual needs do not disappear. If someone is no longer satisfied by the Orthodox Church, they are satisfied by crystals.
+The hypothesis that spiritual needs persist as institutional religiosity declines can be tested using repeated measures of beliefs and practices.
 
-A useful concept here is **fuzzy religiosity**: most people live in blurred belonging. In Russia, the average person goes to church roughly twice a year — Easter and Christmas. They somehow position themselves relative to something, but do not belong to the inner circle of the genuinely devout.
+**Fuzzy religiosity** describes diffuse and intermediate forms of religious belonging and participation. Their prevalence depends on the country and indicator.
 
-Grace Davie formulated the concept of **vicarious religion**: most people approve of the existence of religious institutions and passively support them, but do not participate regularly. A small religious minority "carries the religious function" for everyone. The Orthodox Church enjoys very high support across all surveys — this is essentially vicarious religion. The person calls themselves Orthodox, respects the church, doesn't attend — but walking into an Orthodox café for coffee? Sacred.
+Grace Davie’s concept of **vicarious religion** describes religious activity performed by an active minority on behalf of a wider population that recognises and approves of it. Applying the concept to Russia requires evidence about how people understand the role of religious organisations.
 
 ## What Does the Modern Person Actually Believe?
 
-**Astrology.** 43% of American women aged 18–49 believe in astrology (fewer men). Notably, this figure drops sharply for people over 50 — this is a young people's practice, not "old ladies believing in signs." Pew researchers note that people often do this casually — not entirely seriously, more as a social practice. According to VTsIOM, virtually all Russians know their zodiac sign; 42% read astrological forecasts with varying frequency, but only 3% do so regularly and seriously.
+**Astrology.** In Pew’s 2025 survey, 43% of American women aged 18–49 reported believing in astrology. Consulting horoscopes out of curiosity or for entertainment is a separate measure. Age differences in a single survey do not establish cohort effects.
 
-**Conspiracy theories.** Up to 40% of Russians continue to believe in secret organizations. A VTsIOM survey from September 2025 showed that nearly 30% of Russians allow for the possibility of chip implantation. Interestingly, people often simultaneously believe in conspiracy theories that are mutually contradictory.
+**Conspiracy theories.** Belief in conspiracy theories is another topic in the study of contemporary worldviews. Its prevalence depends on the wording of survey items and the specific claims investigated.
 
-**Science and pseudoscience.** 33% of American adults believe humans existed in their current form from the very beginning — no evolution. 60% accept evolution. Education itself is not a significant predictor of religiosity: in Russia there is no significant correlation between education level and frequency of church attendance. Some data suggest the more educated tend to attend religious institutions slightly more often.
+**Science and pseudoscience.** Pew’s 2019 study shows that estimates of acceptance of evolution are sensitive to question wording, including whether divine involvement is offered as a response option. The relationship between education and religiosity depends on the outcome and context.
 
 **Generational theory.** Popular descriptions of generations often attribute differences to birth cohorts without separating age and period effects. Empirical analysis of cohort effects requires suitable data and identifying assumptions ([Pew, 2023](https://www.pewresearch.org/decoded/2023/05/22/assessing-the-effects-of-generation-using-age-period-cohort-analysis/)).
 
@@ -136,21 +136,21 @@ Grace Davie formulated the concept of **vicarious religion**: most people approv
 
 A distinct and very interesting trend: religion in digital environments. There is a real functioning religious robot — Bless U-2, made in Germany. There are religious chatbots trained on corpora of sacred texts, offering conversations with Jesus or other figures.
 
-I am currently conducting a substantial research project on religious chatbots — this is my research focus. I am particularly interested in Magisterium AI — a Catholic chatbot trained on nearly 30,000 specifically Catholic documents. This is an attempt to replace the experience of speaking with a priest with speaking with a chatbot. Religion is trying to adapt to contemporary reality.
+I am especially interested in Magisterium AI, a Catholic chatbot that draws on a library of religious documents and supplies source citations. The example offers a way to study digital mediation of religious communication. The size of its reference library and the model’s training dataset are distinct quantities.
 
 I spent about half an hour chatting with Magisterium AI. I tried to convert it to Orthodoxy — without success: "A respected position, but our documents say this." A fairly resilient interlocutor.
 
 ## Conclusions
 
-When religion exits the domain of knowledge, that domain is often filled by strange things — completely unproven but highly influential. Astrology, conspiracy theories, generational theory are examples.
+Astrology, conspiracy beliefs and popular explanations of generational differences each require separate investigation. Their relationship to changes in religiosity is an empirical question.
 
 Religion is closely connected with social life, a topic central to Durkheim. Secular organisations also experiment with collective rituals. A [field study of Sunday Assembly](https://doi.org/10.1371/journal.pone.0242546) found increases in reported social bonding and positive affect after meetings. The findings document one mechanism of secular solidarity. The extent to which secular congregations can fulfil the other social functions of religious institutions remains an open question.
 
 Two directions of religious process:
 
-On one hand, the decline of institutional religion — we have discussed and evidenced this. Practice leaves, then importance, then belonging — perfectly in line with the PIB model.
+One direction of change is declining institutional religiosity, examined through participation, importance and affiliation.
 
-On the other hand, these people go nowhere. They fulfil their spiritual needs by other means. The fluid and indestructible character of religion is what the transformation paradigm emphasizes — the most current framework today, having largely supplanted classical secularization theory.
+Another direction is change in religious practices and forms of community organisation. The prevalence of emerging forms requires separate measurement.
 
 ---
 
@@ -163,3 +163,12 @@ On the other hand, these people go nowhere. They fulfil their spiritual needs by
 - Zuckerman, P. (2008). _Society Without God_. New York University Press.
 - Kaariainen, K., & Furman, D. (Eds.) (2007). _New Churches, Old Believers — Old Churches, New Believers_. Moscow; St. Petersburg: Letniy Sad.
 - Yang, F. (2011). _Religion in China: Survival and Revival under Communist Rule_. Oxford University Press.
+
+- Stolz et al. (2025). [The three stages of religious decline around the world](https://doi.org/10.1038/s41467-025-62452-z).
+- Gallup (2026). [Americans’ religious engagement holds at lower levels](https://news.gallup.com/poll/702572/americans-religious-engagement-holds-lower-levels.aspx).
+- Pew Research Center (2017). [Religious belief and national belonging in Central and Eastern Europe](https://www.pewresearch.org/religion/2017/05/10/religious-belief-and-national-belonging-in-central-and-eastern-europe/).
+- Pew Research Center (2025). [Religious switching in 36 countries](https://www.pewresearch.org/religion/2025/03/26/around-the-world-many-people-are-leaving-their-childhood-religions/); [Christian-majority countries and unaffiliated majorities](https://www.pewresearch.org/short-reads/2025/07/29/the-number-of-christian-majority-countries-fell-between-2010-and-2020/).
+- Pew Research Center (2025). [Astrology, tarot cards and fortune tellers](https://www.pewresearch.org/religion/2025/05/21/3-in-10-americans-consult-astrology-tarot-cards-or-fortune-tellers/).
+- Pew Research Center (2019). [Exploring different ways of asking about evolution](https://www.pewresearch.org/religion/2019/02/06/the-evolution-of-pew-research-centers-survey-questions-about-the-origins-and-development-of-life-on-earth/).
+- Grace Davie (2005). [Discussion of vicarious religion](https://eppc.org/publication/grace-davie-at-the-december-2005-faith-angle-forum/).
+- Magisterium AI. [Description of source library and citations](https://www.magisterium.com/about/why-magisterium-ai).

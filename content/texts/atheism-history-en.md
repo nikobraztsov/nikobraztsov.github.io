@@ -143,7 +143,7 @@ International surveys use different questions about atheism, belief and religiou
 
 ---
 
-**Sources and further reading (editorial update, 29 November 2026)**
+**Sources and further reading (29 November 2026)**
 
 - [Atheism and Agnosticism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/atheism-agnosticism/).
 - [Thomas More, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/thomas-more/).

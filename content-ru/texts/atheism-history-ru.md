@@ -139,7 +139,7 @@ XX век: атеизм приобретает политическое изме
 
 ---
 
-**Источники и литература (редакция 29 ноября 2026 г.)**
+**Источники и литература (29 ноября 2026 года)**
 
 - [Atheism and Agnosticism, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/atheism-agnosticism/).
 - [Thomas More, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/thomas-more/).

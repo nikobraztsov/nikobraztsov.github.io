@@ -62,7 +62,7 @@ This is why Russell and many others regard Spinoza as a model of intellectual co
 
 Beyond pure philosophy, Spinoza also had things to say about politics. In 1670 his Theological-Political Treatise was published anonymously, and its central argument is the following: unlimited power is destructive, and an absolute monarch has an interest in keeping the people superstitious.
 
-Following Cicero, Spinoza drew a distinction between genuine religion and superstition. Contemporary atheists often insist that religion is in no way different from belief in fortune-tellers and wizards. But for Spinoza genuine religion was something quite different. He broke radically with the Judeo-Christian tradition in its historical forms, while at the same time building his own system grounded not in faith but in reason.
+Spinoza distinguishes genuine religion from superstition. His *Theological-Political Treatise* examines the relationship between reason, religious belief and the institutions of his time. Freedom of thought is central to this project.
 
 Here is what Spinoza writes: "I have often wondered that persons who make a boast of professing the Christian religion, namely love, joy, peace, temperance, and charity to all men, should quarrel with such rancorous animosity and display daily towards one another such bitter hatred... Love of propagating religion gave place to base avarice and ambition, and the temple itself became a theatre." These words could have been written in the twenty-first century.
 
@@ -82,7 +82,7 @@ Spinoza was enormously popular in the Soviet Union. The outstanding Soviet philo
 
 The Soviet tradition interpreted Spinoza's pantheism very simply: the word "God" was just a mask behind which lay genuine atheism, and God-as-substance was simply matter given a respectable name for the sake of appearances.
 
-I think this is an insult to Spinoza's actual teaching. Pantheism for him was not a rhetorical device: he built his monist worldview in complete seriousness, and it was radically new for his time. He was a genuine revolutionary, which is precisely why he was cursed and nearly physically destroyed. Please never think that for Spinoza pantheism was just a mask.
+I think this is an insult to Spinoza's actual teaching. His monism was a serious philosophical project and a radical departure from many of the ideas of his time. I think it deserves to be read on its own terms.
 
 ---
 
@@ -90,4 +90,4 @@ I think this is an insult to Spinoza's actual teaching. Pantheism for him was no
 
 ---
 
-*Sources checked in November 2026:* [Steven Nadler, “Baruch Spinoza”, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/spinoza/), sections 1 and 2.1; [Spinoza’s letter to Fabritius, 30 March 1673](https://sacred-texts.com/phi/spinoza/corr/corr52.htm).
+**Sources and further reading (November 2026):** [Steven Nadler, “Baruch Spinoza”, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/spinoza/), sections 1 and 2.1; [Spinoza’s letter to Fabritius, 30 March 1673](https://sacred-texts.com/phi/spinoza/corr/corr52.htm).

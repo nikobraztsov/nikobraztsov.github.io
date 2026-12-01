@@ -76,4 +76,4 @@ That right matters because what children learn in school shapes what they believ
 
 ---
 
-*Sources checked in November 2026:* [Kitzmiller v. Dover, 400 F. Supp. 2d 707 (2005)](https://law.justia.com/cases/federal/district-courts/FSupp2/400/707/2414073/); [National Academy of Sciences, definitions of theory and fact](https://www.ncbi.nlm.nih.gov/books/NBK230207/); [case history and fees, Americans United](https://www.au.org/how-we-protect-religious-freedom/legal-cases/cases/kitzmiller-v-dover-area-school-district/).
+**Sources and further reading (November 2026):** [Kitzmiller v. Dover, 400 F. Supp. 2d 707 (2005)](https://law.justia.com/cases/federal/district-courts/FSupp2/400/707/2414073/); [National Academy of Sciences, definitions of theory and fact](https://www.ncbi.nlm.nih.gov/books/NBK230207/); [case history and fees, Americans United](https://www.au.org/how-we-protect-religious-freedom/legal-cases/cases/kitzmiller-v-dover-area-school-district/).

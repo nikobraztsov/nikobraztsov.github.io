@@ -33,7 +33,7 @@ I investigate whether these additional characteristics of ties improve our abili
 
 I use agent-based modelling to vary network characteristics and mechanisms of social influence in controlled simulation experiments. The model represents a practice on a continuous scale and includes individual commitment, allowing repeated interactions to affect both practice and commitment under specified assumptions. The implementation is in Python, using Mesa, NetworkX and NumPy.
 
-The experimental design compares predictive models using progressively richer network information. Held-out simulation runs are used to assess predictive performance and the contribution of additional information. A related strand investigates recovery of model parameters from simulated longitudinal network data. The project draws on research in opinion dynamics, homophily, complex contagion and analytical sociology.
+The experimental design compares predictive models using progressively richer network information. The planned evaluation uses held-out simulation runs to assess predictive performance and the contribution of additional information. A related strand investigates recovery of model parameters from simulated longitudinal network data. The project draws on research in opinion dynamics, homophily, complex contagion and analytical sociology.
 
 My work on the unweighted model also includes parameter sweeps, ablation experiments, mean-field and fixed-network baselines, and sensitivity analysis. I have examined minority shares ranging from 2% to 50% in block and growing networks.
 
@@ -67,7 +67,7 @@ For my August 2026 presentation, I used a stochastic block model with 500 agents
 
 *Independent research, 2025–present.*
 
-I examine how religiosity is conceptualised across research fields. In October 2026 I presented a bibliometric analysis of 36,515 OpenAlex records and a text analysis of 29,386 documents with English-language abstracts. Using TF-IDF, truncated SVD and k-means, I identified eight overlapping semantic regions. Manual coding of articles will assess how measurement strategies vary across these regions.
+I examine how religiosity is conceptualised across research fields. In October 2026 I presented a bibliometric analysis of 36,515 OpenAlex records and a text analysis of 29,386 documents with English-language abstracts. Using TF-IDF, truncated SVD and k-means, I identified eight clusters in a continuous semantic space. The clusters have low silhouette scores, indicating weak separation. Manual coding of articles will assess how measurement strategies vary across these regions.
 
 [Research presentation and description](/news/news-rro-congress-en/) · [Slides (Russian, PDF)](/docs/religiosity-slides.pdf)
 

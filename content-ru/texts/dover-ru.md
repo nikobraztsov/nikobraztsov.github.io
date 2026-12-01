@@ -77,4 +77,4 @@ translationKey: "texts-dover"
 
 ---
 
-*Источники, проверенные в ноябре 2026 года:* [решение суда по делу Китцмиллер, 400 F. Supp. 2d 707 (2005)](https://law.justia.com/cases/federal/district-courts/FSupp2/400/707/2414073/); [Национальная академия наук США о теории и факте](https://www.ncbi.nlm.nih.gov/books/NBK230207/); [материалы дела и судебные расходы, Americans United](https://www.au.org/how-we-protect-religious-freedom/legal-cases/cases/kitzmiller-v-dover-area-school-district/).
+**Источники и литература (ноябрь 2026 года):** [решение суда по делу Китцмиллер, 400 F. Supp. 2d 707 (2005)](https://law.justia.com/cases/federal/district-courts/FSupp2/400/707/2414073/); [Национальная академия наук США о теории и факте](https://www.ncbi.nlm.nih.gov/books/NBK230207/); [материалы дела и судебные расходы, Americans United](https://www.au.org/how-we-protect-religious-freedom/legal-cases/cases/kitzmiller-v-dover-area-school-district/).

@@ -12,5 +12,4 @@ translationKey: "media-mayak-parody-2026"
 
 [Слушать](https://smotrim.ru/audio/6003399)
 
-
-
+[Лекция о пародийных религиях](/ru/texts/parody-religions-ru/)

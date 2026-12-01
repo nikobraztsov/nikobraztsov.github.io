@@ -167,7 +167,7 @@ showToc: true
 
 ---
 
-**Источники и литература (редакция 29 ноября 2026 г.)**
+**Источники и литература (29 ноября 2026 года)**
 
 - [Desiderius Erasmus, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/erasmus/).
 - [James D. Tracy, Erasmus of the Low Countries (1996)](https://publishing.cdlib.org/ucpressebooks/public/book/erasmus-of-the-low-countries.html).

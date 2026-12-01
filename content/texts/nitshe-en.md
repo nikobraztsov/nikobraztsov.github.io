@@ -108,7 +108,7 @@ Read Nietzsche with attention to literary form, philosophical arguments and the 
 
 ---
 
-**Sources and further reading (editorial update, 29 November 2026)**
+**Sources and further reading (29 November 2026)**
 
 - [Friedrich Nietzsche, The Antichrist](https://www.gutenberg.org/ebooks/19322), §§ 2–7, 11, 20–29, 33–43, 60.
 - [Friedrich Nietzsche, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/nietzsche/).

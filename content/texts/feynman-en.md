@@ -1,9 +1,9 @@
 ---
 title: "Feynman on Science, Religion, and Doubt"
 date: 2024-01-01
-description: "A reading of The Meaning of It All. Why scientists tend not to believe, what NOMA gets right, and where Feynman goes wrong on religion."
+description: "A reading of Feynman’s The Meaning of It All: scientific doubt, religious belief, ethical values and the limits of science."
 tags: ["lecture", "science and religion", "Feynman", "philosophy of science"]
-summary: "A reading of The Meaning of It All. Why scientists tend not to believe, what NOMA gets right, and where Feynman goes wrong on religion."
+summary: "A reading of Feynman’s The Meaning of It All: scientific doubt, religious belief, ethical values and the limits of science."
 translationKey: "texts-feynman"
 showToc: true
 ---
@@ -16,7 +16,7 @@ showToc: true
 
 Richard Feynman was a Nobel laureate in physics, a participant in the Manhattan Project, and a co-author of the three-volume *Feynman Lectures on Physics*. He has long been one of my favourite scientists. I particularly appreciate his willingness to acknowledge the limits of his expertise. In his lectures on religion and politics he regularly reminds the audience of the personal nature of his judgments.
 
-*The Meaning of It All* (1998) is based on three public lectures Feynman delivered in April 1963 at the University of Washington in Seattle, as part of the John Danz Lecture Series, under the title "A Scientist Looks at Society." The book was published ten years after his death. It is not physics — it is an honest mind thinking about science, religion, and society.
+*The Meaning of It All* (1998) is based on three public lectures Feynman delivered in April 1963 at the University of Washington in Seattle, as part of the John Danz Lecture Series, under the title "A Scientist Looks at Society." The book was published ten years after his death. In these lectures Feynman reflects on science, religion and society.
 
 ## What Science Is: Three Aspects
 
