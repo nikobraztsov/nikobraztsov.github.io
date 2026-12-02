@@ -23,6 +23,14 @@ This video was prompted by a lecture by Vladislav Razdyakonov — professor at t
 
 Three approaches, then. Three frameworks through which scholars approach the phenomenon of religion and try to make sense of it.
 
+<!-- texts-dec2026:perspectives -->
+
+![Three approaches to studying religion](/images/texts-dec2026/perspectives-en.webp)
+
+*Teaching diagram based on this lecture. The approaches can overlap.*
+
+<!-- /texts-dec2026:perspectives -->
+
 ## First Approach: Realism
 
 The realist approach rests on two claims. First: the phenomenon exists objectively, in the real world. Second: it can be studied objectively, through facts and theories. That is, religion genuinely exists, it can be grasped through empirical investigation, it is a fact of reality that can be explained through other facts arranged into a complex theory.

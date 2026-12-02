@@ -73,3 +73,10 @@ Three possible outcomes: (1) operationalisation differs fundamentally across clu
 
 
 [You can find the slides in Russian here →](/docs/religiosity-slides.pdf)
+
+<!-- texts-dec2026:rro-news-link -->
+
+**Update, 2 December 2026:** [read the adapted and illustrated text of the talk](/texts/measuring-religiosity/).
+
+<!-- /texts-dec2026:rro-news-link -->
+

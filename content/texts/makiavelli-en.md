@@ -80,3 +80,12 @@ Some of Machiavelli’s ideas resonate with Sun Tzu’s Art of War. Historical c
 - [Stanford Encyclopedia of Philosophy: Niccolò Machiavelli](https://plato.stanford.edu/entries/machiavelli/).
 - [Internet Encyclopedia of Philosophy: Machiavelli](https://iep.utm.edu/machiave/).
 - [Giovanni Pico della Mirandola, Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/pico-della-mirandola/).
+
+<!-- texts-dec2026:machiavelli-texts -->
+
+![A guide to Machiavelli’s texts on religion](/images/texts-dec2026/machiavelli-texts-en.webp)
+
+*Diagram of the chapters of The Prince and Discourses discussed in this article.*
+
+<!-- /texts-dec2026:machiavelli-texts -->
+

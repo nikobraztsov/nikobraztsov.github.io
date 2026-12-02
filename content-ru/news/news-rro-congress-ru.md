@@ -71,3 +71,9 @@ description: "Доклад об измерении религиозности: �
 
 [Презентация - тут →](/docs/religiosity-slides.pdf)
 
+<!-- texts-dec2026:rro-news-link -->
+
+**Обновление от 2 декабря 2026 года:** [читать переработанный текст доклада с графиками](/ru/texts/measuring-religiosity/).
+
+<!-- /texts-dec2026:rro-news-link -->
+

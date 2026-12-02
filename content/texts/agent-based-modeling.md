@@ -19,6 +19,14 @@ In a [paper published in *Nature* in 2000](https://doi.org/10.1038/35035023), Di
 
 This is one of the central concerns of analytical sociology. Agent-based modeling (ABM) is a tool for investigating the transition from the micro to the macro level. Over the past several decades, it has found applications in demography, economics, network science, epidemiology, and other disciplines. I am particularly interested in its potential for studying religious communities.
 
+<!-- texts-dec2026:abm-links -->
+
+[Official university event page (Russian)](https://eusp.org/events/chem-kompyuternye-simulyacii-polezny-sociologu-chetyre-issledovaniya-kotorye-stoit-znat).
+
+Related reading: [From Description to Explanation: Analytical Sociology and the Study of Religion](/texts/analytical-sociology-religion/).
+
+<!-- /texts-dec2026:abm-links -->
+
 ## How to grow an artificial society
 
 We assign agents certain characteristics and behavioral rules, place them in an environment, and observe what happens as they interact. Agents can represent people, households, firms, or organizations. Depending on the research question, their environment might be a city, a market, a social network, or a simple grid.

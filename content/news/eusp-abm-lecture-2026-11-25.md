@@ -16,3 +16,10 @@ I also introduced my current research on the characteristics of social ties that
 [University event page (in Russian) →](https://eusp.org/events/chem-kompyuternye-simulyacii-polezny-sociologu-chetyre-issledovaniya-kotorye-stoit-znat)
 
 [Download my slides →](/docs/День_Социолога.pdf)
+
+<!-- texts-dec2026:abm-news-links -->
+
+**Update, 2 December 2026:** [read the illustrated text version of the lecture, with references](/texts/agent-based-modeling/).
+
+<!-- /texts-dec2026:abm-news-links -->
+

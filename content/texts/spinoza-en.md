@@ -18,6 +18,14 @@ On April 24, 1929, Albert Einstein received a telegram from New York rabbi Herbe
 
 Einstein’s reply refers to the impersonal order of nature associated with Spinoza’s philosophy. Spinoza is commonly described as a pantheist, although the adequacy of the label remains a subject of scholarly debate.
 
+<!-- texts-dec2026:spinoza-timeline -->
+
+![Selected dates in Spinoza’s life](/images/texts-dec2026/spinoza-timeline-en.webp)
+
+*Selected biographical events and publications. Source: [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/spinoza/).*
+
+<!-- /texts-dec2026:spinoza-timeline -->
+
 ## A Slandered Man
 
 Bertrand Russell praises Spinoza’s moral character in his *History of Western Philosophy*. His portrait of the philosopher emphasises intellectual integrity and the search for truth.

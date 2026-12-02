@@ -15,3 +15,10 @@ translationKey: eusp-abm-lecture-2026-11-25
 [Страница лекции на сайте ЕУСПб →](https://eusp.org/events/chem-kompyuternye-simulyacii-polezny-sociologu-chetyre-issledovaniya-kotorye-stoit-znat)
 
 [Скачать презентацию→](/docs/День_Социолога.pdf)
+
+<!-- texts-dec2026:abm-news-links -->
+
+**Обновление от 2 декабря 2026 года:** [читать текстовую версию лекции с иллюстрациями и ссылками на исследования](/ru/texts/agent-based-modeling/).
+
+<!-- /texts-dec2026:abm-news-links -->
+
