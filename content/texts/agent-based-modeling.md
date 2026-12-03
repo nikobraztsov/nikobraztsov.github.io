@@ -9,6 +9,8 @@ cover:
   image: "/images/abm/cover.webp"
   alt: "A network of interactions between agents belonging to two groups"
   relative: false
+cardSource: "EUSP · Public lecture"
+cardSummary: "Agent-based models of segregation, polarization, partner choice and epidemics: what simulations can tell us about social mechanisms."
 ---
 
 *Adapted from a lecture on agent-based modeling delivered in November 2026.*

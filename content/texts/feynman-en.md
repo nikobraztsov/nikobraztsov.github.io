@@ -6,6 +6,8 @@ tags: ["lecture", "science and religion", "Feynman", "philosophy of science"]
 summary: "A reading of Feynman’s The Meaning of It All: scientific doubt, religious belief, ethical values and the limits of science."
 translationKey: "texts-feynman"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "Feynman on scientific doubt, religious belief, ethical values and the limits of science."
 ---
 
 *Based on a video lecture.*

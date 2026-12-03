@@ -6,6 +6,8 @@ tags: ["lecture", "history of atheism", "freethought", "spinoza", "philosophy"]
 summary: "On the life and philosophy of Spinoza: excommunication from the synagogue, pantheism, the Ethics, and why Einstein invoked his name when asked about God."
 translationKey: "texts-spinoza"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "Spinoza’s life, excommunication, Ethics and his conception of God as substance."
 ---
 
 *Based on a video lecture.*

@@ -6,6 +6,8 @@ tags: ["texts", "philosophy", "rationality"]
 summary: "Based on an appearance on the Pascal's Wager podcast. On the nature and limits of rationality, astrology, and the practical uses of rational thinking."
 translationKey: "texts-rationality"
 showToc: true
+cardSource: "Pascal’s Wager · Essay"
+cardSummary: "The nature and limits of rationality, astrology and the practical application of rational thinking."
 ---
 
 *Based on an appearance on the [Pascal's Wager podcast](https://www.youtube.com/@LuckyStrikePhilosophy), November 2024. A reconstruction of the main ideas from the conversation.*

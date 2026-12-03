@@ -6,6 +6,8 @@ tags: ["lecture", "sociology of religion", "quasi-religion", "football"]
 summary: "A religious studies perspective on the similarities between football fandom and religion, and the limits of the comparison."
 translationKey: "texts-football"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "What football fans and religious communities have in common, and the limits of that analogy."
 ---
 
 *Based on a video lecture.*

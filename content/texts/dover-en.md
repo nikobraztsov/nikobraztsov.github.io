@@ -6,6 +6,8 @@ tags: ["lecture", "science and religion", "atheism", "philosophy of science", "U
 summary: "A close reading of one of the most significant court cases in American educational history — Kitzmiller v. Dover Area School District (2005). Science, creationism, and the First Amendment."
 translationKey: "texts-dover"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "The 2005 Kitzmiller v. Dover case, creationism, science demarcation and the First Amendment."
 ---
 
 *Based on a video lecture.*

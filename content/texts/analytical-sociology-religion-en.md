@@ -11,6 +11,8 @@ cover:
   alt: "Social mechanisms, the micro–macro relationship, DBO and analytical sociology in the study of religion."
   relative: false
   caption: "Decorative illustration, not an empirical data visualisation."
+cardSource: "Religious Studies in Tsarskoye Selo · 2025"
+cardSummary: "Social mechanisms, the micro–macro relationship and the DBO model in the study of religion."
 ---
 
 *Adapted from “From Description to Explanation: Analytical Sociology as a Methodological Resource for Contemporary Religious Studies,” presented on 21 November 2025 at the Eleventh Religious Studies in Tsarskoye Selo conference.* [University conference report (Russian)](https://lengu.ru/news/v-universitete-proshla-konferentsiya-religiovedeniye-v-tsarskom-sele). The article retains the perspective of the 2025 presentation; links to subsequent work appear at the end.

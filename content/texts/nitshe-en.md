@@ -6,6 +6,8 @@ tags: ["lecture", "history of atheism", "freethought", "nietzsche"]
 summary: "A lecture on Nietzsche’s critique of Christianity, ressentiment, the will to power and The Antichrist."
 translationKey: "texts-nietzsche"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "Nietzsche’s critique of Christianity: the will to power, ressentiment and The Antichrist."
 ---
 
 *Based on a video lecture.*

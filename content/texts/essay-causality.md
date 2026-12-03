@@ -6,6 +6,8 @@ tags:
   - texts
   - religious studies
 summary: "Course essay in causal inference (2025): a proposed randomised experiment on the effect of secular religious studies education on religiosity."
+cardSource: "Research design"
+cardSummary: "A proposed randomized experiment on whether secular religious studies courses influence religiosity."
 ---
 
 *Essay for the course "Introduction to Causality" Nikita Obraztsov, European University at St. Petersburg, 2025*

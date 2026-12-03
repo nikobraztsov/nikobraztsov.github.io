@@ -6,6 +6,8 @@ tags: ["media", "press"]
 translationKey: "media-forbes-young-2026"
 homepage_update: true
 update_title: "Forbes Young: commentary on youth religiosity"
+cardSource: "Forbes Young · Expert commentary"
+cardSummary: "Youth religiosity, religious communities, belonging and the evidence for a religious revival."
 ---
 I contributed to a Forbes Young feature by Elena Strelkova on young people’s interest in religion.
 

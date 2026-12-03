@@ -10,6 +10,8 @@ tags:
 summary: "Agnosticism, scepticism and atheism, including Bertrand Russell’s distinction between philosophical and everyday usage."
 translationKey: "texts-agnosticism"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "Agnosticism, skepticism and atheism in the work of Bertrand Russell."
 ---
 
 *Based on a video lecture.*

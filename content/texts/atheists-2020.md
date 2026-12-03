@@ -9,6 +9,8 @@ tags:
   - atheism
 summary: "A discussion of Gervais and Najle’s (2018) indirect measurement of religious disbelief in the United States, including uncertainty and the distinction between belief and self-identification."
 translationKey: "texts-counting-atheists"
+cardSource: "Research commentary"
+cardSummary: "Gervais and Najle (2018): indirect measures of non-belief and uncertainty in estimates of atheism."
 ---
 
 _Based on a video lecture from 2020._

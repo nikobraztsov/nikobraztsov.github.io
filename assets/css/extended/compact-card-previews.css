@@ -1,0 +1,16 @@
+/* Compact previews for the media and texts sections only. */
+.compact-card-source {
+  color: var(--secondary);
+  font-size: 0.83em;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 0.55rem;
+}
+.entry-content.compact-card-summary {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+  margin-top: 0.45rem;
+  margin-bottom: 0.75rem;
+}
+.entry-content.compact-card-summary p { margin: 0; }

@@ -11,6 +11,8 @@ tags:
 summary: "A discussion of Machiavelli’s views on religion, their political context, and his place in the history of freethought."
 translationKey: "texts-machiavelli"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "Machiavelli’s views on religion, their political context and his place in the history of freethought."
 ---
 
 *Based on a video lecture.*

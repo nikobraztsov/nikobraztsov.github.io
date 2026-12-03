@@ -11,6 +11,8 @@ tags:
 summary: "A talk from the 2022 International Educational Readings on youth religiosity in Russia and the United States, with updated survey evidence from 2026."
 translationKey: "texts-youth-religiosity"
 showToc: true
+cardSource: "Conference talk"
+cardSummary: "Youth religiosity in Russia and the United States, with survey evidence and interpretive limitations."
 ---
 
 **Updated 1 December 2026.** The lecture was delivered in 2022. The Tambov and Moscow figures are from the original talk; I have yet to recover the full survey reports, so their sampling, wording and denominators remain uncertain. The US comparison below uses published Pew data from 2023–24 and 2025–26. Age, period and cohort effects require separate analysis ([Pew, 2023](https://www.pewresearch.org/decoded/2023/05/22/assessing-the-effects-of-generation-using-age-period-cohort-analysis/)).

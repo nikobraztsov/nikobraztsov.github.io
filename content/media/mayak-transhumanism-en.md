@@ -8,6 +8,8 @@ tags: ["media", "radio", "religious studies"]
 translationKey: "media-mayak-transhumanism-2026"
 homepage_update: true
 update_title: "Radio Mayak: transhumanism and religion"
+cardSource: "Radio Mayak · Fiziki i Liriki"
+cardSummary: "Technological immortality and human enhancement in relation to religious ideas of salvation."
 ---
 On 5 October 2026, I appeared on Radio Mayak's *Fiziki i Liriki* (Scientists and Humanists). We discussed why transhumanism is sometimes described in religious terms, including expectations of technological improvement and immortality, and how these ideas relate to questions about human nature and values.
 

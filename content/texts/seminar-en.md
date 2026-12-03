@@ -6,6 +6,8 @@ tags:
   - texts
   - religious studies
 summary: "Text of my June 2026 research seminar on intergroup connectivity and religious resilience."
+cardSource: "ML PSA Lab · Seminar"
+cardSummary: "An agent-based model of religious practice persistence under intergroup social influence."
 ---
 Text of my research seminar at the ML PSA Lab, June 2026.
 

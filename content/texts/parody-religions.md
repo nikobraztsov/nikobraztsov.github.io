@@ -6,6 +6,8 @@ tags: ["lecture", "sociology of religion", "parody religions"]
 summary: "Public lecture in Moscow in 2026 on parody religions, including Pastafarianism, Discordianism and the Church of the SubGenius."
 translationKey: "texts-parody-religions"
 showToc: true
+cardSource: "Public lecture"
+cardSummary: "Discordianism, Pastafarianism and the Church of the SubGenius in the context of parody religiosity."
 ---
 
 *Transcript of a public lecture delivered in Moscow in 2026.*

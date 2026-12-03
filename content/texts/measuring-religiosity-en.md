@@ -11,6 +11,8 @@ cover:
   alt: "A preliminary study of 36,515 OpenAlex records: semantic regions, clustering limitations and the measurement of religiosity."
   relative: false
   caption: "Decorative illustration, not an empirical data visualisation."
+cardSource: "RRS Congress · 2026"
+cardSummary: "Preliminary results of a bibliometric and semantic study of 36,515 OpenAlex records on religiosity."
 ---
 
 *Adapted from a presentation at the Ninth Congress of the Russian Religious Studies Society (Moscow, 15 October 2026). This article describes the preliminary results presented in October; the project is ongoing.* [Congress website](https://rro.org.ru/kongress-2026/).

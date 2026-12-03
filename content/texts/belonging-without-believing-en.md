@@ -4,6 +4,8 @@ date: 2025-11-01
 description: "Conference paper (2025) on Orthodox affiliation and religious practice in Russia, with a December 2026 note on measurement and sources."
 tags: ["texts", "sociology of religion", "secularization", "orthodoxy", "academic"]
 summary: "Conference paper (2025) on Orthodox affiliation and religious practice in Russia, with a December 2026 note on measurement and sources."
+cardSource: "Conference paper"
+cardSummary: "Orthodox identity in Russia and the gap between declared religious affiliation and practice."
 ---
 
 *Published in: Sociology and Society: Formation and Functioning of Social Memory. Proceedings of the VII All-Russian Sociological Congress. Moscow, November 2025. EDN QUINAN.*

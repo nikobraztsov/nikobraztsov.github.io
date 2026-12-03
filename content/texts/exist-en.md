@@ -6,6 +6,8 @@ tags: ["lecture", "religious studies", "methodology", "phenomenology"]
 summary: "An introductory lecture on realism, phenomenology and constructivism in religious studies, with examples and methodological questions."
 translationKey: "texts-concept-of-religion"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "Realism, phenomenology and constructivism as approaches to studying religion."
 ---
 
 **Update, 26 November 2026.** The lecture uses three approaches as an introductory teaching framework. Scientific realism, naturalism, essentialism and reductionism concern different philosophical questions; they need not be adopted together (see [Scientific Realism](https://plato.stanford.edu/entries/scientific-realism/)). Geertz's interpretive anthropology illustrates an approach centred on meaning. The phenomenology of religion has a distinct intellectual tradition. Constructivist analyses of the category of religion also need not deny the existence of the practices and institutions being classified (see [On the Category of Religion](https://doi.org/10.1093/jaarel/lfad065)).

@@ -6,6 +6,8 @@ tags: ["texts", "sociology of religion", "secularization", "press"]
 summary: "English translation of Elena Strelkova’s Forbes Young article on youth religiosity, including my expert commentary."
 author: "Elena Strelkova"
 showToc: true
+cardSource: "Forbes Young · Article"
+cardSummary: "Youth religiosity and the appeal of religious communities, with commentary on belonging and social support."
 ---
 
 *Translation of an article by Elena Strelkova, published in Forbes Young (Russia), 31 May 2026. [Original in Russian →](https://www.forbes.ru/young/561711-stabil-nost-tisina-obsina-i-psihoterapia-cto-molodye-ludi-isut-v-religii). Translated and published here with attribution.*

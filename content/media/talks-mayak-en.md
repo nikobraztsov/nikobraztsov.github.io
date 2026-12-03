@@ -6,6 +6,8 @@ tags: ["media", "radio", "atheism", "religious studies"]
 translationKey: "media-mayak-atheism-2026"
 homepage_update: true
 update_title: "Radio Mayak: contemporary atheism"
+cardSource: "Radio Mayak · Fiziki i Liriki"
+cardSummary: "What religious studies examines today, how forms of atheism differ and what distinguishes contemporary non-belief."
 ---
 
 *"Fiziki i Liriki" (Scientists and Humanists), Radio Mayak, 17 June 2026.*

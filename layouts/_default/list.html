@@ -70,9 +70,22 @@
     </h2>
   </header>
   {{- if (ne (.Param "hideSummary") true) }}
+  {{- /* compact-card-preview v1 */ -}}
+  {{- if in (slice "media" "smi" "texts") .Section }}
+  {{- with .Params.cardsource }}
+  <div class="compact-card-source">{{ . | plainify | htmlUnescape }}</div>
+  {{- end }}
+  {{- $preview := .Params.cardsummary | default .Description | default .Summary }}
+  {{- with $preview }}
+  <div class="entry-content compact-card-summary">
+    <p>{{ . | plainify | htmlUnescape | truncate 200 }}</p>
+  </div>
+  {{- end }}
+  {{- else }}
   <div class="entry-content">
     <p>{{ .Summary | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}</p>
   </div>
+  {{- end }}
   {{- end }}
   {{- if not (.Param "hideMeta") }}
   <footer class="entry-footer">

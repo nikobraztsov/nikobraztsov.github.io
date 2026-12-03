@@ -6,6 +6,8 @@ tags: ["lecture", "religious studies", "history of religion", "myths about relig
 summary: "The origins of the theory of primordial monotheism and the ethnographic evidence used in debates about it."
 translationKey: "texts-primordial-monotheism"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "The history of primordial monotheism and the ethnographic evidence behind debates about it."
 ---
 
 **Update, 26 November 2026.** The comparative evidence discussed in this lecture does not establish a universal sequence of religious evolution. Belief in a supreme deity, exclusive monotheism and belief in morally punitive gods are different variables. [Peoples, Duda and Marlowe (2016)](https://doi.org/10.1007/s12110-016-9260-0) reconstruct ancestral religious traits from contemporary hunter-gatherer data; their analysis supports neither the prevalence of high gods among ancestral hunter-gatherers nor the identification of living communities with prehistoric societies. The reconstruction remains model-dependent. [Stark (2001)](https://doi.org/10.1111/0021-8294.00081) reports an association between moralising gods and social complexity, which does not establish their temporal ordering. The 2019 Nature paper on the ordering of social complexity and moralising gods was subsequently [retracted](https://doi.org/10.1038/s41586-021-03656-3). The ethnographic evidence gives reasons to question primordial monotheism; it cannot establish the exact beliefs of the earliest humans. Lee's 1979 study concerns the !Kung San.

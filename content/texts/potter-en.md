@@ -6,6 +6,8 @@ tags: ["lecture", "religion and culture", "quasi-religion", "literature"]
 summary: "Public lecture at Tele2 Art Space, Yelagin Island, St. Petersburg. From fairy tale structure to Christian theology: five layers of meaning in Rowling's novels."
 translationKey: "texts-harry-potter"
 showToc: true
+cardSource: "Tele2 Art Space · Public lecture"
+cardSummary: "Five layers of religious meaning in the Harry Potter novels, from fairy-tale structure to Christian theology."
 ---
 
 *Public lecture at Tele2 Art Space, Yelagin Island, St. Petersburg, August 26, 2023.*

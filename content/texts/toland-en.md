@@ -10,6 +10,8 @@ tags:
 summary: "The first lecture in a series on the history of atheism and freethought. John Toland (1669/1670–1722): biography, Christianity not Mysterious, Letters to Serena, and his place in the history of European thought."
 translationKey: "texts-toland"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "John Toland, Christianity Not Mysterious, Letters to Serena and Enlightenment freethought."
 ---
 *Based on a video lecture.*
 

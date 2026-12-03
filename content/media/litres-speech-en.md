@@ -6,6 +6,8 @@ tags: ["media", "podcast", "interview", "religious studies"]
 translationKey: "media-litres-speech-2026"
 homepage_update: true
 update_title: "Interview for the SPEECH podcast (Litres)"
+cardSource: "Litres · SPEECH podcast"
+cardSummary: "How scholars define religion, how new religions emerge and why conventional definitions can be problematic."
 ---
 
 *Interview for the SPEECH podcast, Litres.*

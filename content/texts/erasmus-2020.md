@@ -10,6 +10,8 @@ tags:
 summary: "A lecture on Erasmus, The Praise of Folly, the dispute with Luther over free will and the reception of Erasmus in Soviet scholarship."
 translationKey: "texts-erasmus"
 showToc: true
+cardSource: "Lecture"
+cardSummary: "Erasmus, In Praise of Folly, free will and his debate with Luther."
 ---
 
 *Based on a video lecture.* 
